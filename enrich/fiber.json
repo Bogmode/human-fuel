@@ -15,35 +15,151 @@
    "Resistant starch: cooked-and-cooled potatoes or rice, pulses, slightly green bananas"
   ],
   "official_intake": [
-   {"body": "Health Canada", "value": "Adults 19–50: women 25 g/day, men 38 g/day (AI)", "source": "hc-dri"},
-   {"body": "Health Canada", "value": "Adults 51+: women 21 g/day, men 30 g/day; pregnancy 28 g, lactation 29 g", "source": "hc-dri"},
-   {"body": "Health Canada", "value": "Children 1–3: 19 g/day; 4–8: 25 g/day", "source": "hc-dri"}
+   {
+    "body": "Health Canada",
+    "value": "Adults 19–50: women 25 g/day, men 38 g/day (AI)",
+    "source": "hc-dri"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Adults 51+: women 21 g/day, men 30 g/day; pregnancy 28 g, lactation 29 g",
+    "source": "hc-dri"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Children 1–3: 19 g/day; 4–8: 25 g/day",
+    "source": "hc-dri"
+   }
   ],
-  "upper_limit": {"value": "None set. Health Canada notes that lack of data does not prove very high intakes are safe long term.", "source": "hc-dri"},
+  "upper_limit": {
+   "value": "None set. Health Canada notes that lack of data does not prove very high intakes are safe long term.",
+   "source": "hc-dri"
+  },
   "common_myths": [
-   {"myth": "Fibre only matters for digestion.", "reality": "In large pooled cohorts, people eating the most fibre had roughly 15–30% lower rates of death, heart disease, stroke, type 2 diabetes and colorectal cancer, and trials showed lower weight, blood pressure and cholesterol.", "source": "reynolds19"},
-   {"myth": "Just eat a high-fibre diet and constipation will go away.", "reality": "The 2025 BDA guidelines found too little evidence to recommend a general high-fibre diet for chronic constipation; one trial of 25–30 g vs 15–20 g a day found no difference and more gas. Specific options (psyllium, kiwifruit) have better evidence.", "source": "bda25"},
-   {"myth": "Most people already eat enough fibre.", "reality": "Health Canada says most Canadians get only about half the recommended amount.", "source": "hc-fibre"}
+   {
+    "myth": "Fibre only matters for digestion.",
+    "reality": "In large pooled cohorts, people eating the most fibre had roughly 15–30% lower rates of death, heart disease, stroke, type 2 diabetes and colorectal cancer, and trials showed lower weight, blood pressure and cholesterol.",
+    "source": "reynolds19"
+   },
+   {
+    "myth": "Just eat a high-fibre diet and constipation will go away.",
+    "reality": "The 2025 BDA guidelines found too little evidence to recommend a general high-fibre diet for chronic constipation; one trial of 25–30 g vs 15–20 g a day found no difference and more gas. Specific options (psyllium, kiwifruit) have better evidence.",
+    "source": "bda25"
+   },
+   {
+    "myth": "Most people already eat enough fibre.",
+    "reality": "Health Canada says most Canadians get only about half the recommended amount.",
+    "source": "hc-fibre"
+   }
   ],
   "glossary": [
-   {"term": "Soluble fibre", "definition": "Fibre that absorbs water and turns into a gel during digestion, slowing it down. Found in oats, barley, beans, lentils and some fruit."},
-   {"term": "Insoluble fibre", "definition": "Fibre that does not dissolve in water; it adds bulk to stool and helps it move through the gut. Found in wheat bran, whole grains and vegetables."},
-   {"term": "Viscous fibre", "definition": "A soluble fibre that thickens gut contents. Viscosity is linked to the cholesterol and blood-sugar effects."},
-   {"term": "Resistant starch", "definition": "Starch that escapes digestion in the small intestine and is fermented in the colon. Grouped into types (RS1–RS5) by why it resists digestion."},
-   {"term": "Short-chain fatty acids (SCFAs)", "definition": "Compounds such as butyrate, acetate and propionate made when gut bacteria ferment fibre."}
+   {
+    "term": "Soluble fibre",
+    "definition": "Fibre that absorbs water and turns into a gel during digestion, slowing it down. Found in oats, barley, beans, lentils and some fruit."
+   },
+   {
+    "term": "Insoluble fibre",
+    "definition": "Fibre that does not dissolve in water; it adds bulk to stool and helps it move through the gut. Found in wheat bran, whole grains and vegetables."
+   },
+   {
+    "term": "Viscous fibre",
+    "definition": "A soluble fibre that thickens gut contents. Viscosity is linked to the cholesterol and blood-sugar effects."
+   },
+   {
+    "term": "Resistant starch",
+    "definition": "Starch that escapes digestion in the small intestine and is fermented in the colon. Grouped into types (RS1–RS5) by why it resists digestion."
+   },
+   {
+    "term": "Short-chain fatty acids (SCFAs)",
+    "definition": "Compounds such as butyrate, acetate and propionate made when gut bacteria ferment fibre."
+   }
   ]
  },
  "verdict": "Eating more fibre, ideally 25–29 g a day or more from a mix of plant foods, is consistently linked to less chronic disease and reliably lowers LDL cholesterol. Psyllium is the best-supported option for constipation, while claims for other isolated fibres (gut bacteria, resistant starch) are weaker.",
- "nums": [["Target (19–50)", "25 g W / 38 g M"], ["Canadians eat", "About half"], ["Lowest risk at", "25–29 g+/day"]],
+ "nums": [
+  [
+   "Target, women / men",
+   "25 / 38 g"
+  ],
+  [
+   "Canadians eat",
+   "About half"
+  ],
+  [
+   "Lowest risk at",
+   "25–29 g+/day"
+  ]
+ ],
  "claims": [
-  {"claim": "Higher fibre intake is linked to lower mortality, heart disease, stroke, type 2 diabetes and colorectal cancer", "suggested_grade": "B", "why": "185 prospective studies showed roughly 15–30% lower risk at the highest intakes, with GRADE certainty rated moderate; trials support it through changes in risk markers, not hard outcomes.", "sources": ["reynolds19"]},
-  {"claim": "Eating more fibre lowers LDL cholesterol", "suggested_grade": "A", "why": "Several meta-analyses of RCTs agree. About one serving of pulses a day lowered LDL by about 0.17 mmol/L (~5%) across 26 trials, and higher-fibre diets lowered LDL by the same amount in 21 trials in people with diabetes.", "sources": ["ha14", "reynolds20", "reynolds19"]},
-  {"claim": "More fibre improves blood-sugar control in people with diabetes or prediabetes", "suggested_grade": "B", "why": "In 42 trials, HbA1c fell by about 2 mmol/mol and fasting glucose by about 0.56 mmol/L. The direction was consistent, but trials varied widely and few lasted 12 months or more.", "sources": ["reynolds20"]},
-  {"claim": "Higher fibre intake modestly lowers bodyweight", "suggested_grade": "B", "why": "Pooled trials showed lower bodyweight at higher intakes; in diabetes trials the average loss was small (about 0.6 kg). Satiety as such was not graded in these reviews.", "sources": ["reynolds19", "reynolds20"]},
-  {"claim": "Psyllium supplements relieve chronic constipation", "suggested_grade": "A", "why": "A meta-analysis of 16 RCTs found 66% responded on fibre vs 41% on control. Psyllium worked best at over 10 g a day for at least 4 weeks, and the 2025 BDA guidelines endorse it. Gas was more common.", "sources": ["vds22", "bda25", "dimidi25"]},
-  {"claim": "Soluble fibre (mainly psyllium) eases IBS symptoms, but bran does not", "suggested_grade": "B", "why": "Across 14 RCTs (906 patients), soluble fibre helped (about 1 in 7 treated improved) and bran showed no significant benefit. Trials were mostly small and short.", "sources": ["moayyedi14"]},
-  {"claim": "Fibre and prebiotic intake raises beneficial gut bacteria and short-chain fatty acids", "suggested_grade": "B", "why": "In 64 RCTs, fibre increased bifidobacteria and lactobacilli, mostly with fructans and GOS, but faecal butyrate rose only borderline and diversity did not change. Whether these shifts improve health is not shown.", "sources": ["so18"]},
-  {"claim": "Resistant starch improves blood-sugar control in type 2 diabetes or prediabetes", "suggested_grade": "C", "why": "Across 31 trials, fasting glucose and insulin fell a little (mainly with RS2), but HbA1c and insulin resistance did not change. Risk of bias and variation between trials were high.", "sources": ["pugh23"]}
+  {
+   "claim": "Higher fibre intake is linked to lower mortality, heart disease, stroke, type 2 diabetes and colorectal cancer",
+   "suggested_grade": "B",
+   "why": "185 prospective studies showed roughly 15–30% lower risk at the highest intakes, with GRADE certainty rated moderate; trials support it through changes in risk markers, not hard outcomes.",
+   "sources": [
+    "reynolds19"
+   ]
+  },
+  {
+   "claim": "Eating more fibre lowers LDL cholesterol",
+   "suggested_grade": "A",
+   "why": "Several meta-analyses of RCTs agree. About one serving of pulses a day lowered LDL by about 0.17 mmol/L (~5%) across 26 trials, and higher-fibre diets lowered LDL by the same amount in 21 trials in people with diabetes.",
+   "sources": [
+    "ha14",
+    "reynolds20",
+    "reynolds19"
+   ]
+  },
+  {
+   "claim": "More fibre improves blood-sugar control in people with diabetes or prediabetes",
+   "suggested_grade": "B",
+   "why": "In 42 trials, HbA1c fell by about 2 mmol/mol and fasting glucose by about 0.56 mmol/L. The direction was consistent, but trials varied widely and few lasted 12 months or more.",
+   "sources": [
+    "reynolds20"
+   ]
+  },
+  {
+   "claim": "Higher fibre intake modestly lowers bodyweight",
+   "suggested_grade": "B",
+   "why": "Pooled trials showed lower bodyweight at higher intakes; in diabetes trials the average loss was small (about 0.6 kg). Satiety as such was not graded in these reviews.",
+   "sources": [
+    "reynolds19",
+    "reynolds20"
+   ]
+  },
+  {
+   "claim": "Psyllium supplements relieve chronic constipation",
+   "suggested_grade": "A",
+   "why": "A meta-analysis of 16 RCTs found 66% responded on fibre vs 41% on control. Psyllium worked best at over 10 g a day for at least 4 weeks, and the 2025 BDA guidelines endorse it. Gas was more common.",
+   "sources": [
+    "vds22",
+    "bda25",
+    "dimidi25"
+   ]
+  },
+  {
+   "claim": "Soluble fibre (mainly psyllium) eases IBS symptoms, but bran does not",
+   "suggested_grade": "B",
+   "why": "Across 14 RCTs (906 patients), soluble fibre helped (about 1 in 7 treated improved) and bran showed no significant benefit. Trials were mostly small and short.",
+   "sources": [
+    "moayyedi14"
+   ]
+  },
+  {
+   "claim": "Fibre and prebiotic intake raises beneficial gut bacteria and short-chain fatty acids",
+   "suggested_grade": "B",
+   "why": "In 64 RCTs, fibre increased bifidobacteria and lactobacilli, mostly with fructans and GOS, but faecal butyrate rose only borderline and diversity did not change. Whether these shifts improve health is not shown.",
+   "sources": [
+    "so18"
+   ]
+  },
+  {
+   "claim": "Resistant starch improves blood-sugar control in type 2 diabetes or prediabetes",
+   "suggested_grade": "C",
+   "why": "Across 31 trials, fasting glucose and insulin fell a little (mainly with RS2), but HbA1c and insulin resistance did not change. Risk of bias and variation between trials were high.",
+   "sources": [
+    "pugh23"
+   ]
+  }
  ],
  "flags": [
   "Increase fibre gradually and watch for gas and bloating, especially with fermentable fibres such as inulin-type fructans.",
@@ -53,18 +169,126 @@
   "Disclosure: the site owner works for a company that sells a fibre ingredient. No brands are named or endorsed here."
  ],
  "sources": [
-  {"key": "reynolds19", "citation": "Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L. Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. Lancet. 2019;393(10170):434–445.", "pmid": "30638909", "doi": "10.1016/S0140-6736(18)31809-9", "url": "https://pubmed.ncbi.nlm.nih.gov/30638909/", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
-  {"key": "reynolds20", "citation": "Reynolds AN, Akerman AP, Mann J. Dietary fibre and whole grains in diabetes management: systematic review and meta-analyses. PLoS Med. 2020;17(3):e1003053.", "pmid": "32142510", "doi": "10.1371/journal.pmed.1003053", "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003053", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
-  {"key": "ha14", "citation": "Ha V, Sievenpiper JL, de Souza RJ, et al. Effect of dietary pulse intake on established therapeutic lipid targets for cardiovascular risk reduction: a systematic review and meta-analysis of randomized controlled trials. CMAJ. 2014;186(8):E252–E262.", "pmid": "24710915", "doi": "10.1503/cmaj.131727", "url": "https://www.cmaj.ca/content/186/8/E252", "study_type": "meta-analysis", "industry_funded": true, "verified": true},
-  {"key": "vds22", "citation": "van der Schoot A, Drysdale C, Whelan K, et al. The effect of fiber supplementation on chronic constipation in adults: an updated systematic review and meta-analysis of randomized controlled trials. Am J Clin Nutr. 2022;116(4):953–969.", "pmid": "35816465", "doi": "", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535527/", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
-  {"key": "bda25", "citation": "Dimidi E, van der Schoot A, Barrett K, Farmer AD, Lomer MC, Scott SM, Whelan K. British Dietetic Association guidelines for the dietary management of chronic constipation in adults. J Hum Nutr Diet. 2025;38(5):e70133.", "pmid": "41081513", "doi": "10.1111/jhn.70133", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517116/", "study_type": "guideline", "industry_funded": false, "verified": true},
-  {"key": "dimidi25", "citation": "Dimidi E. Dietary management of chronic constipation: a review of evidence-based strategies and clinical guidelines. Proc Nutr Soc. 2025;84(4):398–410.", "pmid": "", "doi": "10.1017/S0029665125100694", "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/dietary-management-of-chronic-constipation-a-review-of-evidencebased-strategies-and-clinical-guidelines/F83DAC358FF4253E61AE7B82E420E612", "study_type": "review", "industry_funded": true, "verified": true},
-  {"key": "moayyedi14", "citation": "Moayyedi P, Quigley EMM, Lacy BE, Lembo AJ, Saito YA, Schiller LR, Soffer EE, Spiegel BMR, Ford AC. The effect of fiber supplementation on irritable bowel syndrome: a systematic review and meta-analysis. Am J Gastroenterol. 2014;109(9):1367–1374.", "pmid": "25070054", "doi": "10.1038/ajg.2014.195", "url": "https://pubmed.ncbi.nlm.nih.gov/25070054/", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
-  {"key": "so18", "citation": "So D, Whelan K, Rossi M, Morrison M, Holtmann G, Kelly JT, Shanahan ER, Staudacher HM, Campbell KL. Dietary fiber intervention on gut microbiota composition in healthy adults: a systematic review and meta-analysis. Am J Clin Nutr. 2018;107(6):965–983.", "pmid": "29757343", "doi": "10.1093/ajcn/nqy041", "url": "https://pubmed.ncbi.nlm.nih.gov/29757343/", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
-  {"key": "pugh23", "citation": "Pugh JE, Cai M, Altieri N, Frost G. A comparison of the effects of resistant starch types on glycemic response in individuals with type 2 diabetes or prediabetes: a systematic review and meta-analysis. Front Nutr. 2023;10:1118229.", "pmid": "", "doi": "10.3389/fnut.2023.1118229", "url": "https://www.frontiersin.org/articles/10.3389/fnut.2023.1118229/full", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
-  {"key": "hc-dri", "citation": "Health Canada. Dietary Reference Intakes tables: reference values for macronutrients. Modified 2026-11-03.", "pmid": "", "doi": "", "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html", "study_type": "guideline", "industry_funded": false, "verified": true},
-  {"key": "hc-fibre", "citation": "Health Canada. Fibre. Canada.ca. Modified 2025-07-11.", "pmid": "", "doi": "", "url": "https://www.canada.ca/en/health-canada/services/nutrients/fibre.html", "study_type": "guideline", "industry_funded": false, "verified": true},
-  {"key": "medline-soluble", "citation": "MedlinePlus Medical Encyclopedia. Soluble vs. insoluble fiber. US National Library of Medicine. Reviewed 2026-08-25.", "pmid": "", "doi": "", "url": "https://medlineplus.gov/ency/article/002136.htm", "study_type": "fact sheet", "industry_funded": false, "verified": true}
+  {
+   "key": "reynolds19",
+   "citation": "Reynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L. Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. Lancet. 2019;393(10170):434–445.",
+   "pmid": "30638909",
+   "doi": "10.1016/S0140-6736(18)31809-9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30638909/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "reynolds20",
+   "citation": "Reynolds AN, Akerman AP, Mann J. Dietary fibre and whole grains in diabetes management: systematic review and meta-analyses. PLoS Med. 2020;17(3):e1003053.",
+   "pmid": "32142510",
+   "doi": "10.1371/journal.pmed.1003053",
+   "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003053",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "ha14",
+   "citation": "Ha V, Sievenpiper JL, de Souza RJ, et al. Effect of dietary pulse intake on established therapeutic lipid targets for cardiovascular risk reduction: a systematic review and meta-analysis of randomized controlled trials. CMAJ. 2014;186(8):E252–E262.",
+   "pmid": "24710915",
+   "doi": "10.1503/cmaj.131727",
+   "url": "https://www.cmaj.ca/content/186/8/E252",
+   "study_type": "meta-analysis",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "vds22",
+   "citation": "van der Schoot A, Drysdale C, Whelan K, et al. The effect of fiber supplementation on chronic constipation in adults: an updated systematic review and meta-analysis of randomized controlled trials. Am J Clin Nutr. 2022;116(4):953–969.",
+   "pmid": "35816465",
+   "doi": "",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535527/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "bda25",
+   "citation": "Dimidi E, van der Schoot A, Barrett K, Farmer AD, Lomer MC, Scott SM, Whelan K. British Dietetic Association guidelines for the dietary management of chronic constipation in adults. J Hum Nutr Diet. 2025;38(5):e70133.",
+   "pmid": "41081513",
+   "doi": "10.1111/jhn.70133",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517116/",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "dimidi25",
+   "citation": "Dimidi E. Dietary management of chronic constipation: a review of evidence-based strategies and clinical guidelines. Proc Nutr Soc. 2025;84(4):398–410.",
+   "pmid": "",
+   "doi": "10.1017/S0029665125100694",
+   "url": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/dietary-management-of-chronic-constipation-a-review-of-evidencebased-strategies-and-clinical-guidelines/F83DAC358FF4253E61AE7B82E420E612",
+   "study_type": "review",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "moayyedi14",
+   "citation": "Moayyedi P, Quigley EMM, Lacy BE, Lembo AJ, Saito YA, Schiller LR, Soffer EE, Spiegel BMR, Ford AC. The effect of fiber supplementation on irritable bowel syndrome: a systematic review and meta-analysis. Am J Gastroenterol. 2014;109(9):1367–1374.",
+   "pmid": "25070054",
+   "doi": "10.1038/ajg.2014.195",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25070054/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "so18",
+   "citation": "So D, Whelan K, Rossi M, Morrison M, Holtmann G, Kelly JT, Shanahan ER, Staudacher HM, Campbell KL. Dietary fiber intervention on gut microbiota composition in healthy adults: a systematic review and meta-analysis. Am J Clin Nutr. 2018;107(6):965–983.",
+   "pmid": "29757343",
+   "doi": "10.1093/ajcn/nqy041",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29757343/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "pugh23",
+   "citation": "Pugh JE, Cai M, Altieri N, Frost G. A comparison of the effects of resistant starch types on glycemic response in individuals with type 2 diabetes or prediabetes: a systematic review and meta-analysis. Front Nutr. 2023;10:1118229.",
+   "pmid": "",
+   "doi": "10.3389/fnut.2023.1118229",
+   "url": "https://www.frontiersin.org/articles/10.3389/fnut.2023.1118229/full",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hc-dri",
+   "citation": "Health Canada. Dietary Reference Intakes tables: reference values for macronutrients. Modified 2026-11-03.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hc-fibre",
+   "citation": "Health Canada. Fibre. Canada.ca. Modified 2025-07-11.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/nutrients/fibre.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "medline-soluble",
+   "citation": "MedlinePlus Medical Encyclopedia. Soluble vs. insoluble fiber. US National Library of Medicine. Reviewed 2026-08-25.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://medlineplus.gov/ency/article/002136.htm",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  }
  ],
  "open_questions": [
   "Do the 25–29 g/day cohort benefits come equally from isolated or supplemental fibres, or mainly from whole-food diets? Reynolds 2019 cannot separate the two.",
