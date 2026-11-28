@@ -42,7 +42,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;min-
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--rule);background:var(--panel);margin-bottom:24px}
 .nums div{padding:14px 16px;border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:4px}
 .nums div:last-child{border-right:0}
-.nums b{font-family:"Russo One";font-weight:400;font-size:clamp(18px,2vw,24px);line-height:1.1;white-space:nowrap}
+.nums b{font-family:"Russo One";font-weight:400;font-size:clamp(16px,1.7vw,21px);line-height:1.15;overflow-wrap:anywhere}
 .fig{position:relative;aspect-ratio:1/0.92;min-height:320px;border:1px solid var(--rule);background:var(--panel)}
 .fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
 .fig .tag{position:absolute;left:14px;top:12px;pointer-events:none}
@@ -112,7 +112,7 @@ footer{border-top:1px solid var(--rule);background:var(--panel);margin-top:24px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
 [hidden]{display:none!important}
 @media(max-width:860px){.enc{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.rubric{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
-@media(max-width:600px){.rubric,.rules,.legal{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.nums div{border-right:0;border-bottom:1px solid var(--rule)}.nums div:last-child{border-bottom:0}.cl{grid-template-columns:44px minmax(0,1fr);gap:12px;padding:16px}.cl .g{width:40px;height:40px;font-size:22px}}
+@media(max-width:600px){nav.top{position:static}.navtag{display:none}.links{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px}.links a{flex:none}.rubric,.rules,.legal{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.nums div{border-right:0;border-bottom:1px solid var(--rule)}.nums div:last-child{border-bottom:0}.cl{grid-template-columns:44px minmax(0,1fr);gap:12px;padding:16px}.cl .g{width:40px;height:40px;font-size:22px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
 </style>
 </head>
@@ -120,7 +120,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <nav class="top" aria-label="Primary"><div class="wrap">
   <a class="logo" href="#">HUMAN <span>FUEL</span></a>
   <div class="links" id="links"></div>
-  <span class="mono">A БОГMODE build</span>
+  <span class="mono navtag">A БОГMODE build</span>
 </div></nav>
 
 <main class="wrap">
@@ -307,7 +307,7 @@ if(window.THREE){
     grow([0,1.4,0],[0,-1,0],.9,0);shapes.push(build([[0,1.45,0,.12]],sg,.05,.03))}
   }
   const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,50);cam.position.z=6.2;
-  const ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+  const ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});const mob=matchMedia('(max-width: 700px)').matches;ren.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));
   const geo=new THREE.BufferGeometry(),pos=new Float32Array(N*3),col=new Float32Array(N*3),cur=new Float32Array(N*3),acc=new Uint8Array(N);
   for(let i=0;i<N;i++){const v=u(),d=2+Math.random()*2.5;cur[i*3]=v[0]*d;cur[i*3+1]=v[1]*d;cur[i*3+2]=v[2]*d;acc[i]=Math.random()<.07?1:0}
   geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
@@ -324,10 +324,10 @@ if(window.THREE){
   cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;
     if(drag){ry+=(e.clientX-drag.x)*.008;rx+=(e.clientY-drag.y)*.008;drag={x:e.clientX,y:e.clientY}}});
   const endDrag=()=>{drag=null;cv.style.cursor='grab'};cv.addEventListener('pointerup',endDrag);cv.addEventListener('pointercancel',endDrag);
-  let visible=true,lastSwap=performance.now();
+  let visible=true,lastSwap=performance.now(),lastDraw=0;
   const io=new IntersectionObserver(es=>visible=es[0].isIntersecting);io.observe(fig);
   function frame(t){
-    requestAnimationFrame(frame);if(!visible)return;
+    requestAnimationFrame(frame);if(!visible||document.hidden)return;if(mob&&t-lastDraw<50)return;lastDraw=t;
     if(cycle&&!locked&&!reduce&&t-lastSwap>5000){lastSwap=t;setForm(form%(shapes.length-1)+1,false,true)}
     if(!cycle)lastSwap=t;
     const S=shapes[form],k=reduce?1:.055,tm=t*.001,n=reduce?0:.012;
