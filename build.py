@@ -8,5 +8,6 @@ for cid,shape in ORDER:
     cats.append(d)
 t=open('template.html').read()
 js=json.dumps(cats,ensure_ascii=False).replace('</','<\\/')
-open('index.html','w').write(t.replace('/*DATA*/[]',js))
+body=open('assets/body-points.json').read().strip()
+open('index.html','w').write(t.replace('/*DATA*/[]',js).replace('/*BODY*/[]',body))
 print('built',len(cats),'categories')

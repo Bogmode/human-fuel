@@ -47,6 +47,9 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;min-
 .fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
 .fig .tag{position:absolute;left:14px;top:12px;pointer-events:none}
 .fig .tag2{position:absolute;right:14px;bottom:12px;pointer-events:none}
+.forms{display:grid;border:1px solid var(--rule);border-top:0}
+.forms button{border:0;border-right:1px solid var(--rule);background:var(--panel);font-family:"JetBrains Mono";font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.forms button:last-child{border-right:0}.forms button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 section{padding:44px 0}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .head h2{font-size:clamp(28px,3.4vw,40px)}
@@ -132,6 +135,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <span class="mono tag" id="formTag"></span>
         <span class="mono tag2">Drag to rotate</span>
       </div>
+      <div id="acts" hidden>
+        <div class="forms" role="group" aria-label="Specimen view" style="grid-template-columns:1fr 1fr"><button data-m="0" aria-pressed="true">Structure</button><button data-m="1" aria-pressed="false">Where it acts</button></div>
+        <p class="mono" id="actsLabel" style="margin:10px 0 0"></p>
+      </div>
     </div>
   </div>
 
@@ -192,7 +199,10 @@ const RUB=[['A','Strong','Effect well established in humans: multiple RCTs or a 
  ['B','Moderate','Likely true with gaps: at least one good RCT, consistent smaller trials, or strong cohort data backed by trials.'],
  ['C','Weak','Plausible, not shown: observational data only, small or short trials, or mixed results.'],
  ['D','Unsupported','No meaningful human evidence for the claim, or good trials that found no effect.']];
-const SHAPES=['Capsule','Crystal lattice','Alpha helix','Fibre mesh','Lipid droplets','Glucose chain','Purine ring','Sun sphere','Polyene chain','Lactone ring','Chromanol tail','Naphthoquinone','Corrin ring','Pteridine chain','B-ring orbit','Fatty acid chain','Hydrated ion','Heme ring','Salt crystal','Root system'];
+const BODY=/*BODY*/[];
+const ZONES={brain:['Brain',[[0,.84,-.02,.11]]],eyes:['Eyes',[[0,.78,.07,.06]]],airways:['Airways',[[0,.62,.03,.07]]],heart:['Heart',[[.05,.42,.06,.1]]],liver:['Liver',[[-.08,.26,.06,.1]]],gut:['Gut',[[0,.12,.07,.15]]],kidneys:['Kidneys',[[0,.22,-.08,.11]]],pelvis:['Pelvis',[[0,-.02,.05,.11]]],muscles:['Muscles',[[.33,.42,0,.11],[-.33,.42,0,.11],[.1,-.25,0,.14],[-.1,-.25,0,.14]]],bones:['Bones',[[0,.15,-.1,.08],[0,.38,-.1,.08],[.1,-.62,0,.09],[-.1,-.62,0,.09]]],blood:['Blood',[[.05,.42,.06,.1],[.5,.4,0,.07],[-.5,.4,0,.07]]],nerves:['Nerves',[[0,.84,-.02,.11],[0,.3,-.1,.09]]]};
+const ACTS={creatine:['muscles','brain'],protein:['muscles'],fiber:['gut'],fat:['heart'],carbohydrates:['muscles','brain'],caffeine:['brain'],'vitamin-d':['bones'],'vitamin-a':['eyes'],'vitamin-c':['airways','blood'],'vitamin-e':['heart','liver'],'vitamin-k':['blood','bones'],'vitamin-b12':['nerves','blood'],folate:['blood','pelvis'],'b-complex':['brain','nerves'],'omega-3':['heart','brain'],magnesium:['muscles','heart'],iron:['blood'],electrolytes:['kidneys','muscles'],ashwagandha:['brain']};
+const SHAPES=['Capsule','Crystal lattice','Alpha helix','Fibre mesh','Lipid droplets','Glucose chain','Purine ring','Sun sphere','Polyene chain','Lactone ring','Chromanol tail','Naphthoquinone','Corrin ring','Pteridine chain','B-ring orbit','Fatty acid chain','Hydrated ion','Heme ring','Salt crystal','Root system','Human body'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const g=l=>`<span class="g g${l}" aria-label="Grade ${l}">${l}</span>`;
@@ -208,7 +218,10 @@ tiles.addEventListener('pointermove',e=>{if(reduce)return;const c=e.target.close
   c.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*14}deg)`});
 tiles.addEventListener('pointerout',e=>{const c=e.target.closest('.tile');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
 
-let setForm=()=>{};
+let setForm=()=>{},setZones=()=>{},actsTimer=0,curCat=null;
+function setMode(m,user){if(!curCat)return;clearTimeout(actsTimer);document.querySelectorAll('#acts button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===m));
+  if(m&&BODY.length){setForm(20,true,false);setZones(ACTS[curCat.id]||[])}else{setForm(curCat.shape,true,false);setZones(null)}}
+document.querySelectorAll('#acts button').forEach(b=>b.onclick=()=>setMode(+b.dataset.m,true));
 function route(){
   const h=location.hash.slice(1),cat=CATS.find(c=>c.id===h);
   document.querySelectorAll('#links a').forEach(a=>a.classList.toggle('on',a.dataset.id===h));
@@ -218,7 +231,7 @@ function route(){
       <h1 class="disp">FOOD + SUPPLEMENTS, GRADED BY <span class="hl">EVIDENCE.</span></h1>
       <p class="lede">Every claim gets a grade from A to D, with the studies linked. No hype, no affiliate links — just what the research shows, and what it doesn't.</p>
       <div class="cta"><a class="btn btn-ink" href="#index">Browse the index</a><a class="btn" href="#grading">How we grade</a></div>`;
-    setForm(0,false,true);
+    curCat=null;clearTimeout(actsTimer);$('#acts').hidden=true;setZones(null);setForm(0,false,true);
     if(h){const t=document.getElementById(h);t&&t.scrollIntoView()}else scrollTo(0,0);
     document.title='Human Fuel';return;
   }
@@ -246,7 +259,8 @@ function route(){
   $('#sources').innerHTML=ids.map(k=>{const s=SM[k],h=href(s);return `<li id="src-${esc(k)}"><span class="badge">${esc(s.study_type||'source')}</span>${s.industry_funded?'<span class="badge ind">Industry ties</span>':''}${esc(s.citation)} ${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(h.replace(/^https:\/\//,''))}</a>`:''}</li>`}).join('');
   const oq=cat.open_questions||[];$('#openq').hidden=!oq.length;$('#openq').innerHTML=`<h3>What the evidence can't answer yet</h3><ul class="list">${oq.map(q=>`<li>${esc(q)}</li>`).join('')}</ul>`;
   $('#pager').innerHTML=`<a class="btn" href="#${prev.id}">← ${esc(prev.name)}</a><a class="btn btn-ink" href="#${next.id}">${esc(next.name)} →</a>`;
-  setForm(cat.shape,true,false);scrollTo(0,0);document.title=`${cat.name} · Human Fuel`;
+  curCat=cat;$('#acts').hidden=!BODY.length;$('#actsLabel').textContent='Where it acts: '+(ACTS[cat.id]||[]).map(k=>ZONES[k][0]).join(' · ');
+  setMode(0);if(!reduce&&BODY.length)actsTimer=setTimeout(()=>setMode(1),4000);scrollTo(0,0);document.title=`${cat.name} · Human Fuel`;
 }
 document.addEventListener('click',e=>{const a=e.target.closest('a.cite');if(a){e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
 addEventListener('hashchange',route);
@@ -306,14 +320,17 @@ if(window.THREE){
    {const sg=[],grow=(p,dir,len,d)=>{const e=[p[0]+dir[0]*len,p[1]+dir[1]*len,p[2]+dir[2]*len];sg.push([p,e]);if(d<4){[[.55,.3],[-.5,.4],[.1,-.6]].forEach((t,i)=>{if(d>1&&i===2)return;const nd=[dir[0]+t[0]*.7,dir[1]-.15,dir[2]+t[1]*.7],l=Math.hypot(...nd);grow(e,nd.map(c=>c/l),len*.62,d+1)})}};
     grow([0,1.4,0],[0,-1,0],.9,0);shapes.push(build([[0,1.45,0,.12]],sg,.05,.03))}
   }
+  if(BODY.length===N)shapes.push(BODY.map(p=>[p[0]*.00165,p[1]*.00165,p[2]*.00165]));
   const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,50);cam.position.z=6.2;
   const ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});const mob=matchMedia('(max-width: 700px)').matches;ren.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));
   const geo=new THREE.BufferGeometry(),pos=new Float32Array(N*3),col=new Float32Array(N*3),cur=new Float32Array(N*3),acc=new Uint8Array(N);
   for(let i=0;i<N;i++){const v=u(),d=2+Math.random()*2.5;cur[i*3]=v[0]*d;cur[i*3+1]=v[1]*d;cur[i*3+2]=v[2]*d;acc[i]=Math.random()<.07?1:0}
+  const accR=acc.slice();let zonesOn=false;
+  setZones=zs=>{zonesOn=!!zs;if(!zs){acc.set(accR)}else{const L=zs.flatMap(k=>ZONES[k][1]);for(let i=0;i<N;i++){const q=BODY[i];acc[i]=L.some(z=>Math.hypot(q[0]/1e3-z[0],q[1]/1e3-z[1],q[2]/1e3-z[2])<z[3]*1.3)?1:0}}paint()};
   geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
   const grp=new THREE.Group();grp.add(new THREE.Points(geo,new THREE.PointsMaterial({size:.034,vertexColors:true,sizeAttenuation:true})));scene.add(grp);
-  function paint(){const cs=getComputedStyle(document.body),ink=new THREE.Color(cs.color),red=new THREE.Color(cs.getPropertyValue('--red').trim()||'#D42A16');
-    for(let i=0;i<N;i++){const c=acc[i]?red:ink;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}geo.attributes.color.needsUpdate=true}
+  function paint(){const cs=getComputedStyle(document.body),ink=new THREE.Color(cs.color),pr=document.createElement('i');pr.style.color='var(--red)';document.body.appendChild(pr);const red=new THREE.Color(getComputedStyle(pr).color);pr.remove();
+    const dim=zonesOn?ink.clone().lerp(new THREE.Color(getComputedStyle(document.body).backgroundColor),.68):ink;for(let i=0;i<N;i++){const c=acc[i]?red:dim;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}geo.attributes.color.needsUpdate=true}
   paint();new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
   let form=0,locked=false,cycle=true;

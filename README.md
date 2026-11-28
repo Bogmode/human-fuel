@@ -17,7 +17,8 @@ Downgrade one step for industry-funded-only evidence or doses far above real-wor
 
 - `enrich/<id>.json` — one research file per category (schema in `enrich/BRIEF.md`)
 - `template.html` — the single-page site (Three.js particle specimens, hash routing)
-- `build.py` — injects every category JSON into the template → `index.html`
+- `assets/body-points.json` — 3,400 points sampled from a T-pose body model; drives the "Where it acts" view (organ zones per category in `template.html`, `ACTS`/`ZONES`)
+- `build.py` — injects every category JSON and the body cloud into the template → `index.html`
 
 ```
 python3 build.py   # rebuilds index.html
