@@ -329,7 +329,7 @@ if(window.THREE){
   setZones=zs=>{if(!zs){acc.set(accR)}else{const L=zs.flatMap(k=>ZONES[k][1]);for(let i=0;i<N;i++){const q=BODY[i];acc[i]=L.some(z=>Math.hypot(q[0]/1e3-z[0],q[1]/1e3-z[1],q[2]/1e3-z[2])<z[3])?1:0}}paint()};
   geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
   const grp=new THREE.Group();grp.add(new THREE.Points(geo,new THREE.PointsMaterial({size:.034,vertexColors:true,sizeAttenuation:true})));scene.add(grp);
-  function paint(){const cs=getComputedStyle(document.body),ink=new THREE.Color(cs.color),red=new THREE.Color(cs.getPropertyValue('--red').trim()||'#D42A16');
+  function paint(){const cs=getComputedStyle(document.body),ink=new THREE.Color(cs.color),pr=document.createElement('i');pr.style.color='var(--red)';document.body.appendChild(pr);const red=new THREE.Color(getComputedStyle(pr).color);pr.remove();
     for(let i=0;i<N;i++){const c=acc[i]?red:ink;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}geo.attributes.color.needsUpdate=true}
   paint();new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
