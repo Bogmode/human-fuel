@@ -1,0 +1,239 @@
+{
+  "id": "omega-3",
+  "name": "Omega-3",
+  "kind": "Supplement",
+  "encyclopedia": {
+    "what_it_is": "Omega-3 is a family of essential polyunsaturated fats. ALA is found mainly in plants; EPA and DHA are long-chain forms found mainly in oily fish and seafood, and the body converts ALA to EPA and DHA only to a limited extent.",
+    "how_it_works": "Omega-3 fats are part of cell membranes and are used to make signalling molecules. DHA is especially abundant in the brain and retina; prescription-dose EPA/DHA can lower blood triglycerides, but effects on clinical outcomes depend on the population and formulation.",
+    "food_sources": [
+      "Salmon, sardines, herring, Atlantic mackerel, trout and anchovies (EPA/DHA)",
+      "Flaxseed, chia, walnuts, canola oil and soybean oil (ALA)",
+      "Some eggs and other fortified foods (check label for EPA/DHA or ALA)",
+      "Algal oil (DHA, sometimes EPA)"
+    ],
+    "official_intake": [
+      {
+        "body": "EFSA",
+        "value": "250 mg/day EPA+DHA; pregnancy/lactation: +100–200 mg/day DHA",
+        "source": "efsa-drv"
+      },
+      {
+        "body": "NIH ODS (IOM AI)",
+        "value": "Adults: ALA 1.1–1.6 g/day; no EPA/DHA target",
+        "source": "ods"
+      }
+    ],
+    "upper_limit": {
+      "value": "None set for omega-3s; high-dose use needs clinical guidance",
+      "source": "ods"
+    },
+    "common_myths": [
+      {
+        "myth": "All omega-3 supplements prevent heart attacks",
+        "reality": "Routine supplementation has not consistently prevented major cardiovascular events. A specific prescription EPA treatment reduced events in a selected high-risk group on statins; that result does not establish the same benefit for over-the-counter fish oil.",
+        "source": "cochrane-cvd"
+      },
+      {
+        "myth": "ALA sources work just like fish for EPA and DHA",
+        "reality": "The body can make EPA and DHA from ALA, but this conversion is limited; oily fish supplies EPA and DHA directly.",
+        "source": "ods"
+      },
+      {
+        "myth": "Pregnancy means avoiding fish because of mercury",
+        "reality": "Health Canada lists several omega-3-rich, low-mercury fish choices. Follow its species-specific advice, especially for fresh/frozen tuna and canned albacore; its albacore limit does not apply to canned light tuna.",
+        "source": "mercury-ca"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "ALA",
+        "definition": "Alpha-linolenic acid, an essential plant-based omega-3 fat."
+      },
+      {
+        "term": "EPA",
+        "definition": "Eicosapentaenoic acid, a long-chain omega-3 found in seafood and some supplements."
+      },
+      {
+        "term": "DHA",
+        "definition": "Docosahexaenoic acid, a long-chain omega-3 important in brain and retinal membranes."
+      },
+      {
+        "term": "Icosapent ethyl",
+        "definition": "A prescription purified EPA product tested at 4 g/day in REDUCE-IT; it is not equivalent to ordinary mixed fish oil."
+      }
+    ]
+  },
+  "verdict": "Eating low-mercury oily fish is a practical way to obtain EPA and DHA. Supplements reliably lower triglycerides at therapeutic doses, but routine fish-oil capsules do not consistently prevent cardiovascular events; high-dose use should be clinician-guided because atrial-fibrillation risk rises in trials.",
+  "nums": [
+    [
+      "EFSA EPA+DHA",
+      "250 mg/day"
+    ],
+    [
+      "EFSA pregnancy DHA",
+      "+100–200 mg/day"
+    ],
+    [
+      "REDUCE-IT dose",
+      "4 g/day EPA"
+    ]
+  ],
+  "claims": [
+    {
+      "claim": "Prescription-dose EPA and EPA/DHA lower elevated triglycerides, but formulations and doses should be medically supervised.",
+      "suggested_grade": "A",
+      "why": "NIH ODS summarizes consistent triglyceride lowering at pharmacologic doses; these treatment doses are distinct from typical dietary intake and routine supplement use.",
+      "sources": [
+        "ods"
+      ]
+    },
+    {
+      "claim": "Omega-3 supplements should not be expected to prevent cardiovascular disease in the general population; prescription icosapent ethyl reduced events in selected high-risk statin-treated patients.",
+      "suggested_grade": "A",
+      "why": "The Cochrane review found little or no effect on major cardiovascular outcomes overall. VITAL found no significant reduction in its primary composite, STRENGTH was neutral, while REDUCE-IT found fewer ischemic events with 4 g/day purified EPA in patients with elevated triglycerides and cardiovascular disease or diabetes on statins.",
+      "sources": [
+        "cochrane-cvd",
+        "vital",
+        "reduce-it",
+        "strength"
+      ]
+    },
+    {
+      "claim": "Higher-dose omega-3 treatment increases atrial fibrillation risk in cardiovascular outcome trials.",
+      "suggested_grade": "B",
+      "why": "A meta-analysis of randomized cardiovascular trials found a stronger AF association above 1 g/day than at lower doses; this is a safety signal from trial populations, not proof that every user will develop AF.",
+      "sources": [
+        "af-meta"
+      ]
+    },
+    {
+      "claim": "Evidence that omega-3 supplements treat depression or prevent cognitive decline/dementia is uncertain.",
+      "suggested_grade": "C",
+      "why": "Cochrane judged depression evidence very low certainty and the average symptom effect unlikely clinically meaningful. NIH ODS summarizes inconsistent evidence for cognitive benefits; supplementation should not be presented as dementia prevention.",
+      "sources": [
+        "ods"
+      ]
+    },
+    {
+      "claim": "Pregnant people should include low-mercury seafood; DHA/EPA support fetal development, but supplements have not been shown to guarantee improved later cognition.",
+      "suggested_grade": "B",
+      "why": "EFSA sets an additional DHA intake during pregnancy and lactation, and Health Canada identifies low-mercury fish choices. Evidence for later child cognitive gains from supplementation is not definitive, so food-safety guidance and adequate diet remain central.",
+      "sources": [
+        "efsa-drv",
+        "mercury-ca",
+        "ods"
+      ]
+    },
+    {
+      "claim": "Retail omega-3 supplement oxidation varies; the clinical effects of consuming oxidized products remain unclear.",
+      "suggested_grade": "C",
+      "why": "A product-testing study found substantial variation across 72 sampled supplements, but it did not test health outcomes in people.",
+      "sources": [
+        "oxidation"
+      ]
+    }
+  ],
+  "flags": [
+    "High-dose omega-3 products may increase atrial fibrillation risk; discuss therapeutic dosing with a clinician.",
+    "Therapeutic doses may affect bleeding risk, especially alongside anticoagulants or antiplatelet medicines.",
+    "During pregnancy or breastfeeding, choose low-mercury fish and follow Health Canada limits for specified species; avoid assuming all tuna types have the same mercury advice.",
+    "Omega-3 oils can oxidize; retail product testing found substantial variation, but human health effects of oxidized supplements are unclear. Store products as labelled and do not use rancid-smelling oil. (oxidation)"
+  ],
+  "sources": [
+    {
+      "key": "ods",
+      "citation": "National Institutes of Health Office of Dietary Supplements. Omega-3 Fatty Acids: Fact Sheet for Health Professionals. Updated 2024.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+      "study_type": "fact sheet",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "efsa-drv",
+      "citation": "EFSA Panel on Dietetic Products, Nutrition and Allergies. Dietary Reference Values for nutrients: Summary report. EFSA Supporting Publications. 2017.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "mercury-ca",
+      "citation": "Health Canada. Mercury in Fish. Government of Canada. Updated 2023.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/environmental-contaminants/mercury/mercury-fish.html",
+      "study_type": "fact sheet",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "cochrane-cvd",
+      "citation": "Abdelhamid AS et al. Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev. 2020;3:CD003177.",
+      "pmid": "32114706",
+      "doi": "10.1002/14651858.CD003177.pub5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33403957/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "vital",
+      "citation": "Manson JE et al. Marine n−3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer. N Engl J Med. 2019;380:23-32.",
+      "pmid": "30415637",
+      "doi": "10.1056/NEJMoa1811403",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1811403",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "reduce-it",
+      "citation": "Bhatt DL et al. Effects of Icosapent Ethyl on Total Ischemic Events: From REDUCE-IT. J Am Coll Cardiol. 2019;73(22):2791-2802.",
+      "pmid": "30898607",
+      "doi": "10.1016/j.jacc.2019.02.032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30898607/",
+      "study_type": "RCT",
+      "industry_funded": true,
+      "verified": true
+    },
+    {
+      "key": "strength",
+      "citation": "Nicholls SJ et al. Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial. JAMA. 2020;324(22):2268-2280.",
+      "pmid": "33190147",
+      "doi": "10.1001/jama.2020.22258",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33190147/",
+      "study_type": "RCT",
+      "industry_funded": true,
+      "verified": true
+    },
+    {
+      "key": "af-meta",
+      "citation": "Gencer B et al. Association Between Omega-3 Fatty Acid Treatment and Atrial Fibrillation in Cardiovascular Outcome Trials: A Systematic Review and Meta-Analysis. Circulation. 2021.",
+      "pmid": "34057665",
+      "doi": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34057665/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "oxidation",
+      "citation": "Albert BB et al. A Multi-Year Rancidity Analysis of 72 Marine and Microalgal Oil Omega-3 Supplements. J Diet Suppl. 2023.",
+      "pmid": "37712532",
+      "doi": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37712532/",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    }
+  ],
+  "open_questions": [
+    "How much does oxidation measured in retail products affect human health outcomes?",
+    "Which groups, if any, benefit cognitively or for depression from EPA/DHA beyond established care?"
+  ],
+  "confidence_notes": "Health Canada does not set a general EPA/DHA numeric target in the cited material; the listed adult AI is the IOM/NIH ALA value, while EFSA's 250 mg/day applies to combined EPA+DHA. REDUCE-IT's cardiovascular result is specific to prescription icosapent ethyl in a high-risk treated population and is industry-funded (Amarin affiliations); it should not be generalized to ordinary fish oil. AF meta-analysis publication details were confirmed by the PubMed search/open result but a detailed PubMed page extraction was unavailable. The oxidation paper measured retail products, not clinical health effects; its title/authors/year were confirmed on PubMed, and DOI fields are left blank where they were not confirmed."
+}

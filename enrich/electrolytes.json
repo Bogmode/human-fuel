@@ -1,0 +1,218 @@
+{
+  "id": "electrolytes",
+  "name": "Electrolytes & hydration",
+  "kind": "Micronutrient",
+  "encyclopedia": {
+    "what_it_is": "Sodium, potassium and chloride are charged minerals (electrolytes) found in body fluids and foods. They help regulate fluid balance, nerve signals and muscle activity; ordinary diets supply them, while needs can change with illness, heat and prolonged heavy sweating.",
+    "how_it_works": "The kidneys and hormones keep electrolyte and water levels within a narrow range. Sodium and chloride are the main electrolytes outside cells, while potassium is concentrated inside cells; drinking too much water during prolonged exercise can dilute blood sodium, and losses from diarrhoea can cause dehydration.",
+    "food_sources": [
+      "Sodium and chloride: table salt, bread, cheese, soups and many packaged foods",
+      "Potassium: potatoes, beans, lentils, tomatoes, leafy vegetables, fruit, dairy and fish",
+      "Water: drinking water, other beverages and moisture in foods"
+    ],
+    "official_intake": [
+      {
+        "body": "Health Canada",
+        "value": "Sodium AI: 1,500 mg/day for adults; CDRR: reduce above 2,300 mg/day (19–50 y). Child values vary by age.",
+        "source": "hc-dri"
+      },
+      {
+        "body": "Health Canada",
+        "value": "Potassium AI: 3,400 mg/day (men) and 2,600 mg/day (women), adults 19+.",
+        "source": "hc-dri"
+      },
+      {
+        "body": "Health Canada",
+        "value": "Chloride AI: 2,300 mg/day for adults 19–50 y.",
+        "source": "hc-dri"
+      }
+    ],
+    "upper_limit": {
+      "value": "Sodium: no UL established; CDRR is 2,300 mg/day for adults. Potassium and chloride ULs are not established for healthy adults.",
+      "source": "hc-dri"
+    },
+    "common_myths": [
+      {
+        "myth": "Everyone needs to drink eight glasses of plain water every day.",
+        "reality": "There is no single fluid target that fits everyone. Water needs vary with body size, activity and conditions, and total water comes from beverages and food as well as plain water.",
+        "source": "national-academies-water"
+      },
+      {
+        "myth": "Urine colour alone tells you exactly how hydrated you are.",
+        "reality": "Darker urine can be a useful rough clue, especially for tracking patterns, but a single colour reading has limits and should not be treated as a precise diagnosis.",
+        "source": "urine-colour-review"
+      },
+      {
+        "myth": "Sports drinks or electrolyte powders are always better than water for exercise.",
+        "reality": "For ordinary activity and short exercise, water and usual meals are generally adequate. Carbohydrate-electrolyte drinks may help in prolonged or heavy exercise and post-exercise rehydration, but products are not interchangeable and excess fluid can be harmful.",
+        "source": "exercise-rehydration-review"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Adequate Intake (AI)",
+        "definition": "A reference intake used when evidence is not sufficient to set a Recommended Dietary Allowance."
+      },
+      {
+        "term": "Chronic Disease Risk Reduction Intake (CDRR)",
+        "definition": "An intake level above which reducing sodium is expected to lower chronic disease risk in apparently healthy people."
+      },
+      {
+        "term": "Exercise-associated hyponatraemia (EAH)",
+        "definition": "Abnormally low blood sodium during or within 24 hours after exercise, often linked to drinking more fluid than the body can clear."
+      },
+      {
+        "term": "Oral rehydration solution (ORS)",
+        "definition": "A measured mixture of glucose and salts in water that helps replace fluid and electrolytes lost through diarrhoea."
+      }
+    ]
+  },
+  "verdict": "Most people can meet routine electrolyte needs with food and drink to thirst. Targeted replacement can be useful during prolonged heavy sweating or diarrhoeal dehydration, but high-potassium salt substitutes and overdrinking carry real risks for some people.",
+  "nums": [
+    ["Sodium AI (adult)", "1,500 mg/day"],
+    ["Sodium CDRR", "2,300 mg/day"],
+    ["Water sources", "Beverages + food"]
+  ],
+  "claims": [
+    {
+      "claim": "Health Canada sets an adult sodium AI of 1,500 mg/day and advises reducing intake above the CDRR of 2,300 mg/day; these are reference values, not a prescription for every individual's needs.",
+      "suggested_grade": "A",
+      "why": "Health Canada's DRI table gives these values and defines the CDRR as the level above which reducing sodium is expected to reduce chronic disease risk. The table also shows age-specific child values.",
+      "sources": ["hc-dri"]
+    },
+    {
+      "claim": "The fixed 'eight glasses of plain water' rule is not a universal requirement, and urine colour is only a rough hydration clue.",
+      "suggested_grade": "B",
+      "why": "National Academies guidance states water needs vary and total water includes food and all beverages. A systematic review found urine colour has practical value but is not a perfect stand-alone measure.",
+      "sources": ["national-academies-water", "urine-colour-review"]
+    },
+    {
+      "claim": "Sweat sodium losses differ widely between athletes; electrolyte drinks may help with prolonged strenuous exercise, while routine powders are not established as necessary for everyday hydration.",
+      "suggested_grade": "C",
+      "why": "A sports medicine review documents substantial within- and between-person variation and methodological limits in sweat testing. A systematic review found possible rehydration benefits from carbohydrate-electrolyte drinks after exercise, but results varied and plain water remained an acceptable alternative when available.",
+      "sources": ["sweat-review", "exercise-rehydration-review"]
+    },
+    {
+      "claim": "During prolonged exercise, drinking beyond thirst can cause exercise-associated hyponatraemia; sports drinks do not make excessive drinking safe.",
+      "suggested_grade": "B",
+      "why": "International consensus identifies excess fluid intake and impaired water clearance as central causes and recommends avoiding overdrinking. Both water and typical sports drinks can be hypotonic relative to blood and can contribute when taken in excess.",
+      "sources": ["eah-consensus"]
+    },
+    {
+      "claim": "Increasing potassium intake can lower blood pressure in some people, and potassium-based salt substitutes lowered cardiovascular events in a large high-risk trial, but they are unsafe for some people with impaired potassium handling.",
+      "suggested_grade": "B",
+      "why": "A meta-analysis of randomized trials found a non-linear blood-pressure response to potassium, with effects varying by dose and participant characteristics. SSaSS found fewer strokes and major cardiovascular events with a potassium-enriched salt substitute in older or previously affected high-risk adults; the result does not establish safety for people with kidney disease or potassium-raising medicines.",
+      "sources": ["potassium-bp-meta", "ssass"]
+    },
+    {
+      "claim": "For mild to moderate dehydration from acute diarrhoea, reduced-osmolarity oral rehydration solution is preferred over relying on plain water alone.",
+      "suggested_grade": "A",
+      "why": "The IDSA guideline recommends reduced-osmolarity ORS as first-line treatment for mild to moderate dehydration in infants, children and adults. Sodium-glucose transport in the intestine continues during diarrhoea and supports water absorption.",
+      "sources": ["idsa-diarrhoea"]
+    }
+  ],
+  "flags": [
+    "Potassium-based salt substitutes and potassium supplements can cause dangerous hyperkalaemia in chronic kidney disease or with medicines that retain potassium, including ACE inhibitors, ARBs and potassium-sparing diuretics; check with a clinician or pharmacist.",
+    "SSaSS studied a specific high-risk population in rural China and excluded people with serious kidney disease; its findings should not be generalized to everyone without considering safety.",
+    "During endurance exercise, avoid forced drinking beyond thirst. Confusion, severe headache, vomiting, seizure or collapse during or after exercise needs urgent medical assessment.",
+    "Diarrhoea with severe dehydration, shock, altered mental status, or inability to keep ORS down requires urgent medical care; severe dehydration may need intravenous fluids.",
+    "Electrolyte powders vary in sodium, potassium, sugar and other ingredients; check the label and avoid assuming more electrolytes provide extra benefit."
+  ],
+  "sources": [
+    {
+      "key": "hc-dri",
+      "citation": "Health Canada. Dietary reference intakes tables: Reference values for elements. 2025.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-elements.html",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "national-academies-water",
+      "citation": "Institute of Medicine. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate. 2005.",
+      "pmid": "",
+      "doi": "10.17226/10925",
+      "url": "https://nap.nationalacademies.org/read/10925/chapter/2",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "urine-colour-review",
+      "citation": "Kostelnik SB et al. The Validity of Urine Color as a Hydration Biomarker within the General Adult Population and Athletes: A Systematic Review. J Am Coll Nutr. 2021;40(2):172-179.",
+      "pmid": "32330109",
+      "doi": "10.1080/07315724.2020.1750073",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32330109/",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "sweat-review",
+      "citation": "Baker LB. Sweating Rate and Sweat Sodium Concentration in Athletes: A Review of Methodology and Intra/Interindividual Variability. Sports Med. 2017;47(Suppl 1):S111-S128.",
+      "pmid": "",
+      "doi": "10.1007/s40279-017-0691-5",
+      "url": "https://link.springer.com/article/10.1007/s40279-017-0691-5",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "eah-consensus",
+      "citation": "Hew-Butler T et al. Statement of the 3rd International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. Br J Sports Med. 2015;49(22):1432-1446.",
+      "pmid": "26227507",
+      "doi": "10.1136/bjsports-2015-095004",
+      "url": "https://bjsm.bmj.com/content/49/22/1432",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "exercise-rehydration-review",
+      "citation": "Borra V et al. Oral Rehydration Beverages for Treating Exercise-Associated Dehydration: A Systematic Review, Part I. Carbohydrate-Electrolyte Solutions. J Athl Train. 2025;60(1):34-54.",
+      "pmid": "38116803",
+      "doi": "10.4085/1062-6050-0682.22",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11789749/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "potassium-bp-meta",
+      "citation": "Filippini T et al. Potassium Intake and Blood Pressure: A Dose-Response Meta-Analysis of Randomized Controlled Trials. J Am Heart Assoc. 2020;9(12):e015719.",
+      "pmid": "32500831",
+      "doi": "10.1161/JAHA.119.015719",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32500831/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "ssass",
+      "citation": "Neal B et al. Effect of Salt Substitution on Cardiovascular Events and Death. N Engl J Med. 2021;385(12):1067-1077.",
+      "pmid": "34459569",
+      "doi": "10.1056/NEJMoa2105675",
+      "url": "https://www.nejm.org/doi/full/10.1056/nejmoa2105675",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "idsa-diarrhoea",
+      "citation": "Shane AL et al. 2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea. Clin Infect Dis. 2017;65(12):e45-e80.",
+      "pmid": "29053792",
+      "doi": "10.1093/cid/cix669",
+      "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    }
+  ],
+  "open_questions": [
+    "There is no universally useful daily electrolyte target for athletes because sweat rate, sweat sodium, diet, environment and exercise duration vary; personalized assessment may be relevant for prolonged heavy sweating.",
+    "The SSaSS result supports potassium-enriched salt substitution in its studied high-risk setting, but the optimal implementation and safety for people with kidney impairment or potassium-raising medicines require individualized advice."
+  ],
+  "confidence_notes": "All eight sources were opened and their titles, authors or issuing bodies, and publication years were checked. The Health Canada table reports adult sodium AI 1,500 mg/day and CDRR 2,300 mg/day; CDRR values differ for some older adult groups and children, so the main text states the common adult value and flags age variation. The claim about routine electrolyte powders is a cautious inference from general hydration and sports rehydration evidence; no direct trial of marketing claims for the broad powder category was identified. SSaSS included a potassium salt substitute partly donated by a manufacturer in years 3–4, but the trial was publicly funded; accordingly it is marked not industry-funded, with the donation disclosed here."
+}

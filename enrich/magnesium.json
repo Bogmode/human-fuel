@@ -1,0 +1,237 @@
+{
+  "id": "magnesium",
+  "name": "Magnesium",
+  "kind": "Micronutrient",
+  "encyclopedia": {
+    "what_it_is": "Magnesium is an essential mineral used in hundreds of enzyme reactions, including energy production, nerve signalling and muscle function. Most body magnesium is stored in bones and soft tissues; blood levels do not fully represent total body stores.",
+    "how_it_works": "Magnesium helps enzymes use energy and supports normal electrical activity in nerves and muscles. Supplement forms differ in elemental magnesium, solubility and bowel effects; citrate has shown greater absorption than oxide in small human comparisons, while evidence does not establish a special advantage for glycinate.",
+    "food_sources": [
+      "Pumpkin seeds, chia seeds and almonds",
+      "Spinach and other leafy greens",
+      "Beans, soy foods and whole grains"
+    ],
+    "official_intake": [
+      {
+        "body": "Health Canada",
+        "value": "Adults: RDA 400–420 mg/day (men), 310–320 mg/day (women); from all sources",
+        "source": "hc-dri"
+      },
+      {
+        "body": "Health Canada",
+        "value": "Supplemental UL: 350 mg/day for adults; does not include food or water",
+        "source": "hc-dri"
+      }
+    ],
+    "upper_limit": {
+      "value": "350 mg/day from supplements and medications for adults; food magnesium excluded",
+      "source": "hc-dri"
+    },
+    "common_myths": [
+      {
+        "myth": "Everyone with poor sleep should take magnesium.",
+        "reality": "Trials of magnesium for insomnia and sleep have inconsistent findings and low or very low certainty; routine use is not established.",
+        "source": "sleep-review"
+      },
+      {
+        "myth": "Magnesium reliably prevents ordinary night-time leg cramps.",
+        "reality": "Cochrane found it unlikely to provide clinically meaningful prevention for older adults with idiopathic cramps.",
+        "source": "cramps"
+      },
+      {
+        "myth": "All magnesium forms are absorbed equally, or glycinate is proven best.",
+        "reality": "Citrate was better absorbed than oxide in small comparative studies; robust comparative evidence for glycinate is lacking.",
+        "source": "bioavailability"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Elemental magnesium",
+        "definition": "The amount of magnesium mineral supplied by a compound; compare this amount on supplement labels."
+      },
+      {
+        "term": "RDA",
+        "definition": "Average daily intake target intended to meet the needs of nearly all healthy people in a life-stage group."
+      },
+      {
+        "term": "UL",
+        "definition": "Highest usual daily intake unlikely to cause harm for nearly all healthy people; the magnesium UL applies to supplemental and medicinal sources."
+      },
+      {
+        "term": "Hypomagnesemia",
+        "definition": "An abnormally low magnesium concentration in the blood."
+      }
+    ]
+  },
+  "verdict": "Meet magnesium needs primarily through food. Supplements can be useful for a diagnosed deficiency or selected indications, but sleep, cramp and glucose benefits are uncertain; people with kidney impairment and those using interacting medicines need clinical advice.",
+  "nums": [
+    [
+      "Supplement UL",
+      "350 mg/day"
+    ],
+    [
+      "Men RDA",
+      "400–420 mg/day"
+    ],
+    [
+      "Women RDA",
+      "310–320 mg/day"
+    ]
+  ],
+  "claims": [
+    {
+      "claim": "Magnesium is not established as a routine treatment for insomnia or poor sleep.",
+      "suggested_grade": "C",
+      "why": "A 2026 systematic review of adult RCTs found inconsistent outcomes and low to very low certainty; some subjective measures improved, while other placebo-controlled results were null.",
+      "sources": [
+        "sleep-review"
+      ]
+    },
+    {
+      "claim": "Magnesium does not meaningfully prevent common idiopathic cramps in older adults.",
+      "suggested_grade": "A",
+      "why": "Cochrane judged clinically meaningful prophylaxis unlikely in older adults; exercise-cramp RCTs were not found and pregnancy findings remain uncertain.",
+      "sources": [
+        "cramps"
+      ]
+    },
+    {
+      "claim": "Supplemental magnesium may modestly lower blood pressure, especially in some hypertensive or magnesium-deficient groups.",
+      "suggested_grade": "B",
+      "why": "A 2025 meta-analysis of 38 RCTs reported average reductions of about 2.8/2.1 mm Hg, but heterogeneity was high and normotensive groups did not show statistically significant effects.",
+      "sources": [
+        "bp"
+      ]
+    },
+    {
+      "claim": "Magnesium may help prevent migraine, but adult evidence is limited and uncertain.",
+      "suggested_grade": "C",
+      "why": "A systematic review/meta-analysis found no significant reduction in migraine severity in adults and rated the evidence low strength; clinical use above the UL should be supervised.",
+      "sources": [
+        "migraine",
+        "ods"
+      ]
+    },
+    {
+      "claim": "Evidence is insufficient to recommend magnesium supplements for routine glucose control in type 2 diabetes.",
+      "suggested_grade": "C",
+      "why": "An 18-RCT meta-analysis found a small fasting-glucose signal in diabetes but substantial heterogeneity; NIH ODS notes few short trials with conflicting results and no routine recommendation.",
+      "sources": [
+        "diabetes",
+        "ods"
+      ]
+    },
+    {
+      "claim": "Magnesium oxide can relieve chronic idiopathic constipation, but evidence is limited and kidney impairment raises toxicity risk.",
+      "suggested_grade": "B",
+      "why": "The AGA/ACG guideline conditionally suggests magnesium oxide based on limited, very-low-certainty evidence; studies tested oxide, not citrate or glycinate, and warn of hypermagnesemia in significant renal impairment.",
+      "sources": [
+        "constipation"
+      ]
+    }
+  ],
+  "flags": [
+    "Long-term proton pump inhibitor use can cause low magnesium; risk may be greater with prolonged use.",
+    "Loop and thiazide diuretics can increase urinary magnesium loss; potassium-sparing diuretics can reduce it.",
+    "Magnesium can reduce absorption of tetracycline and quinolone antibiotics and oral bisphosphonates; follow medication-specific spacing advice.",
+    "Reduced kidney function can impair magnesium clearance and allow dangerous accumulation, especially with laxatives or high-dose supplements.",
+    "High supplemental doses commonly cause diarrhoea, nausea and abdominal cramps; toxicity can cause low blood pressure, breathing difficulty and abnormal heart rhythm.",
+    "Chronic heavy alcohol use and type 2 diabetes are associated with increased deficiency risk."
+  ],
+  "sources": [
+    {
+      "key": "hc-dri",
+      "citation": "Health Canada. Dietary reference intakes tables: Reference values for elements. n.d.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-elements.html",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "ods",
+      "citation": "National Institutes of Health, Office of Dietary Supplements. Magnesium: Health Professional Fact Sheet. n.d.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://ods.od.nih.gov/factsheets/magnesium-HealthProfessional/",
+      "study_type": "fact sheet",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "sleep-review",
+      "citation": "Lopresti AL, Smith SJ, Drummond PD. Magnesium Supplementation for Sleep in Adults: A Systematic Review of Randomized Controlled Trials. J Diet Suppl. 2026;23(5):553-581.",
+      "pmid": "",
+      "doi": "10.1080/19390211.2026.2719670",
+      "url": "https://doi.org/10.1080/19390211.2026.2719670",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "cramps",
+      "citation": "Garrison SR, Korownyk CS, Kolber MR, et al. Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev. 2020;9:CD009402.",
+      "pmid": "32956536",
+      "doi": "10.1002/14651858.CD009402.pub3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32956536/",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "bp",
+      "citation": "Argeros Z, Xu X, Bhandari B, et al. Magnesium Supplementation and Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Hypertension. 2025;82(11):1844-1856.",
+      "pmid": "41000008",
+      "doi": "10.1161/HYPERTENSIONAHA.125.25129",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41000008/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "migraine",
+      "citation": "Okoli GN, Rabbani R, Kashani HH, et al. Vitamins and Minerals for Migraine Prophylaxis: A Systematic Review and Meta-analysis. Can J Neurol Sci. 2019;46(2):224-233.",
+      "pmid": "30764890",
+      "doi": "10.1017/cjn.2018.394",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30764890/",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "diabetes",
+      "citation": "Veronese N, Watutantrige-Fernando S, Luchini C, et al. Effect of magnesium supplementation on glucose metabolism in people with or at risk of diabetes: a systematic review and meta-analysis of double-blind randomized controlled trials. Eur J Clin Nutr. 2016;70(12):1354-1359.",
+      "pmid": "27530471",
+      "doi": "10.1038/ejcn.2016.154",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27530471/",
+      "study_type": "review",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "constipation",
+      "citation": "Chang L, Chey WD, Imdad A, et al. American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation. Gastroenterology. 2023;164(7):1086-1106.",
+      "pmid": "",
+      "doi": "10.1053/j.gastro.2023.03.214",
+      "url": "https://doi.org/10.1053/j.gastro.2023.03.214",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "bioavailability",
+      "citation": "Kappeler D, Heimbeck I, Herpich C, et al. Higher bioavailability of magnesium citrate as compared to magnesium oxide shown by evaluation of urinary excretion and serum levels after single-dose administration in a randomized cross-over study. BMC Nutr. 2017;3:7.",
+      "pmid": "",
+      "doi": "10.1186/s40795-016-0121-3",
+      "url": "https://link.springer.com/article/10.1186/s40795-016-0121-3",
+      "study_type": "RCT",
+      "industry_funded": true,
+      "verified": true
+    }
+  ],
+  "open_questions": [
+    "Direct head-to-head clinical outcome evidence for magnesium glycinate versus citrate or oxide is sparse.",
+    "Benefits of magnesium for migraine may differ by migraine subtype and baseline magnesium status; robust adult trials are still limited."
+  ],
+  "confidence_notes": "Health Canada’s DRI table gives sex- and age-specific magnesium RDAs (adult men 400–420 mg/day; women 310–320 mg/day) and a 350 mg/day UL from pharmacological agents; the UL excludes food and water. The Health Canada table and NIH ODS fact sheet pages do not display a publication year or named individual author in the opened view, so these are cited institutionally as n.d. The 2026 sleep review reports evidence searched through 1 June 2026. The Kappeler citrate-versus-oxide bioavailability study was funded by Verla-Pharm, whose involvement included study design and publication decision; this is flagged as industry-funded. Its single-dose sample of 20 healthy men does not establish clinical superiority. Direct head-to-head clinical outcome evidence for magnesium glycinate versus citrate or oxide is sparse."
+}

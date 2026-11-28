@@ -1,0 +1,190 @@
+{
+  "id": "iron",
+  "name": "Iron",
+  "kind": "Micronutrient",
+  "encyclopedia": {
+    "what_it_is": "Iron is an essential mineral used to make haemoglobin, the red blood cell protein that carries oxygen, and myoglobin, which helps supply oxygen to muscle. Food contains haem iron, mainly in meat and seafood, and non-haem iron, found in plant foods and fortified grains; the body generally absorbs haem iron more readily.",
+    "how_it_works": "The intestine adjusts iron uptake to the body's needs, and iron is recycled from old red blood cells. Vitamin C and meat, poultry, or seafood can increase absorption of non-haem iron, while phytates and polyphenols can reduce it; calcium may reduce absorption of both forms. Iron deficiency can develop before haemoglobin falls, so a normal haemoglobin result alone does not rule out low iron stores.",
+    "food_sources": [
+      "Meat and seafood (haem iron)",
+      "Beans, lentils, tofu, nuts, and vegetables (non-haem iron)",
+      "Iron-fortified cereals and breads (non-haem iron)"
+    ],
+    "official_intake": [
+      {
+        "body": "Health Canada",
+        "value": "RDA: men 8; women 18; pregnancy 27 mg/day (ages 19–50); vegetarian requirement 1.8×",
+        "source": "hc_dri"
+      }
+    ],
+    "upper_limit": {
+      "value": "45 mg/day adults; 40–45 mg/day children",
+      "source": "hc_dri"
+    },
+    "common_myths": [
+      {
+        "myth": "Iron deficiency always means anaemia.",
+        "reality": "Iron stores can be low while haemoglobin remains in the normal range; deficiency without anaemia has been studied in fatigue trials.",
+        "source": "fatigue_rct"
+      },
+      {
+        "myth": "Plant iron is absorbed just as readily as iron from meat.",
+        "reality": "Haem iron is generally more bioavailable. Vitamin C and animal foods can improve non-haem iron absorption.",
+        "source": "ods_iron"
+      },
+      {
+        "myth": "Everyone should take iron to improve energy or exercise performance.",
+        "reality": "Supplementation can reduce self-reported fatigue in iron-deficient, non-anaemic adults, but objective exercise-capacity benefits are unclear; excess iron can be harmful.",
+        "source": "fatigue_meta"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Haem iron",
+        "definition": "Iron in animal foods such as meat and seafood; typically absorbed more readily than non-haem iron."
+      },
+      {
+        "term": "Non-haem iron",
+        "definition": "Iron in plant foods and fortified grains; absorption varies with other foods in the meal."
+      },
+      {
+        "term": "Ferritin",
+        "definition": "A blood protein commonly measured to assess the body's stored iron."
+      },
+      {
+        "term": "Hepcidin",
+        "definition": "A hormone that helps regulate iron absorption and release into the bloodstream."
+      }
+    ]
+  },
+  "verdict": "Iron is essential, but supplementation is most useful when deficiency or increased need is established. Fatigue may improve in non-anaemic people with low iron, while performance benefits are less certain; excess intake and accidental child ingestion can be dangerous.",
+  "nums": [
+    ["RDA: men 19–50", "8 mg/day"],
+    ["RDA: women 19–50", "18 mg/day"],
+    ["Pregnancy RDA", "27 mg/day"]
+  ],
+  "claims": [
+    {
+      "claim": "Haem iron from meat and seafood is generally more bioavailable than non-haem iron from plant foods; vitamin C can improve non-haem iron absorption.",
+      "suggested_grade": "A",
+      "why": "The NIH fact sheet describes the different food sources and consistent absorption effects. Phytates and polyphenols inhibit non-haem absorption, and calcium may affect both forms.",
+      "sources": ["ods_iron"]
+    },
+    {
+      "claim": "Iron deficiency without anaemia may contribute to fatigue, and iron treatment can reduce self-reported fatigue in some iron-deficient adults.",
+      "suggested_grade": "B",
+      "why": "A randomized trial in menstruating women with low ferritin and normal haemoglobin found a modest fatigue improvement versus placebo. A systematic review also found reduced self-reported fatigue, but not improved objective exercise capacity.",
+      "sources": ["fatigue_rct", "fatigue_meta"]
+    },
+    {
+      "claim": "Daily iron supplementation in pregnancy reduces maternal anaemia at term, while effects on other maternal and infant outcomes are less certain.",
+      "suggested_grade": "A",
+      "why": "The Cochrane review pooled randomized trials and concluded supplementation reduces maternal anaemia and iron deficiency; evidence for other outcomes was less clear.",
+      "sources": ["pregnancy_cochrane"]
+    },
+    {
+      "claim": "Oral iron supplementation improves iron status in athletes, but improved athletic performance is not established for all athletes.",
+      "suggested_grade": "B",
+      "why": "A systematic review and meta-analysis of randomized trials assessed blood iron parameters and physical performance. Findings support iron-status improvement, while performance conclusions are less certain and should not be generalized to iron-replete athletes.",
+      "sources": ["athlete_meta"]
+    },
+    {
+      "claim": "Alternate-day dosing can reduce hepcidin and gastrointestinal side effects compared with consecutive-day dosing in iron-depleted women, without clearly raising ferritin at equal total doses.",
+      "suggested_grade": "B",
+      "why": "A double-blind randomized trial found similar final ferritin and fewer gastrointestinal symptoms with alternate-day dosing. The result comes from iron-depleted women and does not establish the best treatment schedule for every patient group.",
+      "sources": ["alternate_day_rct"]
+    },
+    {
+      "claim": "People with hereditary haemochromatosis or iron overload should avoid unsupervised iron supplements; accidental iron overdose is a serious poisoning risk for young children.",
+      "suggested_grade": "A",
+      "why": "NIH ODS describes iron accumulation and organ damage in hereditary haemochromatosis, recommends avoiding iron supplements, and identifies accidental ingestion as a potentially fatal hazard in children under six.",
+      "sources": ["ods_iron"]
+    }
+  ],
+  "flags": [
+    "Health Canada's adult UL is 45 mg/day; ULs for children are 40–45 mg/day by age. The UL is not a treatment ceiling when a clinician prescribes treatment.",
+    "Health Canada lists iron RDAs of 8 mg/day for men and postmenopausal women, 18 mg/day for menstruating women ages 19–50, and 27 mg/day during pregnancy; its table notes vegetarian requirements are 1.8 times higher because of lower bioavailability.",
+    "Tea and coffee polyphenols can inhibit non-haem iron absorption; calcium may inhibit absorption of both haem and non-haem iron. These meal effects do not necessarily determine long-term iron status in otherwise healthy people.",
+    "Vitamin C can increase non-haem iron absorption, but people with hereditary haemochromatosis or iron overload should avoid iron supplements and seek clinician guidance about supplemental vitamin C.",
+    "Keep iron supplements securely out of children's reach. Acute overdose can cause severe illness or death; seek urgent poison-control or emergency guidance after a suspected ingestion.",
+    "Athletes with fatigue or suspected low iron should not assume supplementation will improve performance; diagnosis and monitoring matter, and iron repletion should be guided by a qualified clinician."
+  ],
+  "sources": [
+    {
+      "key": "hc_dri",
+      "citation": "Health Canada. Dietary reference intakes tables: Reference values for elements. 2025.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-elements.html",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "ods_iron",
+      "citation": "National Institutes of Health Office of Dietary Supplements. Iron: Fact Sheet for Health Professionals. 2025.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+      "study_type": "fact sheet",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "pregnancy_cochrane",
+      "citation": "Peña-Rosas JP, De-Regil LM, Garcia-Casal MN, Dowswell T. Daily oral iron supplementation during pregnancy. Cochrane Database Syst Rev. 2015;(7):CD004736.",
+      "pmid": "26198451",
+      "doi": "10.1002/14651858.CD004736.pub5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26198451/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": false
+    },
+    {
+      "key": "fatigue_rct",
+      "citation": "Vaucher P, Druais PL, Waldvogel S, Favrat B. Effect of iron supplementation on fatigue in nonanemic menstruating women with low ferritin: a randomized controlled trial. CMAJ. 2012;184(11):1247-1254.",
+      "pmid": "22777991",
+      "doi": "10.1503/cmaj.110950",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22777991/",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "fatigue_meta",
+      "citation": "Houston BL, Hurrie D, Graham J, et al. Efficacy of iron supplementation on fatigue and physical capacity in non-anaemic iron-deficient adults: a systematic review of randomised controlled trials. BMJ Open. 2018;8(4):e019240.",
+      "pmid": "29626044",
+      "doi": "10.1136/bmjopen-2017-019240",
+      "url": "https://bmjopen.bmj.com/content/8/4/e019240",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "athlete_meta",
+      "citation": "Šmid AN, Golja P, Hadžić V, Abazović E, Drole K, Paravlic AH. Effects of Oral Iron Supplementation on Blood Iron Status in Athletes: A Systematic Review, Meta-Analysis and Meta-Regression of Randomized Controlled Trials. Sports Med. 2024;54:1231-1247.",
+      "pmid": "38407751",
+      "doi": "10.1007/s40279-024-01992-8",
+      "url": "https://link.springer.com/article/10.1007/s40279-024-01992-8",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "alternate_day_rct",
+      "citation": "von Siebenthal HK, Gessler S, Vallelian F, et al. Alternate day versus consecutive day oral iron supplementation in iron-depleted women: a randomized double-blind placebo-controlled study. eClinicalMedicine. 2023;65:102286.",
+      "pmid": "38021373",
+      "doi": "10.1016/j.eclinm.2023.102286",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10659995/",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    }
+  ],
+  "open_questions": [
+    "For non-anaemic iron deficiency, which laboratory thresholds and patient symptoms best identify people likely to benefit from treatment?",
+    "Which oral iron schedule best balances clinical recovery, tolerance, and adherence across different patient groups, including pregnancy and iron-deficiency anaemia?",
+    "How much does iron supplementation improve objective athletic performance in iron-deficient athletes, and which deficiency thresholds predict benefit?"
+  ],
+  "confidence_notes": "Health Canada table values and the vegetarian 1.8 adjustment were checked against the official table. The Cochrane 2015 pregnancy review's PubMed record search result supplied its title, authors, year, PMID, and DOI, but direct page extraction returned no record text; it is marked verified:false for transparency. The alternate-day trial was in iron-depleted women, so its dosing result should not be generalized to every clinical population. Tea and coffee are discussed as sources of polyphenols that inhibit non-haem absorption; practical effect varies by meal and baseline iron status."
+}
