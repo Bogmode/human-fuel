@@ -1,192 +1,193 @@
 {
-  "id": "ashwagandha",
-  "name": "Ashwagandha",
-  "kind": "Supplement",
-  "encyclopedia": {
-    "what_it_is": "Ashwagandha (Withania somnifera) is a medicinal plant whose roots, and sometimes leaves or whole plant, are used in traditional preparations and modern supplements. Human trials have mostly tested concentrated, standardized root extracts, so results for one preparation may not apply to another.",
-    "how_it_works": "Its active compounds include withanolides, but how they produce any effects in people is not established. Small trials suggest some extracts may influence stress ratings, sleep, and hormone measures; this does not show that the herb treats an anxiety disorder or corrects a hormone problem.",
-    "food_sources": [],
-    "official_intake": [
-      {
-        "body": "Health Canada",
-        "value": "Traditional Ayurvedic monograph: 2–6 g dried root daily; not a universal evidence-based dose",
-        "source": "hcmon"
-      }
-    ],
-    "upper_limit": {
-      "value": "None set",
-      "source": "hcmon"
-    },
-    "common_myths": [
-      {
-        "myth": "Any ashwagandha supplement reliably lowers cortisol and stress.",
-        "reality": "Trials and meta-analyses suggest possible short-term reductions in perceived stress and cortisol, but the studies are small and products differ; this does not establish a general effect across products or people.",
-        "source": "stressmeta"
-      },
-      {
-        "myth": "Ashwagandha is proven to raise testosterone in all men or improve fertility.",
-        "reality": "Some small studies report changes in testosterone or semen measures in selected men, but this is not proof of a reliable effect for healthy men or improved pregnancy/live-birth outcomes.",
-        "source": "fertility"
-      },
-      {
-        "myth": "Because it is an herb, it is harmless for everyone.",
-        "reality": "Rare liver injury and thyroid effects have been reported, and health authorities advise avoiding it during pregnancy and exercising caution with thyroid conditions and certain medicines.",
-        "source": "nccih"
-      }
-    ],
-    "glossary": [
-      {
-        "term": "Withanolides",
-        "definition": "A group of naturally occurring compounds found in Withania plants and often used to standardize extracts."
-      },
-      {
-        "term": "Perceived Stress Scale",
-        "definition": "A questionnaire measuring how stressful a person has found life situations over a recent period."
-      },
-      {
-        "term": "Cholestatic liver injury",
-        "definition": "Liver damage that disrupts bile flow and can cause jaundice and itching."
-      },
-      {
-        "term": "Extract",
-        "definition": "A concentrated preparation made by processing plant material with a solvent such as water or alcohol."
-      }
-    ]
+ "id": "ashwagandha",
+ "name": "Ashwagandha",
+ "kind": "Supplement",
+ "encyclopedia": {
+  "what_it_is": "Ashwagandha (Withania somnifera) is a medicinal plant whose roots, and sometimes leaves or whole plant, are used in traditional preparations and modern supplements. Human trials have mostly tested concentrated, standardized root extracts, so results for one preparation may not apply to another.",
+  "how_it_works": "Its active compounds include withanolides, but how they produce any effects in people is not established. Small trials suggest some extracts may influence stress ratings, sleep, and hormone measures; this does not show that the herb treats an anxiety disorder or corrects a hormone problem.",
+  "food_sources": [],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Traditional Ayurvedic monograph: 2–6 g dried root daily; not a universal evidence-based dose",
+    "source": "hcmon"
+   }
+  ],
+  "upper_limit": {
+   "value": "None set",
+   "source": "hcmon"
   },
-  "verdict": "Some ashwagandha root extracts may modestly improve short-term perceived stress and sleep, but results vary by preparation and evidence is limited by small trials and industry ties. Long-term safety and benefits for anxiety disorders, testosterone, fertility, and athletic performance are not established; avoid in pregnancy and consider liver, thyroid, and medication risks.",
-  "nums": [
-    [
-      "Stress/anxiety trials",
-      "9 RCTs; 558 people"
-    ],
-    [
-      "Sleep trials",
-      "5 studies; 400 people"
-    ],
-    [
-      "Liver case series",
-      "5 cases reported"
-    ]
+  "common_myths": [
+   {
+    "myth": "Any ashwagandha supplement reliably lowers cortisol and stress.",
+    "reality": "Trials and meta-analyses suggest possible short-term reductions in perceived stress and cortisol, but the studies are small and products differ; this does not establish a general effect across products or people.",
+    "source": "stressmeta"
+   },
+   {
+    "myth": "Ashwagandha is proven to raise testosterone in all men or improve fertility.",
+    "reality": "Some small studies report changes in testosterone or semen measures in selected men, but this is not proof of a reliable effect for healthy men or improved pregnancy/live-birth outcomes.",
+    "source": "fertility"
+   },
+   {
+    "myth": "Because it is an herb, it is harmless for everyone.",
+    "reality": "Rare liver injury and thyroid effects have been reported, and health authorities advise avoiding it during pregnancy and exercising caution with thyroid conditions and certain medicines.",
+    "source": "nccih"
+   }
   ],
-  "claims": [
-    {
-      "claim": "Some standardized ashwagandha preparations can reduce perceived stress and may lower measured cortisol over several weeks.",
-      "suggested_grade": "C",
-      "why": "A meta-analysis of nine RCTs (558 participants) found improvements in perceived stress, anxiety scores, and cortisol, but trials were short, formulations varied, and the pooled finding does not prove a uniform product effect. Several underlying trials were associated with extract makers, so certainty is lower.",
-      "sources": [
-        "stressmeta",
-        "nccih"
-      ]
-    },
-    {
-      "claim": "Ashwagandha extract may modestly improve sleep, especially in people with insomnia, but evidence is limited.",
-      "suggested_grade": "C",
-      "why": "A meta-analysis of five studies with 400 participants found a small sleep benefit, with greater effects in insomnia groups and after at least eight weeks; the evidence base remains small and preparation-specific.",
-      "sources": [
-        "sleepmeta"
-      ]
-    },
-    {
-      "claim": "Evidence that ashwagandha improves testosterone or male fertility is preliminary and applies mainly to selected men studied for a few months.",
-      "suggested_grade": "C",
-      "why": "NCCIH describes only limited evidence that two to four months of use may increase testosterone and sperm quality. This does not establish benefits for general populations or fertility outcomes such as live birth.",
-      "sources": [
-        "nccih"
-      ]
-    },
-    {
-      "claim": "Ashwagandha is not established as an athletic performance aid.",
-      "suggested_grade": "D",
-      "why": "Some small extract-specific trials report improved endurance or strength, but preparations and study methods vary; NCCIH concludes evidence is insufficient to determine benefit for athletic performance.",
-      "sources": [
-        "nccih"
-      ]
-    },
-    {
-      "claim": "Ashwagandha can rarely be associated with clinically significant liver injury, and thyroid effects have also been reported.",
-      "suggested_grade": "C",
-      "why": "A case series documented five suspected liver injuries with jaundice, and independent thyroid case reports describe thyrotoxicosis. Case reports establish a safety signal but cannot determine how often it occurs or prove risk for every preparation.",
-      "sources": [
-        "liver",
-        "nccih"
-      ]
-    }
+  "glossary": [
+   {
+    "term": "Withanolides",
+    "definition": "A group of naturally occurring compounds found in Withania plants and often used to standardize extracts."
+   },
+   {
+    "term": "Perceived Stress Scale",
+    "definition": "A questionnaire measuring how stressful a person has found life situations over a recent period."
+   },
+   {
+    "term": "Cholestatic liver injury",
+    "definition": "Liver damage that disrupts bile flow and can cause jaundice and itching."
+   },
+   {
+    "term": "Extract",
+    "definition": "A concentrated preparation made by processing plant material with a solvent such as water or alcohol."
+   }
+  ]
+ },
+ "verdict": "Some ashwagandha root extracts may modestly improve short-term perceived stress and sleep, but results vary by preparation and evidence is limited by small trials and industry ties. Long-term safety and benefits for anxiety disorders, testosterone, fertility, and athletic performance are not established; avoid in pregnancy and consider liver, thyroid, and medication risks.",
+ "nums": [
+  [
+   "Stress/anxiety trials",
+   "9 RCTs; 558 people"
   ],
-  "flags": [
-    "Avoid during pregnancy; safety evidence is inadequate. NCCIH also advises against use while breastfeeding.",
-    "Rare liver injury has been reported. Stop use and seek medical advice if jaundice, dark urine, severe nausea, or itching occurs.",
-    "May affect thyroid function; people with thyroid disorders or taking thyroid hormone should avoid or seek clinician advice.",
-    "Potential interactions include sedatives, anti-seizure medicines, immunosuppressants, and medicines for blood pressure or diabetes.",
-    "Short-term use (up to about three months) is better studied than long-term use; long-term safety is unknown.",
-    "Denmark prohibits sale as food; national regulatory decisions differ."
+  [
+   "Sleep trials",
+   "5 studies; 400 people"
   ],
-  "sources": [
-    {
-      "key": "stressmeta",
-      "citation": "Arumugam V et al. Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis. Explore (NY). 2024;20(6):103062.",
-      "pmid": "39348746",
-      "doi": "10.1016/j.explore.2024.103062",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/39348746/",
-      "study_type": "meta-analysis",
-      "industry_funded": false,
-      "verified": true
-    },
-    {
-      "key": "sleepmeta",
-      "citation": "Cheah KL et al. Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis. PLoS One. 2021;16(9):e0257843.",
-      "pmid": "34559859",
-      "doi": "10.1371/journal.pone.0257843",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34559859/",
-      "study_type": "meta-analysis",
-      "industry_funded": false,
-      "verified": true
-    },
-    {
-      "key": "nccih",
-      "citation": "National Center for Complementary and Integrative Health. Ashwagandha: Usefulness and Safety. 2025.",
-      "pmid": "",
-      "doi": "",
-      "url": "https://www.nccih.nih.gov/health/ashwagandha",
-      "study_type": "fact sheet",
-      "industry_funded": false,
-      "verified": true
-    },
-    {
-      "key": "hcmon",
-      "citation": "Health Canada. Natural Health Product: Ashwagandha – Withania somnifera. 2025.",
-      "pmid": "",
-      "doi": "",
-      "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/702",
-      "study_type": "guideline",
-      "industry_funded": false,
-      "verified": true
-    },
-    {
-      "key": "denmark",
-      "citation": "Danish Veterinary and Food Administration. Ashwagandha in food supplements and beverages. 2025.",
-      "pmid": "",
-      "doi": "",
-      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/kemi-i-maden/mad-med-uoensket-kemi/ashwagandha",
-      "study_type": "guideline",
-      "industry_funded": false,
-      "verified": true
-    },
-    {
-      "key": "liver",
-      "citation": "Björnsson HK et al. Liver Injury due to Ashwagandha. A Case Series from Iceland and the U.S. Drug-Induced Liver Injury Network. Liver Int. 2020;40(4):825–829.",
-      "pmid": "31991029",
-      "doi": "10.1111/liv.14393",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041491/",
-      "study_type": "cohort",
-      "industry_funded": false,
-      "verified": true
-    }
-  ],
-  "open_questions": [
-    "Are any effects sustained after stopping, and is use beyond three months safe?",
-    "Do results generalize across root-only versus root-and-leaf preparations and independently manufactured products?",
-    "Does ashwagandha improve clinically meaningful fertility outcomes or athletic performance in larger, independent trials?",
-    "How often do liver and thyroid adverse effects occur, and which people or preparations are at greatest risk?"
-  ],
-  "confidence_notes": "Opened sources confirmed title, authors and year where scholarly records provided them. Health Canada's monograph includes a traditional-use dried-root quantity of 2–6 g/day; it is not a universal clinical dose recommendation. The monograph's lack of a required adverse-reaction statement should not be interpreted as proof of no risk. The RCT meta-analyses aggregate different extracts, and many individual trials have extract-maker funding or affiliations; the reviews do not establish that all trials were independently funded. Denmark's official page is in Danish and says sale as food is illegal; the page did not expose a publication year, so none is asserted. NCCIH summarizes limited testosterone and sperm-quality evidence but does not provide a citation-level trial record here."
+  [
+   "Liver case series",
+   "5 cases reported"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Some standardized ashwagandha preparations can reduce perceived stress and may lower measured cortisol over several weeks.",
+   "suggested_grade": "C",
+   "why": "A meta-analysis of nine RCTs (558 participants) found improvements in perceived stress, anxiety scores, and cortisol, but trials were short, formulations varied, and the pooled finding does not prove a uniform product effect. Several underlying trials were associated with extract makers, so certainty is lower.",
+   "sources": [
+    "stressmeta",
+    "nccih"
+   ]
+  },
+  {
+   "claim": "Ashwagandha extract may modestly improve sleep, especially in people with insomnia, but evidence is limited.",
+   "suggested_grade": "C",
+   "why": "A meta-analysis of five studies with 400 participants found a small sleep benefit, with greater effects in insomnia groups and after at least eight weeks; the evidence base remains small and preparation-specific.",
+   "sources": [
+    "sleepmeta"
+   ]
+  },
+  {
+   "claim": "Evidence that ashwagandha improves testosterone or male fertility is preliminary and applies mainly to selected men studied for a few months.",
+   "suggested_grade": "C",
+   "why": "NCCIH describes only limited evidence that two to four months of use may increase testosterone and sperm quality. This does not establish benefits for general populations or fertility outcomes such as live birth.",
+   "sources": [
+    "nccih"
+   ]
+  },
+  {
+   "claim": "Ashwagandha is not established as an athletic performance aid.",
+   "suggested_grade": "D",
+   "why": "Some small extract-specific trials report improved endurance or strength, but preparations and study methods vary; NCCIH concludes evidence is insufficient to determine benefit for athletic performance.",
+   "sources": [
+    "nccih"
+   ]
+  },
+  {
+   "claim": "Ashwagandha can rarely be associated with clinically significant liver injury, and thyroid effects have also been reported.",
+   "suggested_grade": "C",
+   "why": "A case series documented five suspected liver injuries with jaundice, and independent thyroid case reports describe thyrotoxicosis. Case reports establish a safety signal but cannot determine how often it occurs or prove risk for every preparation.",
+   "sources": [
+    "liver",
+    "nccih"
+   ]
+  }
+ ],
+ "flags": [
+  "Avoid during pregnancy; safety evidence is inadequate. NCCIH also advises against use while breastfeeding.",
+  "Rare liver injury has been reported. Stop use and seek medical advice if jaundice, dark urine, severe nausea, or itching occurs.",
+  "May affect thyroid function; people with thyroid disorders or taking thyroid hormone should avoid or seek clinician advice.",
+  "Potential interactions include sedatives, anti-seizure medicines, immunosuppressants, and medicines for blood pressure or diabetes.",
+  "Short-term use (up to about three months) is better studied than long-term use; long-term safety is unknown.",
+  "Denmark prohibits sale as food; national regulatory decisions differ."
+ ],
+ "sources": [
+  {
+   "key": "stressmeta",
+   "citation": "Arumugam V et al. Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis. Explore (NY). 2024;20(6):103062.",
+   "pmid": "39348746",
+   "doi": "10.1016/j.explore.2024.103062",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39348746/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "sleepmeta",
+   "citation": "Cheah KL et al. Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis. PLoS One. 2021;16(9):e0257843.",
+   "pmid": "34559859",
+   "doi": "10.1371/journal.pone.0257843",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34559859/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "nccih",
+   "citation": "National Center for Complementary and Integrative Health. Ashwagandha: Usefulness and Safety. 2025.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.nccih.nih.gov/health/ashwagandha",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hcmon",
+   "citation": "Health Canada. Natural Health Product: Ashwagandha – Withania somnifera. 2025.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/702",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "denmark",
+   "citation": "Danish Veterinary and Food Administration. Ashwagandha in food supplements and beverages. 2025.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/kemi-i-maden/mad-med-uoensket-kemi/ashwagandha",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "liver",
+   "citation": "Björnsson HK et al. Liver Injury due to Ashwagandha. A Case Series from Iceland and the U.S. Drug-Induced Liver Injury Network. Liver Int. 2020;40(4):825–829.",
+   "pmid": "31991029",
+   "doi": "10.1111/liv.14393",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041491/",
+   "study_type": "cohort",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Are any effects sustained after stopping, and is use beyond three months safe?",
+  "Do results generalize across root-only versus root-and-leaf preparations and independently manufactured products?",
+  "Does ashwagandha improve clinically meaningful fertility outcomes or athletic performance in larger, independent trials?",
+  "How often do liver and thyroid adverse effects occur, and which people or preparations are at greatest risk?",
+  "How much of the trial evidence was funded by the makers of the extracts tested — not yet checked trial by trial, so treat these grades as provisional."
+ ],
+ "confidence_notes": "Opened sources confirmed title, authors and year where scholarly records provided them. Health Canada's monograph includes a traditional-use dried-root quantity of 2–6 g/day; it is not a universal clinical dose recommendation. The monograph's lack of a required adverse-reaction statement should not be interpreted as proof of no risk. The RCT meta-analyses aggregate different extracts, and many individual trials have extract-maker funding or affiliations; the reviews do not establish that all trials were independently funded. Denmark's official page is in Danish and says sale as food is illegal; the page did not expose a publication year, so none is asserted. NCCIH summarizes limited testosterone and sperm-quality evidence but does not provide a citation-level trial record here."
 }

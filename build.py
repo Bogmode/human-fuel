@@ -1,5 +1,5 @@
 import json,os,sys
-ORDER=[('creatine',1),('protein',2),('fiber',3),('fat',4),('carbohydrates',5),('caffeine',6),('vitamin-d',7),('vitamin-a',8),('vitamin-c',9),('vitamin-e',10),('vitamin-k',11),('vitamin-b12',12),('folate',13),('b-complex',14)]
+ORDER=[('creatine',1),('protein',2),('fiber',3),('fat',4),('carbohydrates',5),('caffeine',6),('vitamin-d',7),('vitamin-a',8),('vitamin-c',9),('vitamin-e',10),('vitamin-k',11),('vitamin-b12',12),('folate',13),('b-complex',14),('omega-3',15),('magnesium',16),('iron',17),('electrolytes',18),('ashwagandha',19)]
 cats=[]
 for cid,shape in ORDER:
     p=f'enrich/{cid}.json'
