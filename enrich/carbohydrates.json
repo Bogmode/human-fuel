@@ -1,0 +1,286 @@
+{
+ "id": "carbohydrates",
+ "name": "Carbohydrates",
+ "kind": "Macronutrient",
+ "encyclopedia": {
+  "what_it_is": "Carbohydrates are the sugars and starches in food, made of chains of sugar units ranging from single sugars (glucose, fructose) to long starch chains. They are the body's main fuel and the only fuel the brain normally runs on in large amounts. Health Canada sets a daily RDA for digestible carbohydrate based on the brain's glucose needs.",
+  "how_it_works": "Digestion breaks starches and sugars down to simple sugars, which are absorbed into the blood and raise blood glucose. Insulin then helps move that glucose into cells to be burned for energy or stored as glycogen in muscle and liver. How fast this happens depends on the food: refined sugars and white starches act quickly, while intact whole grains, legumes and whole fruit act more slowly.",
+  "food_sources": [
+   "Whole grains (oats, brown rice, whole-wheat bread, barley)",
+   "Legumes (lentils, beans, chickpeas)",
+   "Starchy vegetables (potatoes, corn, squash)",
+   "Whole fruit",
+   "Milk and plain yogurt (lactose)",
+   "Refined sources: white bread, pastries, sweets, sugary drinks"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada (DRI, adults 19+)",
+    "value": "RDA 130 g/day digestible carbohydrate (EAR 100 g/day)",
+    "source": "hc05"
+   },
+   {
+    "body": "Health Canada (DRI, adults 19+)",
+    "value": "AMDR 45–65% of energy",
+    "source": "hc05"
+   },
+   {
+    "body": "Health Canada (DRI)",
+    "value": "Pregnancy RDA 175 g/day; lactation RDA 210 g/day",
+    "source": "hc05"
+   },
+   {
+    "body": "Health Canada (DRI)",
+    "value": "Added sugars: no more than 25% of energy (to protect micronutrient intake)",
+    "source": "hc05"
+   },
+   {
+    "body": "WHO",
+    "value": "Free sugars under 10% of energy (strong); under 5% suggested (conditional)",
+    "source": "w15"
+   },
+   {
+    "body": "Dietitians of Canada / AND / ACSM (athletes)",
+    "value": "3–12 g/kg/day depending on training load",
+    "source": "dc16"
+   }
+  ],
+  "upper_limit": {
+   "value": "None set. Health Canada notes that no UL does not mean high intakes are safe long term.",
+   "source": "hc05"
+  },
+  "common_myths": [
+   {
+    "myth": "Eating carbs after 6 pm makes you gain fat.",
+    "reality": "Total intake drives weight, not the clock. In a 4-week controlled trial of 30 adults with obesity, eating the biggest meal in the evening vs morning (same calories) produced the same weight loss and energy expenditure; a big breakfast did reduce hunger.",
+    "source": "rc22"
+   },
+   {
+    "myth": "Sugar in fruit is as bad as added sugar.",
+    "reality": "WHO's free-sugar limits exclude sugars in whole fruit, vegetables and milk. In three large US cohorts, more whole fruit was linked to slightly lower type 2 diabetes risk while fruit juice was linked to higher risk. Juice counts as free sugar; whole fruit does not.",
+    "source": "mu13"
+   },
+   {
+    "myth": "Carbs raise insulin, insulin stores fat, so cutting carbs is what makes you lose weight (the carbohydrate–insulin model).",
+    "reality": "In tightly controlled NIH inpatient studies, a ketogenic diet led people to eat about 690 kcal/day more than a low-fat diet, the opposite of what the model predicts. In DIETFITS, baseline insulin secretion did not predict who lost more weight on low-carb vs low-fat.",
+    "source": "h21"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Sugars vs starches",
+    "definition": "Sugars are single or paired sugar units (glucose, fructose, sucrose, lactose). Starches are long chains of glucose found in grains, legumes and potatoes, broken down to glucose during digestion."
+   },
+   {
+    "term": "Free sugars",
+    "definition": "WHO term for sugars added by manufacturers, cooks or consumers, plus sugars naturally in honey, syrups and fruit juice. It excludes sugars inside whole fruit, vegetables and milk."
+   },
+   {
+    "term": "Added sugars",
+    "definition": "Sugars and syrups added during processing or preparation. Narrower than free sugars because it usually leaves out 100% fruit juice."
+   },
+   {
+    "term": "Glycaemic index (GI)",
+    "definition": "A 0–100 ranking of how much a fixed amount of carbohydrate from a food raises blood glucose compared with pure glucose. Glycaemic load also accounts for portion size."
+   },
+   {
+    "term": "AMDR",
+    "definition": "Acceptable Macronutrient Distribution Range: the share of daily energy from a macronutrient linked to lower chronic disease risk while still meeting nutrient needs."
+   }
+  ]
+ },
+ "verdict": "Quality and source matter more than amount. Low-carb and low-fat diets tie for weight loss. Cut free sugars, sugary drinks especially, and keep carbs high if you do long endurance sessions.",
+ "nums": [
+  [
+   "RDA (adults)",
+   "130 g/day"
+  ],
+  [
+   "AMDR",
+   "45–65% energy"
+  ],
+  [
+   "Free sugars cap",
+   "<10% energy"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Keeping free sugars under 10% of energy limits weight gain and tooth decay",
+   "suggested_grade": "B",
+   "why": "WHO gives this a strong recommendation, but the evidence behind it is rated low-to-moderate for body weight (adult trials) and moderate, mostly observational, for dental caries. The stricter <5% target rests on very low-quality evidence.",
+   "sources": [
+    "w15"
+   ]
+  },
+  {
+   "claim": "Low-carb beats low-fat for weight loss",
+   "suggested_grade": "D",
+   "why": "DIETFITS randomized 609 adults for 12 months to healthy low-fat or healthy low-carb diets: −5.3 vs −6.0 kg, a non-significant difference. Insulin secretion and genotype did not predict who did better.",
+   "sources": [
+    "g18"
+   ]
+  },
+  {
+   "claim": "Sugar-sweetened beverages cause weight gain",
+   "suggested_grade": "B",
+   "why": "Meta-analysis of 32 studies: each extra daily serving was linked to ~0.22 kg more weight gain a year in adult cohorts, and adding SSBs in adult RCTs raised weight by ~0.85 kg. Trials in children were mixed but swapping to non-caloric drinks reduced BMI gain.",
+   "sources": [
+    "m13",
+    "w15"
+   ]
+  },
+  {
+   "claim": "Regular sugar-sweetened beverages raise type 2 diabetes risk",
+   "suggested_grade": "B",
+   "why": "Across 17 cohorts (38,253 cases), each daily serving was linked to 13% higher risk even after adjusting for body weight, and no included study was industry-funded. Evidence is observational, but backed by trials showing SSBs cause weight gain.",
+   "sources": [
+    "i15",
+    "m13"
+   ]
+  },
+  {
+   "claim": "Carbohydrate during exercise improves endurance performance, especially beyond about 90 minutes",
+   "suggested_grade": "A",
+   "why": "A systematic review of 61 studies found significant benefits in 82%, with larger gains as exercise got longer. The joint Dietitians of Canada/AND/ACSM position paper advises 30–60 g/h for 1–2.5 h and up to 90 g/h for longer events.",
+   "sources": [
+    "sc14",
+    "dc16"
+   ]
+  },
+  {
+   "claim": "Moderate carb intake (~50–55% of energy) and plant-based swaps are linked to the lowest mortality",
+   "suggested_grade": "C",
+   "why": "U-shaped pattern across cohorts of 432,179 people. Replacing carbs with animal fat/protein was linked to 18% higher mortality and plant fat/protein to 18% lower. Observational, so it cannot prove cause.",
+   "sources": [
+    "s18"
+   ]
+  }
+ ],
+ "flags": [
+  "On insulin or sulfonylureas? Talk to your doctor before cutting carbs sharply, as low blood sugar can result.",
+  "Fruit juice, honey and syrups count as free sugars; whole fruit does not.",
+  "Pregnancy and breastfeeding raise the carb RDA (175 g and 210 g/day). Very low-carb diets are not advised without medical supervision.",
+  "Athletes training hard on low-carb diets may see lower training intensity and duration.",
+  "DIETFITS held food quality constant (both arms whole-food based), so it does not cover junk-food low-fat or low-carb versions."
+ ],
+ "sources": [
+  {
+   "key": "hc05",
+   "citation": "Health Canada. Dietary Reference Intakes tables: Reference values for macronutrients. Ottawa: Health Canada; 2005.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients-dietary-reference-intakes-tables-2005.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "w15",
+   "citation": "World Health Organization. Guideline: Sugars intake for adults and children. Geneva: WHO; 2015. ISBN 978-92-4-154902-8.",
+   "pmid": "25905159",
+   "doi": "",
+   "url": "https://www.who.int/publications/i/item/9789241549028",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "g18",
+   "citation": "Gardner CD, Trepanowski JF, Del Gobbo LC, et al. Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults and the association with genotype pattern or insulin secretion: the DIETFITS randomized clinical trial. JAMA. 2018;319(7):667–679.",
+   "pmid": "",
+   "doi": "10.1001/jama.2018.0245",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2673150",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "s18",
+   "citation": "Seidelmann SB, Claggett B, Cheng S, et al. Dietary carbohydrate intake and mortality: a prospective cohort study and meta-analysis. Lancet Public Health. 2018;3(9):e419–e428.",
+   "pmid": "30122560",
+   "doi": "10.1016/S2468-2667(18)30135-X",
+   "url": "https://doaj.org/article/8285f644ef974b39a39fcd51def2ceca",
+   "study_type": "cohort",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "m13",
+   "citation": "Malik VS, Pan A, Willett WC, Hu FB. Sugar-sweetened beverages and weight gain in children and adults: a systematic review and meta-analysis. Am J Clin Nutr. 2013;98:1084–1102.",
+   "pmid": "23966427",
+   "doi": "10.3945/ajcn.113.058362",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23966427/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "i15",
+   "citation": "Imamura F, O'Connor L, Ye Z, et al. Consumption of sugar sweetened beverages, artificially sweetened beverages, and fruit juice and incidence of type 2 diabetes: systematic review, meta-analysis, and estimation of population attributable fraction. BMJ. 2015;351:h3576.",
+   "pmid": "26199070",
+   "doi": "10.1136/bmj.h3576",
+   "url": "https://doi.org/10.1136/bmj.h3576",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "mu13",
+   "citation": "Muraki I, Imamura F, Manson JE, et al. Fruit consumption and risk of type 2 diabetes: results from three prospective longitudinal cohort studies. BMJ. 2013;347:f5001.",
+   "pmid": "23990623",
+   "doi": "10.1136/bmj.f5001",
+   "url": "https://www.bmj.com/content/347/bmj.f5001",
+   "study_type": "cohort",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "h21",
+   "citation": "Hall KD, Guo J, Courville AB, et al. Effect of a plant-based, low-fat diet versus an animal-based, ketogenic diet on ad libitum energy intake. Nat Med. 2021;27:344–353.",
+   "pmid": "",
+   "doi": "10.1038/s41591-020-01209-1",
+   "url": "https://www.nature.com/articles/s41591-020-01209-1",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "rc22",
+   "citation": "Ruddick-Collins LC, Morgan PJ, Fyfe CL, et al. Timing of daily calorie loading affects appetite and hunger responses without changes in energy metabolism in healthy subjects with obesity. Cell Metab. 2022;34(10):1472–1485.e6.",
+   "pmid": "36087576",
+   "doi": "10.1016/j.cmet.2022.08.001",
+   "url": "https://cris.maastrichtuniversity.nl/en/publications/timing-of-daily-calorie-loading-affects-appetite-and-hunger-respo",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "sc14",
+   "citation": "Stellingwerff T, Cox GR. Systematic review: carbohydrate supplementation on exercise performance or capacity of varying durations. Appl Physiol Nutr Metab. 2014;39(9):998–1011.",
+   "pmid": "24951297",
+   "doi": "10.1139/apnm-2014-0027",
+   "url": "https://research.bond.edu.au/en/publications/systematic-review-carbohydrate-supplementation-on-exercise-perfor-2/",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "dc16",
+   "citation": "Dietitians of Canada, Academy of Nutrition and Dietetics, American College of Sports Medicine (Erdman KA, Thomas DT, Burke LM). Nutrition and athletic performance: position paper. 2016 (also published in Can J Diet Pract Res, J Acad Nutr Diet and Med Sci Sports Exerc).",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Does a low-GI diet help weight or heart health independently of fibre and whole-food content?",
+  "Is the <5% free-sugar target worth the effort, given its very low-quality evidence base?",
+  "How much do carb-quality effects differ for people with insulin resistance or type 2 diabetes?",
+  "Health Canada's macronutrient DRI review (expected by 2030) may revise the 130 g RDA and AMDR."
+ ],
+ "confidence_notes": "PubMed/PMC pages were blocked by a browser check, so bibliographic details were confirmed on publisher or repository pages (JAMA, BMJ, Nature, DOAJ, Bond and Maastricht repositories, WHO, Health Canada). PMIDs are listed only where a search result tied the PMID to the title; DIETFITS and Hall 2021 PMIDs were left blank rather than guessed. The WHO recommendations' strength and evidence ratings were read from a mirrored full-text PDF of the guideline (Spanish food agency site), as the WHO landing page shows no details. DIETFITS was co-funded by the Nutrition Science Initiative, a non-profit, not industry. The sports position paper's erratum notes an undisclosed potential conflict for Burke about a sports-nutrition app (Sports Oracle), not a carb product; left industry_funded false, worth noting. Stellingwerff has worked in sports-nutrition industry research in the past (from my own knowledge; I could not open the full-text disclosure). The 2014 review abstract shows no disclosure. A 2016 JISSN meta-analysis (Pöchmüller et al.) also supports carb benefits beyond 90 min, but one author declared sports-drink industry ties, so it was not used. The Hall & Guo 2017 Gastroenterology meta-analysis of controlled feeding studies could not be opened (site errors), so it was excluded. Malik 2013 details were confirmed from a full-text PDF mirror (idec.org.br); the URL given is PubMed. The draft's two Seidelmann claims were merged into one."
+}

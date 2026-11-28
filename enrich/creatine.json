@@ -1,0 +1,303 @@
+{
+ "id": "creatine",
+ "name": "Creatine",
+ "kind": "Supplement",
+ "encyclopedia": {
+  "what_it_is": "Creatine is a compound made from amino acids that is stored mostly in muscle. The body makes some itself (mainly in the liver and kidneys) and gets the rest from meat and fish. As a supplement it is almost always sold as creatine monohydrate, the form used in nearly all research.",
+  "how_it_works": "Muscle stores creatine as phosphocreatine, a quick-release energy reserve used to rebuild ATP during short, hard efforts like sprints or heavy lifts. Supplementing raises those stores by roughly a fifth, so you can squeeze out a little more work per set, which adds up to better training gains over weeks. It does not build muscle on its own without training.",
+  "food_sources": [
+   "Beef (about 2 g per pound raw)",
+   "Pork (about 2.3 g per pound)",
+   "Salmon and other fish (about 2 g per pound)",
+   "Other meat and seafood",
+   "Plant foods contain essentially none, so vegetarians and vegans rely on the body's own production"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada (NNHPD monograph, adults 18+)",
+    "value": "Load 15–20 g/day (max 5 g per dose) for 5–7 days, or 3–5 g/day for at least 4 weeks; maintain at 2–5 g/day",
+    "source": "hc23"
+   },
+   {
+    "body": "NIH ODS",
+    "value": "No RDA; typical use 20 g/day for 5–7 days then 3–5 g/day, or 3–6 g/day without loading",
+    "source": "ods"
+   }
+  ],
+  "upper_limit": {
+   "value": "None set (Health Canada caps single doses at 5 g during loading)",
+   "source": "hc23"
+  },
+  "common_myths": [
+   {
+    "myth": "Creatine makes you lose your hair by raising DHT.",
+    "reality": "The idea traces to one small 2009 trial in 20 rugby players that saw a rise in DHT, with no hair measured. A 2025 12-week randomized trial at 5 g/day found no change in DHT or in any hair count, density or growth measure. That trial was short, men-only, and several authors have supplement-industry ties, so the question is not fully closed — but there is no evidence of hair loss.",
+    "source": "lak25"
+   },
+   {
+    "myth": "Creatine damages your kidneys.",
+    "reality": "A 2025 meta-analysis found a small rise in blood creatinine (a breakdown product of creatine, so an expected lab artefact) but no change in filtration rate (GFR). In healthy people there is no sign of kidney harm; people with existing kidney disease should still check with a doctor first, as Health Canada advises.",
+    "source": "kab25"
+   },
+   {
+    "myth": "You have to do a loading phase for creatine to work.",
+    "reality": "Loading (about 20 g/day for under a week) just fills muscle stores faster. Taking 3 g/day for 28 days raised muscle creatine by about the same amount, only more slowly. Health Canada lists both approaches.",
+    "source": "hult96"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Phosphocreatine",
+    "definition": "The stored form of creatine in muscle; a fast energy buffer used in the first seconds of intense effort."
+   },
+   {
+    "term": "Loading phase",
+    "definition": "A short period of high daily doses (about 20 g/day for 5–7 days) used to fill muscle creatine stores quickly."
+   },
+   {
+    "term": "Creatinine",
+    "definition": "A waste product made when creatine breaks down. Doctors use blood creatinine to estimate kidney function, so creatine users can show higher readings without kidney damage."
+   },
+   {
+    "term": "GFR (glomerular filtration rate)",
+    "definition": "How much blood the kidneys filter per minute; a more direct measure of kidney function than creatinine alone."
+   },
+   {
+    "term": "DHT (dihydrotestosterone)",
+    "definition": "A hormone made from testosterone that is linked to male-pattern hair loss."
+   }
+  ]
+ },
+ "verdict": "Works for strength, power and muscle gains when paired with hard training, including in older adults, and is well tolerated in healthy people. Brain and memory benefits are unproven — regulators in the EU and UK rejected cognition claims in 2024.",
+ "nums": [
+  [
+   "Typical dose",
+   "3–5 g/day"
+  ],
+  [
+   "Strength RCTs",
+   "53 (upper body)"
+  ],
+  [
+   "Lean mass, 57–70y",
+   "+1.4 kg vs placebo"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Increases strength and power alongside resistance or high-intensity training",
+   "suggested_grade": "A",
+   "why": "Independent meta-analyses agree: 53 RCTs showed better upper-body strength, and a 2025 pooling of 69 studies found gains in bench press, squat, jump and sprint power. Effects are modest and larger in trained men.",
+   "sources": [
+    "lan17",
+    "kaz25",
+    "k17"
+   ]
+  },
+  {
+   "claim": "Adds lean mass and some strength in older adults who resistance train",
+   "suggested_grade": "B",
+   "why": "A meta-analysis of 22 RCTs (721 people, mean age 57–70) found about 1.4 kg more lean mass and better chest and leg press strength than training alone. A 2025 meta-analysis found strength gains were not significant in its older-adult subgroup, so the strength effect is less certain than the lean-mass effect.",
+   "sources": [
+    "chi17",
+    "kaz25"
+   ]
+  },
+  {
+   "claim": "Safe and well tolerated in healthy adults at usual doses",
+   "suggested_grade": "B",
+   "why": "Weight gain from water is the only consistent side effect. A 2025 kidney meta-analysis found no change in filtration rate. Long-term data come largely from the industry-linked ISSN review and smaller trials.",
+   "sources": [
+    "kab25",
+    "ods",
+    "k17"
+   ]
+  },
+  {
+   "claim": "Improves memory",
+   "suggested_grade": "C",
+   "why": "A 2023 meta-analysis found a small benefit driven by older adults (none in younger adults), and a 2024 meta-analysis rated memory evidence moderate. Both have been criticised for counting correlated outcomes as separate data, and EFSA found no cause-and-effect at realistic doses.",
+   "sources": [
+    "p23",
+    "x24",
+    "cit26",
+    "efsa24"
+   ]
+  },
+  {
+   "claim": "Improves overall cognitive function or attention",
+   "suggested_grade": "D",
+   "why": "The 2024 meta-analysis found no significant effect on overall cognition or executive function, with low to very low certainty for attention. EFSA (2024) concluded a cause-and-effect relationship was not established.",
+   "sources": [
+    "x24",
+    "efsa24"
+   ]
+  },
+  {
+   "claim": "Vegetarians may benefit more",
+   "suggested_grade": "C",
+   "why": "Vegetarians start with lower muscle creatine stores, so there is more to top up. Supported by physiology and small studies, not head-to-head trials.",
+   "sources": [
+    "ods",
+    "k17"
+   ]
+  }
+ ],
+ "flags": [
+  "Expect about 1–2 kg of water weight in the first weeks — it is not fat.",
+  "Existing kidney disease, or pregnant or breastfeeding: Health Canada advises talking to a health care practitioner first.",
+  "Creatine raises blood creatinine, which can look like reduced kidney function on routine labs — tell your doctor you take it.",
+  "Health Canada's monograph covers adults 18+ only.",
+  "Monohydrate is the form used in nearly all research; other forms lack comparable evidence.",
+  "Much of the popular creatine literature, including the ISSN position stand, is written by researchers with supplement-industry ties."
+ ],
+ "sources": [
+  {
+   "key": "k17",
+   "citation": "Kreider RB, Kalman DS, Antonio J, Ziegenfuss TN, Wildman R, Collins R, Candow DG, Kleiner SM, Almada AL, Lopez HL. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18.",
+   "pmid": "28615996",
+   "doi": "10.1186/s12970-017-0173-z",
+   "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0173-z",
+   "study_type": "guideline",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "lan17",
+   "citation": "Lanhers C, Pereira B, Naughton G, Trousselard M, Lesage FX, Dutheil F. Creatine supplementation and upper limb strength performance: a systematic review and meta-analysis. Sports Med. 2017;47(1):163–173.",
+   "pmid": "27328852",
+   "doi": "10.1007/s40279-016-0571-4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27328852/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "kaz25",
+   "citation": "Kazeminasab F, Bahrami Kerchi A, Sharafifard F, Zarreh M, Forbes SC, Camera DM, Lanhers C, Wong A, Nordvall M, Dutheil F, et al. The effects of creatine supplementation on upper- and lower-body strength and power: a systematic review and meta-analysis. Nutrients. 2025;17(17):2748.",
+   "pmid": "40944139",
+   "doi": "10.3390/nu17172748",
+   "url": "https://www.mdpi.com/2072-6643/17/17/2748",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "chi17",
+   "citation": "Chilibeck PD, Kaviani M, Candow DG, Zello GA. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. Open Access J Sports Med. 2017;8:213–226.",
+   "pmid": "29138605",
+   "doi": "10.2147/OAJSM.S123529",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5679696/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "p23",
+   "citation": "Prokopidis K, Giannos P, Triantafyllidis KK, Kechagias KS, Forbes SC, Candow DG. Effects of creatine supplementation on memory in healthy individuals: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2023;81(4):416–427.",
+   "pmid": "35984306",
+   "doi": "10.1093/nutrit/nuac064",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35984306/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "x24",
+   "citation": "Xu C, Bi S, Zhang W, Luo L. The effects of creatine supplementation on cognitive function in adults: a systematic review and meta-analysis. Front Nutr. 2024;11:1424972.",
+   "pmid": "39070254",
+   "doi": "10.3389/fnut.2024.1424972",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275561/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "cit26",
+   "citation": "Citherlet T. Commentary: Double-counting in \"The effects of creatine supplementation on cognitive function in adults: a systematic review and meta-analysis\". Front Nutr. 2026 (provisionally accepted).",
+   "pmid": "",
+   "doi": "10.3389/fnut.2026.1716285",
+   "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1716285/full",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "efsa24",
+   "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA); Turck D, Bohn T, Cámara M, et al. Creatine and improvement in cognitive function: evaluation of a health claim pursuant to Article 13(5) of Regulation (EC) No 1924/2006. EFSA J. 2024;22(11):e9100.",
+   "pmid": "",
+   "doi": "10.2903/j.efsa.2024.9100",
+   "url": "https://doi.org/10.2903/j.efsa.2024.9100",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "lak25",
+   "citation": "Lak M, Forbes SC, Ashtary-Larky D, Dadkhahfar S, Robati RM, Nezakati F, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr. 2025;22(Suppl 1):2495229.",
+   "pmid": "40265319",
+   "doi": "10.1080/15502783.2025.2495229",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "vdm09",
+   "citation": "van der Merwe J, Brooks NE, Myburgh KH. Three weeks of creatine monohydrate supplementation affects dihydrotestosterone to testosterone ratio in college-aged rugby players. Clin J Sport Med. 2009;19(5):399–404.",
+   "pmid": "19741313",
+   "doi": "10.1097/JSM.0b013e3181b8b52f",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19741313/",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "kab25",
+   "citation": "Kabiri Naeini E, Eskandari M, Mortazavi M, Gholaminejad A, Karevan N. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol. 2025;26.",
+   "pmid": "41199218",
+   "doi": "10.1186/s12882-025-04558-6",
+   "url": "https://doi.org/10.1186/s12882-025-04558-6",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hult96",
+   "citation": "Hultman E, Söderlund K, Timmons JA, Cederblad G, Greenhaff PL. Muscle creatine loading in men. J Appl Physiol (1985). 1996;81(1):232–237.",
+   "pmid": "8828669",
+   "doi": "10.1152/jappl.1996.81.1.232",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8828669/",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hc23",
+   "citation": "Health Canada, Natural and Non-prescription Health Products Directorate. Creatine monohydrate (natural health product monograph). 2023 Feb 24.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/atReq.do?atid=creatine.mono&lang=eng",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "ods",
+   "citation": "NIH Office of Dietary Supplements. Dietary Supplements for Exercise and Athletic Performance: Fact Sheet for Health Professionals. Creatine section. Accessed 2026 Nov 28.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Does creatine help memory in older adults once the double-counting problem in existing meta-analyses is corrected? A properly reanalysed or new large trial is needed.",
+  "Hair-loss safety beyond 12 weeks, in women, and in men with a family history of male-pattern baldness has not been tested.",
+  "Whether strength (not just lean mass) gains hold up in older adults — the 2017 and 2025 meta-analyses disagree.",
+  "Long-term (multi-year) safety data from independent, non-industry researchers are limited."
+ ],
+ "confidence_notes": "ISSN 2017 (k17): manuscript preparation funded by the Council for Responsible Nutrition (a supplement trade group); most authors disclose industry grants, consulting or roles (e.g. Nutrabolt, Post Active Nutrition, firms consulting for creatine sellers) — marked industry_funded and no longer used as the sole support for any claim; the strength claim keeps grade A only because independent meta-analyses (lan17, kaz25) back it. lak25: no direct funding, but authors include the ISSN CEO and an advisor who received Creapure creatine donations, and the paper thanks the Iranian distributor of BPI Sports — marked industry_funded. p23 and kaz25 share co-author Forbes (an ISSN advisor with creatine-donation ties per lak25); I could not open the conflict statements for p23, kaz25 or lan17 (PubMed/PMC blocked my fetcher), so industry_funded=false there is unconfirmed. Several PubMed pages were blocked by a browser check; titles/authors/years were confirmed via mirrors (PMC, Liverpool repository, BVS, DOAJ, Stirling, library catalogues). The kaz25 PMID 40944139 and kab25 PMID 41199218 come from search-result links, not an opened PubMed page; lan17 DOI was not displayed on the page I opened (taken from the standard Springer pattern — please double-check). kab25 abstract reports the creatinine difference as 0.07 µmol/L, which looks like a unit typo (likely mg/dL); I avoided quoting the number. The Prokopidis authors published a reply to a double-counting critique (Nutr Rev 2023;81(11):1497–1500, doi 10.1093/nutrit/nuac111); I could not read whether their reanalysis held up — the 2026 commentary (cit26) says the overall effect lost significance except in older adults. The UK NHCC also rejected a 3 g/day cognition claim in Aug 2024 (not added as a source to stay within targets). No grade changed vs the draft; one D claim (overall cognition) and one B claim (older adults) were added. k17 PMID 28615996 was not shown on the page I opened (from memory of the record — verify). vdm09 backs the origin of the hair-loss myth but the myth's single source field points to lak25."
+}

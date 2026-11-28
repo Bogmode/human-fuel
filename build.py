@@ -1,0 +1,12 @@
+import json,os,sys
+ORDER=[('creatine',1),('protein',2),('fiber',3),('fat',4),('carbohydrates',5),('caffeine',6),('vitamin-d',7),('vitamin-a',8),('vitamin-c',9),('vitamin-e',10),('vitamin-k',11),('vitamin-b12',12),('folate',13),('b-complex',14)]
+cats=[]
+for cid,shape in ORDER:
+    p=f'enrich/{cid}.json'
+    if not os.path.exists(p): print('missing',cid); continue
+    d=json.load(open(p)); d['id']=cid; d['shape']=shape
+    cats.append(d)
+t=open('template.html').read()
+js=json.dumps(cats,ensure_ascii=False).replace('</','<\\/')
+open('index.html','w').write(t.replace('/*DATA*/[]',js))
+print('built',len(cats),'categories')

@@ -1,0 +1,267 @@
+{
+ "id": "vitamin-b12",
+ "name": "Vitamin B12",
+ "kind": "Micronutrient",
+ "encyclopedia": {
+  "what_it_is": "Vitamin B12 (cobalamin) is a water-soluble vitamin that contains the mineral cobalt. Animal foods are its only natural source, so people who eat few or no animal products rely on fortified foods or supplements. Several forms exist: methylcobalamin and adenosylcobalamin are the active forms the body uses, while cyanocobalamin and hydroxocobalamin are converted into them.",
+  "how_it_works": "B12 helps two enzymes do their jobs: one recycles homocysteine into methionine (linked to making DNA and red blood cells), the other helps process certain fats and amino acids (methylmalonic acid builds up when B12 is low). To absorb B12 from food, stomach acid must free it from protein and a stomach protein called intrinsic factor must carry it to the gut, which is why low stomach acid, stomach damage or some medicines can cause deficiency. At high supplement doses a small share is also absorbed by passive diffusion without intrinsic factor.",
+  "food_sources": [
+   "Organ meats: beef liver is one of the richest sources",
+   "Shellfish: clams, oysters",
+   "Fish: salmon, tuna, trout",
+   "Meat and poultry: beef, chicken",
+   "Dairy and eggs: milk, yogurt, cheese, eggs (smaller amounts)",
+   "Fortified foods: fortified nutritional yeast, fortified plant beverages and breakfast cereals (key sources for vegans)"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "RDA 2.4 µg/day for ages 14+ (EAR 2.0 µg); pregnancy 2.6 µg; lactation 2.8 µg; children 0.9–1.8 µg by age",
+    "source": "hc-dri"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Adults over 50 should meet the RDA mainly from fortified foods or supplements, since 10–30% may malabsorb food-bound B12",
+    "source": "hc-dri"
+   },
+   {
+    "body": "NIH ODS",
+    "value": "RDA 2.4 µg/day for ages 14+ (same as Health Canada)",
+    "source": "nih-ods"
+   }
+  ],
+  "upper_limit": {
+   "value": "None set (Health Canada lists UL as not determined; low toxicity potential)",
+   "source": "hc-dri"
+  },
+  "common_myths": [
+   {
+    "myth": "B12 shots or high-dose B12 give everyone more energy.",
+    "reality": "B12 only fixes tiredness caused by a B12 deficiency. The NIH says supplements show no performance benefit in people who are not deficient, and the only trial in tired non-deficient people was a tiny 1973 pilot with mixed results.",
+    "source": "nih-ods"
+   },
+   {
+    "myth": "Methylcobalamin is far better absorbed than cyanocobalamin, which is 'toxic' because of the cyanide.",
+    "reality": "The NIH found no evidence that absorption differs by form, and a review concluded the 'active' coenzyme forms are unlikely to beat cyanocobalamin for preventing or treating deficiency. The cyanide amount in cyanocobalamin is tiny.",
+    "source": "obeid15"
+   },
+   {
+    "myth": "Vegans can get enough B12 from unfortified plant foods.",
+    "reality": "Plant foods contain no natural B12. Vegans need fortified foods or supplements; deficiency rates in studies of vegetarians and vegans are high, and higher in vegans.",
+    "source": "pawlak13"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Intrinsic factor",
+    "definition": "A protein made in the stomach that binds B12 so the small intestine can absorb it."
+   },
+   {
+    "term": "Pernicious anemia",
+    "definition": "An autoimmune condition that destroys the stomach's ability to make intrinsic factor; the most common cause of clinically obvious B12 deficiency."
+   },
+   {
+    "term": "Megaloblastic anemia",
+    "definition": "Anemia in which red blood cells are large and immature because DNA production is impaired by low B12 or folate."
+   },
+   {
+    "term": "Methylmalonic acid (MMA)",
+    "definition": "A compound that builds up in blood when B12 is low; used as a more specific test of B12 status than serum B12 alone."
+   },
+   {
+    "term": "Homocysteine",
+    "definition": "An amino acid that rises when B12, folate or B6 are low; lowering it with B vitamins has not translated into better cognition in trials."
+   }
+  ]
+ },
+ "verdict": "B12 deficiency is real and worth preventing, especially in vegans, adults over 50 and long-term metformin or acid-blocker users, and high-dose oral B12 appears to correct blood levels about as well as injections. In people who are not deficient, B12 has no proven benefit for energy, memory or dementia, and pricier 'methyl' forms are not shown to be better.",
+ "nums": [
+  [
+   "Adult RDA",
+   "2.4 µg/day"
+  ],
+  [
+   "Upper limit",
+   "None set"
+  ],
+  [
+   "Absorbed @1000 µg",
+   "~1.3%"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "High-dose oral B12 (1,000–2,000 µg/day) works as well as intramuscular injections to restore blood B12 in deficiency.",
+   "suggested_grade": "C",
+   "why": "A Cochrane review of 3 small RCTs (153 people) found similar serum B12 with 1,000 µg/day oral and higher levels with 2,000 µg/day, at lower cost. Certainty was low and no trial measured symptoms or neurological recovery. Graded C: only three small trials, low-certainty evidence, and they measured blood levels rather than symptoms.",
+   "sources": [
+    "wang18",
+    "nih-ods"
+   ]
+  },
+  {
+   "claim": "Long-term metformin use raises the risk of low B12.",
+   "suggested_grade": "B",
+   "why": "In the Diabetes Prevention Program, randomized metformin users had more low or borderline B12 at 5 and 13 years, and each extra year of use raised the odds by about 13%; low B12 in metformin users was linked to more neuropathy.",
+   "sources": [
+    "aroda16",
+    "nih-ods"
+   ]
+  },
+  {
+   "claim": "Long-term use of proton pump inhibitors (PPIs) or H2 blockers is linked to B12 deficiency.",
+   "suggested_grade": "C",
+   "why": "A large Kaiser Permanente case-control study (about 26,000 cases) found 2+ years of PPI use linked to 65% higher odds of deficiency (25% for H2 blockers), with a dose-response; this is observational, though the acid-dependent absorption mechanism is plausible.",
+   "sources": [
+    "lam13",
+    "nih-ods"
+   ]
+  },
+  {
+   "claim": "B12 supplements boost energy in people who are not deficient.",
+   "suggested_grade": "D",
+   "why": "The NIH reports no performance benefit without a deficiency. The only controlled trial found was a 1973 crossover pilot in 28 tired people using very high injected doses, with benefit seen only in one sequence.",
+   "sources": [
+    "nih-ods",
+    "ellis73"
+   ]
+  },
+  {
+   "claim": "B12 (alone or with other B vitamins) prevents cognitive decline or dementia.",
+   "suggested_grade": "D",
+   "why": "Cochrane reviews found B vitamins probably have little or no effect on global cognition in 14 trials (27,882 mostly older healthy adults) and no clear benefit in 5 trials of mild cognitive impairment, despite lowering homocysteine.",
+   "sources": [
+    "rutjes18",
+    "mccleery18",
+    "nih-ods"
+   ]
+  },
+  {
+   "claim": "Methylcobalamin is more effective than cyanocobalamin for preventing or treating deficiency.",
+   "suggested_grade": "D",
+   "why": "There are no meaningful human trials showing superiority; a review of the biochemistry and available data concluded coenzyme forms are unlikely to beat cyanocobalamin, and the NIH notes no evidence of absorption differences.",
+   "sources": [
+    "obeid15",
+    "nih-ods"
+   ]
+  }
+ ],
+ "flags": [
+  "Vegans and many vegetarians are at high risk of deficiency without fortified foods or supplements.",
+  "Infants exclusively breastfed by vegan mothers with low B12 can become deficient early, risking neurological damage, failure to thrive and developmental delay.",
+  "Adults over 50: up to 10–30% may not absorb food-bound B12; Health Canada advises fortified foods or supplements.",
+  "Long-term metformin, PPIs (e.g. omeprazole) and H2 blockers can lower B12; long-term users should ask a clinician about checking B12.",
+  "Pernicious anemia, celiac disease, Crohn's disease and gastric/bariatric surgery impair absorption; injections are often used, though very high oral doses may also work.",
+  "Neurological symptoms (numbness, tingling, balance problems, memory changes, depression) can appear without anemia; damage can become irreversible if treatment is delayed, so symptoms warrant testing rather than self-dosing.",
+  "No upper limit is set and toxicity is low, but taking B12 does not replace investigating the cause of a deficiency."
+ ],
+ "sources": [
+  {
+   "key": "hc-dri",
+   "citation": "Health Canada. Dietary reference intakes tables: Reference values for vitamins. Government of Canada. 2005 (page modified 2025-11-19).",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins-dietary-reference-intakes-tables-2005.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "nih-ods",
+   "citation": "NIH Office of Dietary Supplements. Vitamin B12: Fact Sheet for Health Professionals. Updated 2024 Mar 26.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "wang18",
+   "citation": "Wang H, Li L, Qin LL, Song Y, Vidal-Alaball J, Liu TH. Oral vitamin B12 versus intramuscular vitamin B12 for vitamin B12 deficiency. Cochrane Database Syst Rev. 2018;(3):CD004655.",
+   "pmid": "29543316",
+   "doi": "10.1002/14651858.CD004655.pub3",
+   "url": "https://www.cochrane.org/evidence/CD004655",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "aroda16",
+   "citation": "Aroda VR, Edelstein SL, Goldberg RB, et al. Long-term metformin use and vitamin B12 deficiency in the Diabetes Prevention Program Outcomes Study. J Clin Endocrinol Metab. 2016;101(4):1754-61.",
+   "pmid": "26900641",
+   "doi": "10.1210/jc.2015-3754",
+   "url": "https://www.unboundmedicine.com/medline/citation/26900641/full_citation",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "lam13",
+   "citation": "Lam JR, Schneider JL, Zhao W, Corley DA. Proton pump inhibitor and histamine 2 receptor antagonist use and vitamin B12 deficiency. JAMA. 2013;310(22):2435-42.",
+   "pmid": "24327038",
+   "doi": "10.1001/jama.2013.280490",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/1788456",
+   "study_type": "cohort",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "pawlak13",
+   "citation": "Pawlak R, Parrott SJ, Raj S, Cullum-Dugan D, Lucus D. How prevalent is vitamin B12 deficiency among vegetarians? Nutr Rev. 2013;71(2):110-7.",
+   "pmid": "23356638",
+   "doi": "10.1111/nure.12001",
+   "url": "https://www.unboundmedicine.com/medline/citation/23356638/full_citation",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "rutjes18",
+   "citation": "Rutjes AWS, Denton DA, Di Nisio M, et al. Vitamin and mineral supplementation for maintaining cognitive function in cognitively healthy people in mid and late life. Cochrane Database Syst Rev. 2018;(12):CD011906.",
+   "pmid": "",
+   "doi": "10.1002/14651858.CD011906.pub2",
+   "url": "https://www.cochrane.org/evidence/CD011906_vitamin-and-mineral-supplementation-maintaining-cognitive-function-cognitively-healthy-people-mid-and-late-life",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "mccleery18",
+   "citation": "McCleery J, Abraham RP, Denton DA, et al. Vitamin and mineral supplementation for preventing dementia or delaying cognitive decline in people with mild cognitive impairment. Cochrane Database Syst Rev. 2018;(11):CD011905.",
+   "pmid": "",
+   "doi": "10.1002/14651858.CD011905.pub2",
+   "url": "https://www.cochrane.org/evidence/CD011905_vitamin-and-mineral-supplementation-preventing-dementia-or-delaying-cognitive-decline-people-mild",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "obeid15",
+   "citation": "Obeid R, Fedosov SN, Nexo E. Cobalamin coenzyme forms are not likely to be superior to cyano- and hydroxyl-cobalamin in prevention or treatment of cobalamin deficiency. Mol Nutr Food Res. 2015;59(7):1364-72.",
+   "pmid": "25820384",
+   "doi": "10.1002/mnfr.201500019",
+   "url": "https://drugbank.ca/articles/A175291",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "ellis73",
+   "citation": "Ellis FR, Nasser S. A pilot study of vitamin B12 in the treatment of tiredness. Br J Nutr. 1973;30(2):277-83.",
+   "pmid": "",
+   "doi": "10.1079/BJN19730033",
+   "url": "https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/pilot-study-of-vitamin-b12-in-the-treatment-of-tiredness/B3686B7640F0F84E0CB46F6BE1D340D4",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Does high-dose oral B12 reverse neurological symptoms as well as injections? No trial in the Cochrane review measured clinical outcomes.",
+  "Should long-term metformin and PPI users be routinely screened, and how often?",
+  "Which test cut-offs (serum B12, holotranscobalamin, MMA) best define deficiency in older adults?",
+  "Could B vitamins help a subgroup with high homocysteine? One MCI trial hinted at slower brain atrophy, but this needs replication."
+ ],
+ "confidence_notes": "PubMed, PMC and EuropePMC were blocked (captcha/proxy), so metadata was confirmed via Cochrane.org summaries, JAMA, Cambridge, Unbound Medicine (MEDLINE mirror) and DrugBank. PMIDs left blank for the two 2018 Cochrane cognition reviews and Ellis 1973 because I could not confirm them on an opened page; PMID 29543316 for Wang 2018 was confirmed only via a library catalogue record ID in search results. Funding/disclosures not visible for Obeid 2015, Pawlak 2013 and Aroda 2016 (Aroda is NIH-supported per MEDLINE tags; I did not check whether industry supplied study drug); industry_funded set false on that basis. Ellis 1973 B12 status of participants was not reported in the abstract. The oral-vs-IM grade of B is generous given low-certainty, biochemical-only evidence; C is defensible. Folic acid masking of B12 anemia was not covered because no opened source stated it. Spelling 'anemia' follows Health Canada usage."
+}

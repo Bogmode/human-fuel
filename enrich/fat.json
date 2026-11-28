@@ -1,0 +1,281 @@
+{
+ "id": "fat",
+ "name": "Fat",
+ "kind": "Macronutrient",
+ "encyclopedia": {
+  "what_it_is": "Dietary fat is one of the three energy-giving macronutrients, supplying about 9 kcal per gram. It is made mostly of triglycerides, each built from three fatty acids, and those fatty acids are classed as saturated, monounsaturated, polyunsaturated or trans depending on their chemical bonds. Two polyunsaturated fats, linoleic acid (omega-6) and alpha-linolenic acid (omega-3), are essential because the body cannot make them.",
+  "how_it_works": "Fat is digested into fatty acids that are used for energy, stored in fat tissue, built into cell membranes and used to make hormone-like signalling molecules. It also carries the fat-soluble vitamins A, D, E and K. The type of fat matters for heart health: saturated and trans fats raise LDL ('bad') cholesterol, while swapping them for polyunsaturated fats lowers it.",
+  "food_sources": [
+   "Polyunsaturated (omega-6): sunflower, safflower, soybean and corn oils, walnuts, sunflower seeds",
+   "Polyunsaturated (plant omega-3, ALA): canola oil, flaxseed, chia, walnuts, soybeans",
+   "Long-chain omega-3 (EPA/DHA): salmon, mackerel, herring, sardines, trout",
+   "Monounsaturated: olive oil, canola oil, avocado, almonds, hazelnuts, peanuts",
+   "Saturated: butter, cheese, cream, fatty and processed meats, coconut oil, palm oil",
+   "Trans: partially hydrogenated oils (banned in Canadian foods since September 2018), small natural amounts in dairy and ruminant meat"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Total fat AMDR 20–35% of energy (adults 19+)",
+    "source": "hc05"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Linoleic acid (omega-6) AMDR 5–10% of energy; AI 17 g/day men, 12 g/day women (19–50)",
+    "source": "hc05"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Alpha-linolenic acid (omega-3) AMDR 0.6–1.2% of energy; AI 1.6 g/day men, 1.1 g/day women (19–50)",
+    "source": "hc05"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Saturated fat, trans fat and cholesterol: as low as possible within a nutritionally adequate diet",
+    "source": "hc05"
+   },
+   {
+    "body": "WHO",
+    "value": "Saturated fat ≤10% of energy; trans fat ≤1% of energy (age 2+); total fat ≤30% of energy for adults",
+    "source": "who23"
+   }
+  ],
+  "upper_limit": {
+   "value": "None set (Health Canada sets no UL for any macronutrient; saturated and trans fat should be kept as low as possible)",
+   "source": "hc05"
+  },
+  "common_myths": [
+   {
+    "myth": "Eating fat makes you fat.",
+    "reality": "Fat is energy-dense, but it is not uniquely fattening. In a Cochrane review of 37 trials where weight loss was not the goal, eating less fat lowered body weight by only about 1.4 kg on average. Total calories and food quality matter more than fat alone.",
+    "source": "h20b"
+   },
+   {
+    "myth": "Seed oils (sunflower, soybean, canola) are toxic and cause inflammation.",
+    "reality": "A review of 15 controlled trials in healthy adults found that adding linoleic acid, the main fat in seed oils, did not raise blood markers of inflammation. A pooled analysis of 30 cohorts found higher blood linoleic acid was linked to lower cardiovascular risk and death. Note: the trial review was industry-funded and the cohort analysis was partly funded by Unilever.",
+    "source": "jf12"
+   },
+   {
+    "myth": "Coconut oil is heart-healthy.",
+    "reality": "A meta-analysis of 16 clinical trials found coconut oil raised LDL cholesterol by about 10 mg/dL compared with non-tropical vegetable oils. It raised HDL slightly too, but that does not cancel out the LDL rise. It behaves like other saturated fats.",
+    "source": "ns20"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Saturated fat (SFA)",
+    "definition": "Fatty acids with no double bonds, usually solid at room temperature. Found mainly in animal fats and tropical oils; raises LDL cholesterol."
+   },
+   {
+    "term": "Polyunsaturated fat (PUFA)",
+    "definition": "Fatty acids with two or more double bonds, liquid at room temperature. Includes omega-6 (linoleic acid) and omega-3 (ALA, EPA, DHA) fats."
+   },
+   {
+    "term": "Trans fat",
+    "definition": "Unsaturated fat with an unusual bond shape, made mostly when oils are partially hydrogenated. Raises LDL and is linked to more heart disease."
+   },
+   {
+    "term": "Omega-3 vs omega-6",
+    "definition": "Two families of essential polyunsaturated fats. Omega-6 comes mainly from seed oils and nuts; omega-3 from flax, canola and walnuts (ALA) and oily fish (EPA/DHA). Both are needed."
+   },
+   {
+    "term": "AMDR",
+    "definition": "Acceptable Macronutrient Distribution Range: the share of daily calories from a macronutrient linked to lower chronic disease risk while still meeting nutrient needs."
+   }
+  ]
+ },
+ "verdict": "The type of fat matters more than the amount. Swapping saturated and trans fats for unsaturated plant oils lowers heart events; fish-oil capsules mostly do not prevent deaths or overall heart events.",
+ "nums": [
+  [
+   "CV events (SFA cut)",
+   "−17%"
+  ],
+  [
+   "Total fat AMDR",
+   "20–35% energy"
+  ],
+  [
+   "Trans fat cap",
+   "≤1% energy (WHO)"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Cutting saturated fat for 2+ years reduces cardiovascular events",
+   "suggested_grade": "B",
+   "why": "Cochrane review of 15 RCTs (56,675 people): 17% fewer combined cardiovascular events, with larger cuts giving more protection. Certainty rated moderate; about 53–56 people would need to cut back for ~4 years to prevent one event.",
+   "sources": [
+    "h20"
+   ]
+  },
+  {
+   "claim": "Cutting saturated fat helps you live longer",
+   "suggested_grade": "D",
+   "why": "The same Cochrane review found little or no effect on all-cause or cardiovascular deaths (moderate certainty).",
+   "sources": [
+    "h20"
+   ]
+  },
+  {
+   "claim": "Replacing saturated fat with polyunsaturated fat (plant oils) lowers coronary heart disease events",
+   "suggested_grade": "B",
+   "why": "Meta-analysis of 8 RCTs (13,614 people): 19% fewer coronary events, about 10% lower risk per 5% of energy swapped. Cochrane found PUFA and carbohydrate swaps both useful. Trials are older and the lead meta-analysis author reported industry honoraria.",
+   "sources": [
+    "m10",
+    "h20",
+    "who23"
+   ]
+  },
+  {
+   "claim": "Trans fat raises heart disease risk",
+   "suggested_grade": "B",
+   "why": "Meta-analysis of prospective cohorts: highest vs lowest trans fat intake linked to 21% more coronary heart disease and 28% more coronary deaths, certainty rated moderate. WHO caps trans fat at 1% of energy. Observational, but consistent with its known LDL-raising effect.",
+   "sources": [
+    "ds15",
+    "who23"
+   ]
+  },
+  {
+   "claim": "Omega-3 (EPA/DHA) supplements prevent deaths and overall cardiovascular events",
+   "suggested_grade": "D",
+   "why": "Cochrane review of 86 RCTs (162,796 people): little or no effect on all-cause death or total cardiovascular events (high certainty) and none on stroke. Only slight, low-certainty reductions in coronary events.",
+   "sources": [
+    "a20"
+   ]
+  },
+  {
+   "claim": "EPA/DHA lowers blood triglycerides",
+   "suggested_grade": "A",
+   "why": "The same Cochrane review found about a 15% reduction in triglycerides, rising with dose, rated high certainty.",
+   "sources": [
+    "a20"
+   ]
+  }
+ ],
+ "flags": [
+  "Replacement matters: plant oils (PUFA) or fibre-rich carbohydrates are the swaps the evidence supports, not refined starch or sugar.",
+  "On blood thinners or before surgery? Ask a doctor before taking high-dose fish oil.",
+  "Most omega-3 trials used capsules, not oily fish, so results may not apply to eating fish.",
+  "Coconut and palm oils are saturated fats despite being plant-based.",
+  "Several fat studies have industry ties (Unilever, ILSI, Monsanto/Bunge); see source notes."
+ ],
+ "sources": [
+  {
+   "key": "h20",
+   "citation": "Hooper L, Martin N, Jimoh OF, Kirk C, Foster E, Abdelhamid AS. Reduction in saturated fat intake for cardiovascular disease. Cochrane Database Syst Rev. 2020;(8):CD011737.",
+   "pmid": "",
+   "doi": "10.1002/14651858.CD011737.pub3",
+   "url": "https://www.cochrane.org/evidence/CD011737",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "a20",
+   "citation": "Abdelhamid AS, Brown TJ, Brainard JS, et al. Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev. 2020;3(3):CD003177.",
+   "pmid": "32114706",
+   "doi": "10.1002/14651858.CD003177.pub5",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32114706/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "m10",
+   "citation": "Mozaffarian D, Micha R, Wallace S. Effects on coronary heart disease of increasing polyunsaturated fat in place of saturated fat: a systematic review and meta-analysis of randomized controlled trials. PLoS Med. 2010;7(3):e1000252.",
+   "pmid": "20351774",
+   "doi": "10.1371/journal.pmed.1000252",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2843598",
+   "study_type": "meta-analysis",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "ds15",
+   "citation": "de Souza RJ, Mente A, Maroleanu A, et al. Intake of saturated and trans unsaturated fatty acids and risk of all cause mortality, cardiovascular disease, and type 2 diabetes: systematic review and meta-analysis of observational studies. BMJ. 2015;351:h3978.",
+   "pmid": "26268692",
+   "doi": "10.1136/bmj.h3978",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4532752",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "h20b",
+   "citation": "Hooper L, Abdelhamid AS, Jimoh OF, Bunn D, Skeaff CM. Effects of total fat intake on body fatness in adults. Cochrane Database Syst Rev. 2020;(6):CD013636.",
+   "pmid": "",
+   "doi": "10.1002/14651858.CD013636",
+   "url": "https://www.cochrane.org/CD013636/VASC_effect-cutting-down-fat-we-eat-body-weight",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "ns20",
+   "citation": "Neelakantan N, Seah JYH, van Dam RM. The effect of coconut oil consumption on cardiovascular risk factors: a systematic review and meta-analysis of clinical trials. Circulation. 2020;141(10):803–814.",
+   "pmid": "31928080",
+   "doi": "10.1161/CIRCULATIONAHA.119.043052",
+   "url": "https://www.unboundmedicine.com/medline/citation/31928080/full_citation",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "jf12",
+   "citation": "Johnson GH, Fritsche K. Effect of dietary linoleic acid on markers of inflammation in healthy persons: a systematic review of randomized controlled trials. J Acad Nutr Diet. 2012;112(7):1029–1041.",
+   "pmid": "22889633",
+   "doi": "10.1016/j.jand.2012.03.029",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22889633/",
+   "study_type": "review",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "mk19",
+   "citation": "Marklund M, Wu JHY, Imamura F, et al. Biomarkers of dietary omega-6 fatty acids and incident cardiovascular disease and mortality: an individual-level pooled analysis of 30 cohort studies. Circulation. 2019;139(21):2422–2436.",
+   "pmid": "30971107",
+   "doi": "10.1161/CIRCULATIONAHA.118.038908",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6582360",
+   "study_type": "cohort",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "hc05",
+   "citation": "Health Canada. Dietary Reference Intakes tables: Reference values for macronutrients. Ottawa: Health Canada; 2005 (based on Institute of Medicine DRIs).",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients-dietary-reference-intakes-tables-2005.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "who23",
+   "citation": "World Health Organization. Saturated fatty acid and trans-fatty acid intake for adults and children: WHO guideline. Geneva: WHO; 2023. ISBN 978-92-4-007363-0.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.who.int/publications/i/item/9789240073630",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hc18",
+   "citation": "Health Canada. Notice of Modification: Prohibiting the Use of Partially Hydrogenated Oils in Foods. 2018.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/public-involvement-partnerships/modification-prohibiting-use-partially-hydrogenated-oils-in-foods.html",
+   "study_type": "regulation",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Does replacing saturated fat with monounsaturated fat (e.g. olive oil) give the same benefit? Cochrane found trial data too limited to say.",
+  "Do different saturated-fat foods (dairy vs processed meat) carry different risks? Not addressed by the sources here.",
+  "Long-term, large RCTs of very high linoleic acid intakes are lacking; most seed-oil safety evidence is short trials plus cohorts.",
+  "Is the omega-6 to omega-3 ratio meaningful on its own, beyond getting enough of each? Not resolved by these sources."
+ ],
+ "confidence_notes": "PubMed and PMC pages were behind a browser check, so some details were confirmed via PMC/journal mirrors and Cochrane pages instead. PMIDs for h20 (pub3, Aug 2020) and h20b were not shown on any page I could open, so they are left blank rather than guessed. a20 and jf12 PMIDs come from the search-result URLs and the PubMed record listed via Cochrane/PMC; jf12 details were confirmed from a PDF copy of the paper. m10 is marked industry_funded because the lead author disclosed honoraria from Unilever and others (the study itself was NIH-funded). jf12 was funded by ILSI North America and one author consulted for Monsanto and Bunge. mk19 was partly funded by Unilever. The Canada trans-fat ban (2018) in food_sources is general knowledge, not from a cited source here; remove it or add a Health Canada source before publishing. I did not open the full WHO guideline PDF; WHO figures come from the WHO news release of 17 July 2023, which matches the guideline title and date."
+}

@@ -1,0 +1,265 @@
+{
+ "id": "vitamin-k",
+ "name": "Vitamin K",
+ "kind": "Micronutrient",
+ "encyclopedia": {
+  "what_it_is": "Vitamin K is a family of fat-soluble compounds. K1 (phylloquinone) comes mainly from green leafy vegetables and plant oils, while K2 (menaquinones such as MK-4 and MK-7) is made by bacteria and found in fermented foods like natto and in small amounts in cheese and other animal foods. The body also converts some K1 into MK-4.",
+  "how_it_works": "Vitamin K lets the liver switch on several clotting proteins, so blood can form clots when you are injured. It also activates proteins in bone (osteocalcin) and in blood vessel walls (matrix Gla protein), which is why it has been studied for bone and heart health. It is absorbed with dietary fat, so eating greens with some oil improves uptake.",
+  "food_sources": [
+   "Natto (fermented soybeans, rich in MK-7)",
+   "Collard greens and turnip greens (cooked)",
+   "Spinach and kale",
+   "Broccoli",
+   "Soybean and canola oil",
+   "Cheese (small amounts of K2)"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Adequate Intake: men 19+ 120 µg/day; women 19+ 90 µg/day (incl. pregnancy and lactation); teens 14–18 75 µg/day",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Infants 0–6 mo 2.0 µg/day; 7–12 mo 2.5 µg/day; children 1–3 y 30 µg/day; 4–8 y 55 µg/day; 9–13 y 60 µg/day",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "NIH ODS",
+    "value": "Same AI values (120 µg men, 90 µg women); no separate value for K1 vs K2",
+    "source": "nih-ods-vitk"
+   }
+  ],
+  "upper_limit": {
+   "value": "None set (Health Canada could not set one due to lack of suitable data; this does not mean high intakes are risk-free)",
+   "source": "hc-dri-vitamins"
+  },
+  "common_myths": [
+   {
+    "myth": "If you take warfarin, you must avoid leafy greens.",
+    "reality": "The goal is a steady, consistent vitamin K intake, not avoidance. A systematic review found weak evidence that normal diets disturb INR and argued against advising patients to cut vitamin K; sudden big changes are what matter.",
+    "source": "violi-2016"
+   },
+   {
+    "myth": "Vitamin K2 supplements clear calcium out of your arteries.",
+    "reality": "The best-designed trial to date (AVADEC, 365 men, MK-7 plus vitamin D for 2 years) found no slowing of heart valve calcification. Pooled small trials show at most a modest, uncertain effect on coronary calcium.",
+    "source": "avadec-2022"
+   },
+   {
+    "myth": "The newborn vitamin K shot is unnecessary if the baby is breastfed.",
+    "reality": "The opposite: late vitamin K deficiency bleeding occurs almost only in breastfed babies, because breast milk is low in vitamin K. Canadian paediatric guidance recommends the injection for all newborns.",
+    "source": "cps-cfpc-2018"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Phylloquinone (K1)",
+    "definition": "The plant form of vitamin K and the main form in most diets."
+   },
+   {
+    "term": "Menaquinones (K2, MK-n)",
+    "definition": "Bacterial forms of vitamin K; the number (MK-4, MK-7) refers to the length of a side chain, which affects how long it stays in the blood."
+   },
+   {
+    "term": "INR",
+    "definition": "International Normalized Ratio, a blood test that measures how long blood takes to clot; used to adjust warfarin doses."
+   },
+   {
+    "term": "VKDB",
+    "definition": "Vitamin K deficiency bleeding, a rare but potentially fatal bleeding disorder in infants, including bleeding into the brain."
+   },
+   {
+    "term": "Matrix Gla protein (MGP)",
+    "definition": "A vitamin K-dependent protein in blood vessel walls thought to help prevent calcium deposits; the basis of K2 heart-health claims."
+   }
+  ]
+ },
+ "verdict": "Most adults get enough vitamin K from vegetables and oils, and supplements have not reliably improved bone density or artery calcification in good trials. The clear wins are the newborn injection and, for warfarin users, keeping intake steady rather than avoiding it.",
+ "nums": [
+  [
+   "AI men",
+   "120 µg/day"
+  ],
+  [
+   "AI women",
+   "90 µg/day"
+  ],
+  [
+   "Upper limit",
+   "None set"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "A single vitamin K injection at birth prevents classic vitamin K deficiency bleeding in newborns.",
+   "suggested_grade": "A",
+   "why": "A Cochrane review found a single 1 mg intramuscular dose effective against classic bleeding of the newborn, and Canadian paediatric guidance recommends it for all newborns; oral dosing is less effective against late bleeding.",
+   "sources": [
+    "cochrane-newborn-2000",
+    "cps-cfpc-2018"
+   ]
+  },
+  {
+   "claim": "People on warfarin should keep vitamin K intake consistent rather than cutting it out.",
+   "suggested_grade": "C",
+   "why": "A systematic review of 11 mostly observational, low-quality studies found conflicting effects of usual diets on INR and concluded restriction is not justified; stability of intake is the consensus advice. Evidence is weak but points one way.",
+   "sources": [
+    "violi-2016",
+    "nih-ods-vitk"
+   ]
+  },
+  {
+   "claim": "Vitamin K supplements reduce fracture risk.",
+   "suggested_grade": "C",
+   "why": "An early meta-analysis showed large fracture reductions, but all fracture trials were Japanese studies of 45 mg/day MK-4, a drug-level dose. A 2019 update found a smaller benefit for clinical fractures that lost significance in low risk-of-bias trials, and no effect on vertebral fractures.",
+   "sources": [
+    "cockayne-2006",
+    "mott-2019",
+    "ecko-2008"
+   ]
+  },
+  {
+   "claim": "Vitamin K supplements improve bone mineral density in postmenopausal women.",
+   "suggested_grade": "D",
+   "why": "The 2019 meta-analysis found no convincing BMD benefit in postmenopausal or osteoporotic patients once high-bias trials were removed, and the Canadian ECKO trial (5 mg K1 daily for 2–4 years) found no difference in BMD loss versus placebo.",
+   "sources": [
+    "mott-2019",
+    "ecko-2008"
+   ]
+  },
+  {
+   "claim": "Vitamin K2 (MK-7) supplements slow vascular or heart valve calcification.",
+   "suggested_grade": "C",
+   "why": "A 2023 meta-analysis of 14 small RCTs found a borderline slowing of coronary calcium (4 trials) but no effect on other vessels in most studies; the larger AVADEC trial found no effect on aortic valve calcification after 2 years.",
+   "sources": [
+    "li-2023",
+    "avadec-2022"
+   ]
+  },
+  {
+   "claim": "Clinically significant vitamin K deficiency is rare in healthy adults.",
+   "suggested_grade": "B",
+   "why": "Official reviews note deficiency in adults mostly occurs with fat malabsorption (e.g., celiac disease, cystic fibrosis, bariatric surgery) or drugs that interfere with vitamin K; average intakes in surveys exceed the AI.",
+   "sources": [
+    "nih-ods-vitk"
+   ]
+  }
+ ],
+ "flags": [
+  "Warfarin and other vitamin K antagonists (acenocoumarol, phenprocoumon): do not start, stop or change vitamin K supplements or large diet shifts without the prescriber; INR can swing. Natto and K2 supplements are especially potent.",
+  "Fat malabsorption (celiac disease, cystic fibrosis, ulcerative colitis, short bowel, bariatric surgery) raises deficiency risk.",
+  "Long-term antibiotics, bile acid sequestrants (cholestyramine) and orlistat can lower vitamin K status; orlistat with warfarin can change clotting time.",
+  "Exclusively breastfed infants are at highest risk of late VKDB; parents declining the injection should follow the full repeated oral schedule.",
+  "Menadione (K3) is not used in supplements because of liver cell toxicity in lab studies.",
+  "Japanese fracture trials used 45 mg/day MK-4, roughly 400 times the adult AI; results do not translate to typical supplement doses."
+ ],
+ "sources": [
+  {
+   "key": "hc-dri-vitamins",
+   "citation": "Health Canada. Dietary reference intakes tables: Reference values for vitamins. Government of Canada.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins-dietary-reference-intakes-tables-2005.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "nih-ods-vitk",
+   "citation": "NIH Office of Dietary Supplements. Vitamin K: Fact Sheet for Health Professionals.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "cochrane-newborn-2000",
+   "citation": "Puckett RM, Offringa M. Prophylactic vitamin K for vitamin K deficiency bleeding in neonates. Cochrane Database Syst Rev. 2000;(4):CD002776.",
+   "pmid": "",
+   "doi": "10.1002/14651858.CD002776",
+   "url": "https://www.cochrane.org/evidence/CD002776_prophylactic-vitamin-k-vitamin-k-deficiency-bleeding-neonates",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "cps-cfpc-2018",
+   "citation": "Ng E, Loewy AD. Guidelines for vitamin K prophylaxis in newborns: A joint statement of the Canadian Paediatric Society and the College of Family Physicians of Canada. Can Fam Physician. 2018;64(10):736-739.",
+   "pmid": "30315016",
+   "doi": "",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6184976",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "violi-2016",
+   "citation": "Violi F, Lip GYH, Pignatelli P, Pastori D. Interaction between dietary vitamin K intake and anticoagulation by vitamin K antagonists: is it really true? A systematic review. Medicine (Baltimore). 2016;95(10):e2895.",
+   "pmid": "26962786",
+   "doi": "10.1097/MD.0000000000002895",
+   "url": "https://iris.uniroma1.it/handle/11573/932590",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "cockayne-2006",
+   "citation": "Cockayne S, Adamson J, Lanham-New S, Shearer MJ, Gilbody S, Torgerson DJ. Vitamin K and the prevention of fractures: systematic review and meta-analysis of randomized controlled trials. Arch Intern Med. 2006;166(12):1256-1261.",
+   "pmid": "16801507",
+   "doi": "10.1001/archinte.166.12.1256",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/5639/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "mott-2019",
+   "citation": "Mott A, Bradley T, Wright K, Cockayne ES, Shearer MJ, Adamson J, Lanham-New SA, Torgerson DJ. Effect of vitamin K on bone mineral density and fractures in adults: an updated systematic review and meta-analysis of randomised controlled trials. Osteoporos Int. 2019;30(8):1543-1559.",
+   "pmid": "31076817",
+   "doi": "10.1007/s00198-019-04949-0",
+   "url": "https://link.springer.com/article/10.1007/s00198-019-04949-0",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "ecko-2008",
+   "citation": "Cheung AM, Tile L, Lee Y, Tomlinson G, Hawker G, Scher J, et al. Vitamin K supplementation in postmenopausal women with osteopenia (ECKO trial): a randomized controlled trial. PLoS Med. 2008;5(10):e196.",
+   "pmid": "18922041",
+   "doi": "10.1371/journal.pmed.0050196",
+   "url": "https://doaj.org/article/c580dcd4040549c0afa6a0caa458ac9f",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "avadec-2022",
+   "citation": "Diederichsen ACP, Lindholt JS, Möller S, Øvrehus KA, Auscher S, Lambrechtsen J, et al. Vitamin K2 and D in patients with aortic valve calcification: a randomized double-blinded clinical trial. Circulation. 2022;145(18):1387-1397.",
+   "pmid": "35465686",
+   "doi": "10.1161/CIRCULATIONAHA.121.057008",
+   "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.057008",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "li-2023",
+   "citation": "Li T, Wang Y, Tu WP. Vitamin K supplementation and vascular calcification: a systematic review and meta-analysis of randomized controlled trials. Front Nutr. 2023;10:1115069.",
+   "pmid": "",
+   "doi": "10.3389/fnut.2023.1115069",
+   "url": "https://www.frontiersin.org/articles/10.3389/fnut.2023.1115069/full",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Do typical-dose MK-7 supplements (90–360 µg/day) have any effect on hard outcomes (fractures, heart attacks) rather than imaging or blood markers?",
+  "Is there a meaningful benefit of vitamin K for vascular calcification in chronic kidney disease, where deficiency is common?",
+  "Should K1 and K2 have separate intake recommendations, given differences in how long they circulate?",
+  "How should the integrity concerns about some earlier Japanese MK-4 fracture trials change the fracture evidence?"
+ ],
+ "confidence_notes": "PubMed and PMC pages were blocked by a browser check, so records were confirmed via alternate pages (White Rose eprints, DOAJ, Springer, Frontiers, Cochrane, BVS, university repository). PMIDs for Cockayne 2006, Mott 2019 and ECKO 2008 come from PubMed URLs returned by search with matching titles, not from opening the PubMed page itself. Li 2023 PMID not confirmed, left blank. AVADEC marked industry_funded true because study tablets were donated by MK-7 supplier Kappa Bioscience and Orkla Care, and the lead author sat on an MK-7 GRAS safety panel; main funding was public/foundation. ECKO funding not visible on pages opened. Cochrane newborn review is from 2000 and may have been withdrawn or not updated; check current status. The DOAC flag is general pharmacology, not from an opened source. Mott 2019 mentions a retracted trial in the earlier evidence base; exact trial not identified here."
+}

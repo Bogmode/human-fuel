@@ -1,0 +1,252 @@
+{
+ "id": "vitamin-e",
+ "name": "Vitamin E",
+ "kind": "Micronutrient",
+ "encyclopedia": {
+  "what_it_is": "Vitamin E is a family of fat-soluble compounds; alpha-tocopherol is the form the body keeps and the one official intake targets are based on. It comes naturally in plant oils, nuts and seeds, and is sold as natural (RRR-) or synthetic (all-rac-) supplements.",
+  "how_it_works": "Vitamin E sits in cell membranes and the fats in your blood, where it acts as an antioxidant that stops chain reactions of free-radical damage to fats. At high supplement doses it also appears to dampen blood clotting, which is why large doses raise bleeding concerns.",
+  "food_sources": [
+   "Wheat germ, sunflower and safflower oils",
+   "Corn and soybean oils (smaller amounts)",
+   "Almonds, hazelnuts and peanuts",
+   "Sunflower seeds",
+   "Spinach and broccoli (smaller amounts)",
+   "Some fortified cereals, juices and margarines"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Adults 19+: 15 mg/day alpha-tocopherol (pregnancy 15 mg; breastfeeding 19 mg)",
+    "source": "hc-dri-vitamins"
+   }
+  ],
+  "upper_limit": {
+   "value": "1,000 mg/day for adults, from supplements and/or fortified foods (Health Canada applies it to synthetic vitamin E; NIH ODS gives it as 1,500 IU natural or 1,100 IU synthetic)",
+   "source": "hc-dri-vitamins"
+  },
+  "common_myths": [
+   {
+    "myth": "As an antioxidant, vitamin E supplements protect your heart.",
+    "reality": "Two large long-term trials (HOPE/HOPE-TOO and Physicians' Health Study II) found 400 IU doses did not reduce heart attacks, strokes or heart deaths. HOPE-TOO even found slightly more heart failure.",
+    "source": "lonn-2005-hope"
+   },
+   {
+    "myth": "Extra antioxidants are harmless, so more is better.",
+    "reality": "A Cochrane review of 78 trials found antioxidant pills did not prevent death, and vitamin E was linked to a small rise in mortality in the more reliable trials.",
+    "source": "bjelakovic-2012-cochrane"
+   },
+   {
+    "myth": "You should limit vitamin E-rich foods to avoid an overdose.",
+    "reality": "Vitamin E naturally present in food is not considered harmful; the safety concern is with high-dose supplements.",
+    "source": "nih-ods-vite-consumer"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Alpha-tocopherol",
+    "definition": "The form of vitamin E the body holds onto and uses; intake targets are based on it."
+   },
+   {
+    "term": "RRR- vs all-rac-alpha-tocopherol",
+    "definition": "Natural vitamin E (RRR) versus synthetic (all-rac). The synthetic form is a mix of eight versions, and only some of them count toward your needs."
+   },
+   {
+    "term": "IU (international unit)",
+    "definition": "An older label unit. 1,000 mg is about 1,500 IU of natural or 1,100 IU of synthetic vitamin E."
+   },
+   {
+    "term": "Haemorrhagic stroke",
+    "definition": "A stroke caused by bleeding in the brain, as opposed to a clot (ischaemic stroke)."
+   },
+   {
+    "term": "NASH / MASH",
+    "definition": "Fatty liver disease with inflammation and liver cell damage. It was renamed metabolic dysfunction-associated steatohepatitis (MASH)."
+   }
+  ]
+ },
+ "verdict": "Most people get enough vitamin E from oils, nuts and seeds. Supplements have failed to prevent heart disease, cancer or death and may raise prostate cancer and brain-bleed risk. The only well-supported medical use is supervised high-dose treatment for NASH/MASH in adults without diabetes.",
+ "nums": [
+  [
+   "Adult RDA",
+   "15 mg/day"
+  ],
+  [
+   "Upper limit",
+   "1,000 mg/day"
+  ],
+  [
+   "SELECT prostate",
+   "HR 1.17 (+17%)"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Vitamin E supplements prevent heart attacks, strokes and cardiovascular death.",
+   "suggested_grade": "D",
+   "why": "In HOPE/HOPE-TOO (400 IU/day, about 7 years), major cardiovascular events were unchanged (RR 1.04) and heart failure rose (RR 1.13). In PHS II (400 IU every other day, about 8 years), major events were also unchanged (HR 1.01).",
+   "sources": [
+    "lonn-2005-hope",
+    "sesso-2008-phs2"
+   ]
+  },
+  {
+   "claim": "Vitamin E supplements help prevent prostate cancer.",
+   "suggested_grade": "D",
+   "why": "SELECT randomized about 35,000 healthy men. Those taking 400 IU/day of synthetic vitamin E had 17% more prostate cancers than placebo (HR 1.17), about 1.6 extra cases per 1,000 person-years.",
+   "sources": [
+    "klein-2011-select"
+   ]
+  },
+  {
+   "claim": "Antioxidant vitamin E supplements lower the risk of dying or extend lifespan.",
+   "suggested_grade": "D",
+   "why": "A Cochrane review of 78 RCTs found no survival benefit, and a slight rise in deaths in low-bias trials (RR 1.03). An earlier meta-analysis of 19 RCTs linked doses of 400 IU/day or more to higher all-cause mortality, though mostly in people with chronic disease.",
+   "sources": [
+    "bjelakovic-2012-cochrane",
+    "miller-2005-meta"
+   ]
+  },
+  {
+   "claim": "Vitamin E slows Alzheimer's disease or stops mild cognitive impairment from progressing to dementia.",
+   "suggested_grade": "C",
+   "why": "A Cochrane review found no effect on cognition in Alzheimer's and no effect on progression from mild cognitive impairment (RR 1.03). A single trial (n about 280) showed slightly slower decline in daily function, so the evidence is thin.",
+   "sources": [
+    "farina-2017-cochrane"
+   ]
+  },
+  {
+   "claim": "High-dose vitamin E (800 IU/day) improves NASH/MASH liver damage in adults without diabetes.",
+   "suggested_grade": "C",
+   "why": "In the NIH-funded PIVENS RCT (247 adults, 96 weeks), NASH improved in 43% on vitamin E versus 19% on placebo, with lower liver enzymes, but fibrosis did not significantly improve. It is one good trial, at a dose far above dietary intake, and was used as treatment, not prevention. Graded C rather than B because the trial dose (800 IU/day) is far above what diet provides.",
+   "sources": [
+    "sanyal-2010-pivens"
+   ]
+  },
+  {
+   "claim": "High-dose vitamin E supplements increase the risk of bleeding, including haemorrhagic stroke.",
+   "suggested_grade": "B",
+   "why": "PHS II found more haemorrhagic strokes with vitamin E (HR 1.74). A meta-analysis of 9 RCTs found a borderline 22% rise (RR 1.22, CI 1.00–1.48), offset by fewer ischaemic strokes. NIH ODS warns of added bleeding risk with anticoagulants such as warfarin.",
+   "sources": [
+    "sesso-2008-phs2",
+    "schurks-2010-stroke",
+    "nih-ods-vite-consumer"
+   ]
+  }
+ ],
+ "flags": [
+  "Anticoagulants and antiplatelets (e.g. warfarin): vitamin E supplements can add to bleeding risk. Talk to your prescriber before taking them.",
+  "Stop high-dose supplements ahead of surgery only on your clinician's advice, because they may affect clotting (NIH ODS notes reduced clotting at high doses).",
+  "Men: 400 IU/day of synthetic vitamin E raised prostate cancer risk in SELECT.",
+  "People with heart disease or diabetes: HOPE-TOO linked 400 IU/day to more heart failure.",
+  "High-dose use for NASH/MASH should be supervised by a doctor. PIVENS excluded people with diabetes and cirrhosis, and its long-term safety is unclear.",
+  "Supplement labels in IU: natural and synthetic forms convert to mg differently, so check against the 1,000 mg upper limit."
+ ],
+ "sources": [
+  {
+   "key": "hc-dri-vitamins",
+   "citation": "Health Canada. Dietary Reference Intakes Tables: Reference Values for Vitamins. Modified 2025-11-19.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "nih-ods-vite-consumer",
+   "citation": "NIH Office of Dietary Supplements. Vitamin E: Fact Sheet for Consumers. Updated 2021-03-22.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminE-Consumer/",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "lonn-2005-hope",
+   "citation": "Lonn E, Bosch J, Yusuf S, et al. (HOPE and HOPE-TOO Trial Investigators). Effects of long-term vitamin E supplementation on cardiovascular events and cancer: a randomized controlled trial. JAMA. 2005;293(11):1338-1347.",
+   "pmid": "15769967",
+   "doi": "10.1001/jama.293.11.1338",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/200541",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "sesso-2008-phs2",
+   "citation": "Sesso HD, Buring JE, Christen WG, et al. Vitamins E and C in the prevention of cardiovascular disease in men: the Physicians' Health Study II randomized controlled trial. JAMA. 2008;300(18):2123-2133.",
+   "pmid": "18997197",
+   "doi": "10.1001/jama.2008.600",
+   "url": "https://jamanetwork.com/journals/jama/article-abstract/1028653",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "klein-2011-select",
+   "citation": "Klein EA, Thompson IM, Tangen CM, et al. Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT). JAMA. 2011;306(14):1549-1556.",
+   "pmid": "21990298",
+   "doi": "10.1001/jama.2011.1437",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/1104493",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "miller-2005-meta",
+   "citation": "Miller ER, et al. Meta-analysis: high-dosage vitamin E supplementation may increase all-cause mortality. Ann Intern Med. 2005;142(1):37-46.",
+   "pmid": "15537682",
+   "doi": "10.7326/0003-4819-142-1-200501040-00110",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15537682/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "bjelakovic-2012-cochrane",
+   "citation": "Bjelakovic G, Nikolova D, Gluud LL, Simonetti RG, Gluud C. Antioxidant supplements for prevention of mortality in healthy participants and patients with various diseases. Cochrane Database Syst Rev. 2012;(3):CD007176.",
+   "pmid": "22419320",
+   "doi": "10.1002/14651858.CD007176.pub2",
+   "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007176.pub2/information",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "farina-2017-cochrane",
+   "citation": "Farina N, Llewellyn D, Isaac MGEKN, Tabet N. Vitamin E for Alzheimer's dementia and mild cognitive impairment. Cochrane Database Syst Rev. 2017;(4):CD002854.",
+   "pmid": "28418065",
+   "doi": "10.1002/14651858.CD002854.pub5",
+   "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002854.pub5/information",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "sanyal-2010-pivens",
+   "citation": "Sanyal AJ, et al. (NASH CRN). Pioglitazone, vitamin E, or placebo for nonalcoholic steatohepatitis. N Engl J Med. 2010;362(18):1675-1685.",
+   "pmid": "20427778",
+   "doi": "10.1056/NEJMoa0907929",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20427778/",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "schurks-2010-stroke",
+   "citation": "Schürks M, Glynn RJ, Rist PM, et al. Effects of vitamin E on stroke subtypes: meta-analysis of randomised controlled trials. BMJ. 2010;341:c5702.",
+   "pmid": "",
+   "doi": "10.1136/bmj.c5702",
+   "url": "https://doi.org/10.1136/bmj.c5702",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Is there a dose below which long-term vitamin E supplements are clearly safe, given the hints of harm above about 150–400 IU/day?",
+  "Does vitamin E help people with NASH/MASH who also have diabetes, and does it improve fibrosis or outcomes over the long term?",
+  "Do natural (RRR) and synthetic (all-rac) forms differ in harm, given that SELECT used synthetic and HOPE used natural?"
+ ],
+ "confidence_notes": "The NIH ODS health-professional fact sheet could not be opened (site error), so mechanism text is general, and only the consumer fact sheet was used. PubMed/PMC pages showed captchas: HOPE and PHS II details were confirmed on JAMA, and their PMIDs come from search-result URLs whose titles matched. The Schürks 2010 BMJ PMID was not confirmed, so it is left blank (PMC2974412 seen in search). For Miller 2005, the full author list and funding were not seen (only 'Miller ER, et al.'), so industry_funded=false is unconfirmed. For PIVENS, NIDDK funding was confirmed, but who supplied the study drugs was not, so industry ties are unconfirmed. HOPE and PHS II are marked industry_funded because they had partial industry funding or study agents (Natural Source Vitamin E Association; BASF/Wyeth/DSM). Their results were null or harmful, so no downgrade was applied. SELECT agents were supplied by industry (Perrigo, Sabinsa, Tishcon, DSM), but it was NCI-funded, so it is marked false. The PIVENS claim is kept at B even though 800 IU is far above dietary intake, because the dose is the therapeutic claim itself; the caller may prefer C under the downgrade rule."
+}

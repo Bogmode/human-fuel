@@ -1,0 +1,216 @@
+{
+  "id": "vitamin-a",
+  "name": "Vitamin A",
+  "kind": "Micronutrient",
+  "encyclopedia": {
+    "what_it_is": "Vitamin A is a fat-soluble vitamin that comes in two forms: preformed vitamin A (retinol and retinyl esters) from animal foods, fortified foods and supplements, and provitamin A carotenoids such as beta-carotene from coloured plants. The body converts some beta-carotene into retinol as needed, and stores extra vitamin A mainly in the liver.",
+    "how_it_works": "In the eye, a retinol-derived molecule is part of rhodopsin, the pigment that lets you see in dim light, so deficiency first shows up as night blindness. Retinoic acid, another form, switches genes on and off to keep skin, the lining of the eyes, gut and lungs healthy, and supports immune cells and fetal development.",
+    "food_sources": [
+      "Beef liver and other organ meats (very high in preformed vitamin A)",
+      "Fish such as herring",
+      "Milk fortified with vitamins A and D",
+      "Eggs",
+      "Sweet potato",
+      "Carrots",
+      "Spinach and other dark leafy greens",
+      "Pumpkin",
+      "Broccoli"
+    ],
+    "official_intake": [
+      {"body": "Health Canada", "value": "RDA adult men 19+: 900 µg RAE/day", "source": "hc-dri"},
+      {"body": "Health Canada", "value": "RDA adult women 19+: 700 µg RAE/day", "source": "hc-dri"},
+      {"body": "Health Canada", "value": "RDA pregnancy (19–50 y): 770 µg RAE/day; lactation (19–50 y): 1,300 µg RAE/day", "source": "hc-dri"},
+      {"body": "NIH ODS", "value": "RAE conversions: 1 µg retinol = 1 µg RAE; 2 µg supplemental beta-carotene = 1 µg RAE; 12 µg food beta-carotene = 1 µg RAE; 24 µg food alpha-carotene or beta-cryptoxanthin = 1 µg RAE. 1 IU retinol = 0.3 µg RAE", "source": "nih-ods"}
+    ],
+    "upper_limit": {
+      "value": "Adults 19+ (including pregnancy and lactation): 3,000 µg/day of preformed vitamin A (retinol). The UL does not apply to beta-carotene or other carotenoids.",
+      "source": "hc-dri"
+    },
+    "common_myths": [
+      {
+        "myth": "Eating lots of carrots or other beta-carotene foods can poison you with vitamin A.",
+        "reality": "The upper limit applies only to preformed vitamin A. High beta-carotene intake from food mainly causes carotenodermia, a harmless yellow-orange skin tint that fades when intake drops. The real toxicity risk is from liver, high-dose retinol supplements and retinoid drugs.",
+        "source": "nih-ods"
+      },
+      {
+        "myth": "Beta-carotene supplements are an easy way to lower cancer risk.",
+        "reality": "A pooled analysis of randomized trials found no drop in overall cancer with beta-carotene supplements, and high doses (20–30 mg/day) raised lung and stomach cancer rates, especially in smokers and asbestos-exposed workers.",
+        "source": "druesne-pecollo-2010"
+      },
+      {
+        "myth": "Extra vitamin A sharpens your eyesight.",
+        "reality": "Vitamin A prevents and reverses night blindness caused by deficiency, which is why supplementation programs work in places where deficiency is common. The trials showing benefit were in deficient populations, not in well-fed people with normal vision.",
+        "source": "imdad-2022"
+      }
+    ],
+    "glossary": [
+      {"term": "RAE (retinol activity equivalent)", "definition": "The unit used to compare vitamin A forms by how much usable retinol they provide. Food beta-carotene counts for much less than retinol because the body absorbs and converts only part of it."},
+      {"term": "Preformed vitamin A", "definition": "Vitamin A already in its active form (retinol or retinyl esters), found in animal foods, fortified foods and most supplements. This is the form with an upper limit."},
+      {"term": "Provitamin A carotenoid", "definition": "A plant pigment, mainly beta-carotene, that the body can turn into vitamin A. Conversion slows when vitamin A stores are full."},
+      {"term": "Xerophthalmia", "definition": "Eye damage from vitamin A deficiency, starting with night blindness and dryness and potentially ending in corneal scarring and blindness."},
+      {"term": "Hypervitaminosis A", "definition": "Vitamin A toxicity from too much preformed vitamin A, causing symptoms such as headache, nausea, blurred vision, joint pain and liver problems."}
+    ]
+  },
+  "verdict": "Most people eating a varied diet with some animal foods, fortified milk or orange and green vegetables get enough vitamin A; supplements clearly save lives where deficiency is common but offer no proven extra benefit otherwise. High-dose preformed vitamin A is risky in pregnancy and possibly for bones, and smokers should avoid beta-carotene supplements.",
+  "nums": [
+    ["RDA men / women", "900 / 700 µg RAE"],
+    ["Adult UL (retinol)", "3,000 µg/day"],
+    ["Child mortality cut", "12% (RR 0.88)"]
+  ],
+  "claims": [
+    {
+      "claim": "In low- and middle-income countries, vitamin A supplements given to children aged 6 months to 5 years reduce deaths from all causes.",
+      "suggested_grade": "A",
+      "why": "A 2022 Cochrane review of 19 trials found about 12% fewer deaths overall (RR 0.88) and fewer diarrhoea deaths, both high certainty, plus fewer new measles cases. This applies to populations where deficiency is common, not to well-fed children.",
+      "sources": ["imdad-2022"]
+    },
+    {
+      "claim": "Correcting vitamin A deficiency prevents night blindness.",
+      "suggested_grade": "A",
+      "why": "Night blindness is the first clinical sign of deficiency. Cochrane reviews found supplementation cut night blindness by about two-thirds in young children (RR 0.32, moderate certainty) and lowered it in pregnant women (RR 0.79) in deficient settings.",
+      "sources": ["imdad-2022", "mccauley-2015", "nih-ods"]
+    },
+    {
+      "claim": "High-dose beta-carotene supplements increase lung cancer risk in smokers and asbestos-exposed workers.",
+      "suggested_grade": "A",
+      "why": "In ATBC, 20 mg/day raised lung cancer by 18% and total deaths by 8% in Finnish male smokers. CARET, using 30 mg beta-carotene plus 25,000 IU retinyl palmitate, was stopped early after lung cancer rose 28% and lung cancer deaths 46%; a meta-analysis of RCTs confirmed the harm at 20–30 mg/day.",
+      "sources": ["atbc-1994", "caret-1996", "druesne-pecollo-2010"]
+    },
+    {
+      "claim": "Taking more than about 10,000 IU (3,000 µg) per day of preformed vitamin A in early pregnancy raises the risk of birth defects.",
+      "suggested_grade": "C",
+      "why": "In a cohort of 22,748 pregnant women, supplement intake above 10,000 IU/day was linked to about 4.8 times the rate of defects in cranial neural crest tissues, concentrated before week 7. Evidence is observational, but it fits the known effects of retinoid drugs and is the basis for the 3,000 µg upper limit.",
+      "sources": ["rothman-1995", "nih-ods", "hc-dri"]
+    },
+    {
+      "claim": "High intake of retinol (preformed vitamin A) increases hip fracture risk.",
+      "suggested_grade": "C",
+      "why": "A meta-analysis of cohort studies found higher retinol intake linked to a 40% higher hip fracture risk, yet slightly lower total fracture risk; beta-carotene showed no link and low blood retinol was also associated with more hip fractures. Observational and mixed, so cause is not established.",
+      "sources": ["zhang-2017"]
+    },
+    {
+      "claim": "Topical retinol improves fine wrinkles in naturally aged skin.",
+      "suggested_grade": "C",
+      "why": "One randomized, vehicle-controlled trial in 36 elderly people found 0.4% retinol lotion for 24 weeks improved fine wrinkling and boosted collagen markers. It was small and short; no good trials were found showing oral vitamin A supplements improve skin in people who are not deficient.",
+      "sources": ["kafi-2007"]
+    }
+  ],
+  "flags": [
+    "Pregnancy: avoid preformed vitamin A supplements above 3,000 µg RAE (10,000 IU) per day and limit liver; beta-carotene is not known to cause birth defects.",
+    "Isotretinoin, acitretin, etretinate and bexarotene are vitamin A-type drugs; combining them with vitamin A supplements raises toxicity risk, and several cause severe birth defects.",
+    "Current and former smokers and people exposed to asbestos should not take high-dose beta-carotene supplements (20–30 mg/day raised lung cancer risk).",
+    "Orlistat reduces absorption of vitamin A and beta-carotene; a multivitamin taken apart from the dose is usually advised.",
+    "Liver is extremely high in preformed vitamin A (about 6,500 µg RAE per 85 g serving of beef liver), more than double the adult upper limit in one serving.",
+    "Acute toxicity can follow single very large doses; chronic excess causes dry skin, joint and muscle pain, fatigue, depression and liver damage.",
+    "Older adults with high retinol intake from supplements and fortified foods may have higher hip fracture risk (observational evidence)."
+  ],
+  "sources": [
+    {
+      "key": "hc-dri",
+      "citation": "Health Canada. Dietary reference intakes tables: Reference values for vitamins. 2005 (page modified 2025-11-19).",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins-dietary-reference-intakes-tables-2005.html",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "nih-ods",
+      "citation": "NIH Office of Dietary Supplements. Vitamin A and Carotenoids: Fact Sheet for Health Professionals.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/",
+      "study_type": "fact sheet",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "imdad-2022",
+      "citation": "Imdad A, Mayo-Wilson E, Haykal MR, Regan A, Sidhu J, Smith A, Bhutta ZA. Vitamin A supplementation for preventing morbidity and mortality in children from six months to five years of age. Cochrane Database Syst Rev. 2022;(3):CD008524.",
+      "pmid": "35294044",
+      "doi": "10.1002/14651858.CD008524.pub4",
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008524.pub4/information",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "mccauley-2015",
+      "citation": "McCauley ME, van den Broek N, Dou L, Othman M. Vitamin A supplementation during pregnancy for maternal and newborn outcomes. Cochrane Database Syst Rev. 2015;(10):CD008666.",
+      "pmid": "26503498",
+      "doi": "10.1002/14651858.CD008666.pub3",
+      "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008666.pub3/information",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "atbc-1994",
+      "citation": "The Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group. The effect of vitamin E and beta carotene on the incidence of lung cancer and other cancers in male smokers. N Engl J Med. 1994;330(15):1029-1035.",
+      "pmid": "8127329",
+      "doi": "10.1056/NEJM199404143301501",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8127329/",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "caret-1996",
+      "citation": "Omenn GS, Goodman GE, Thornquist MD, Balmes J, Cullen MR, Glass A, et al. Effects of a combination of beta carotene and vitamin A on lung cancer and cardiovascular disease. N Engl J Med. 1996;334(18):1150-1155.",
+      "pmid": "8602180",
+      "doi": "10.1056/NEJM199605023341802",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8602180/",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "druesne-pecollo-2010",
+      "citation": "Druesne-Pecollo N, Latino-Martel P, Norat T, Barrandon E, Bertrais S, Galan P, Hercberg S. Beta-carotene supplementation and cancer risk: a systematic review and metaanalysis of randomized controlled trials. Int J Cancer. 2010;127(1):172-184.",
+      "pmid": "19876916",
+      "doi": "10.1002/ijc.25008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19876916/",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "rothman-1995",
+      "citation": "Rothman KJ, Moore LL, Singer MR, Nguyen US, Mannino S, Milunsky A. Teratogenicity of high vitamin A intake. N Engl J Med. 1995;333(21):1369-1373.",
+      "pmid": "7477116",
+      "doi": "10.1056/NEJM199511233332101",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7477116/",
+      "study_type": "cohort",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "zhang-2017",
+      "citation": "Zhang X, Zhang R, Moore JB, Wang Y, Yan H, Wu Y, et al. The effect of vitamin A on fracture risk: a meta-analysis of cohort studies. Int J Environ Res Public Health. 2017;14(9):1043.",
+      "pmid": "28891953",
+      "doi": "10.3390/ijerph14091043",
+      "url": "https://www.mdpi.com/1660-4601/14/9/1043",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "kafi-2007",
+      "citation": "Kafi R, Kwak HS, Schumacher WE, Cho S, Hanft VN, Hamilton TA, et al. Improvement of naturally aged skin with vitamin A (retinol). Arch Dermatol. 2007;143(5):606-612.",
+      "pmid": "17515510",
+      "doi": "10.1001/archderm.143.5.606",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+      "study_type": "RCT",
+      "industry_funded": false,
+      "verified": true
+    }
+  ],
+  "open_questions": [
+    "Do oral vitamin A supplements improve skin, acne or immunity in well-nourished adults? NO SOURCE FOUND showing benefit in non-deficient people.",
+    "Is the link between high retinol intake and hip fracture causal, and at what intake does risk start? Only cohort data exist, with conflicting directions for total vs hip fractures.",
+    "Is there a safe beta-carotene supplement dose for smokers, or do lower doses (below 20 mg/day) also carry risk?",
+    "Does the 10,000 IU pregnancy threshold from Rothman 1995 hold up? Later cohort studies have reported mixed results and were not reviewed here."
+  ],
+  "confidence_notes": "PubMed and PMC pages returned a browser-check screen, so PMIDs and abstracts were confirmed via read.qxmd.com mirrors, Cochrane Library pages, the ATBC NCI study page, ACC trial summaries and Crossref DOI records; 'verified' reflects those checks. Kafi 2007 end page (612) and ATBC funding (NCI/Finland joint project, not industry) are inferred from secondary pages; Kafi funding was not checked. In Druesne-Pecollo 2010 the abstract pairs lung and stomach RRs in sequence, so the exact lung RR in smokers (1.20) vs overall 20–30 mg/day (1.16) mapping is my reading of the abstract. Rothman 1995 is a single cohort; graded C despite its central role in the UL. Topical retinol is included as the only human skin evidence found; it is a cosmetic/drug use, not dietary vitamin A."
+}

@@ -1,0 +1,211 @@
+{
+  "id": "folate",
+  "name": "Folate (B9)",
+  "kind": "Micronutrient",
+  "encyclopedia": {
+    "what_it_is": "Folate is a water-soluble B vitamin (B9) found naturally in leafy greens, legumes and liver. Folic acid is the synthetic form used in supplements and in fortified flour, pasta and cornmeal; it is more stable and better absorbed than food folate.",
+    "how_it_works": "Folate supplies one-carbon units the body needs to make and repair DNA and to divide cells quickly, which is why it matters so much in the first weeks of pregnancy when the neural tube closes. It also works with vitamin B12 to recycle homocysteine into methionine; the MTHFR enzyme converts folate into its active methyl form for this step.",
+    "food_sources": [
+      "Beef liver (about 215 mcg DFE per 3 oz)",
+      "Spinach, boiled (about 131 mcg DFE per 1/2 cup)",
+      "Black-eyed peas and other legumes (about 105 mcg DFE per 1/2 cup)",
+      "Asparagus (about 89 mcg DFE per 4 spears)",
+      "Brussels sprouts, romaine lettuce, avocado",
+      "Enriched wheat flour, pasta and cornmeal (fortified with folic acid in Canada)",
+      "Fortified breakfast cereals"
+    ],
+    "official_intake": [
+      {"body": "Health Canada", "value": "Adults 19+: 400 mcg DFE/day (RDA)", "source": "hc-dri-vitamins"},
+      {"body": "Health Canada", "value": "Pregnancy: 600 mcg DFE/day; lactation: 500 mcg DFE/day (RDA)", "source": "hc-dri-vitamins"},
+      {"body": "Public Health Agency of Canada", "value": "Anyone who could become pregnant: daily multivitamin with 0.4 mg (400 mcg) folic acid, ideally from 3 months before conception, through pregnancy and breastfeeding", "source": "phac-folic-acid"}
+    ],
+    "upper_limit": {
+      "value": "Adults 19+ (incl. pregnancy): 1,000 mcg/day of folic acid from supplements and fortified foods combined. Applies only to synthetic folic acid, not to folate naturally in food.",
+      "source": "hc-dri-vitamins"
+    },
+    "common_myths": [
+      {
+        "myth": "If you have an MTHFR gene variant you can't use folic acid and must take methylfolate instead.",
+        "reality": "Medical genetics guidance says MTHFR status does not change the advice to take the standard folic acid dose before and during pregnancy, and it advises against routine MTHFR testing. Evidence that methylfolate gives better health outcomes in variant carriers is inconclusive.",
+        "source": "acmg-mthfr"
+      },
+      {
+        "myth": "Folate from food is enough to prevent neural tube defects, so a supplement is unnecessary if you eat well.",
+        "reality": "Even with fortified flour and pasta, Canadian public health advice is that food alone is not enough; anyone who could become pregnant should take a 0.4 mg folic acid multivitamin daily, since the neural tube closes before many people know they are pregnant.",
+        "source": "phac-folic-acid"
+      },
+      {
+        "myth": "Folic acid lowers homocysteine, so it prevents heart attacks.",
+        "reality": "B-vitamin therapy reliably lowers homocysteine, but a Cochrane review of 15 trials (over 71,000 people) found no reduction in heart attacks or deaths; only a small reduction in stroke.",
+        "source": "cochrane-homocysteine"
+      }
+    ],
+    "glossary": [
+      {"term": "DFE (Dietary Folate Equivalent)", "definition": "A unit that adjusts for absorption: 1 mcg DFE = 1 mcg food folate = 0.6 mcg folic acid with food = 0.5 mcg folic acid on an empty stomach."},
+      {"term": "Folic acid", "definition": "The synthetic, stable form of folate used in supplements and fortified foods. The upper limit applies only to this form."},
+      {"term": "Neural tube defect (NTD)", "definition": "A birth defect, such as spina bifida or anencephaly, where the brain or spinal cord does not close properly in the first weeks of pregnancy."},
+      {"term": "MTHFR", "definition": "An enzyme (and the gene that codes it) that converts folate into its active methyl form. Common variants like 677C>T reduce enzyme activity somewhat."},
+      {"term": "Homocysteine", "definition": "An amino acid in the blood that rises when folate, B12 or B6 are low. Lowering it with vitamins has not been shown to prevent heart attacks."}
+    ]
+  },
+  "verdict": "Folic acid before and in early pregnancy is one of the best-proven supplement uses in nutrition: it cuts neural tube defects by roughly two-thirds in trials, and Canada's flour fortification nearly halved them. Outside pregnancy and deficiency, high-dose folic acid offers little for heart disease or cancer, and it can hide B12 deficiency.",
+  "nums": [
+    ["Adult RDA", "400 mcg DFE"],
+    ["Pregnancy supplement", "0.4 mg folic acid"],
+    ["UL (folic acid)", "1,000 mcg/day"]
+  ],
+  "claims": [
+    {
+      "claim": "Taking folic acid around conception prevents neural tube defects.",
+      "suggested_grade": "A",
+      "why": "A Cochrane review of 5 trials (6,708 births) found daily folic acid cut NTDs by about 69% (RR 0.31), rated high certainty, including prevention of recurrence in women with a prior affected pregnancy.",
+      "sources": ["cochrane-ntd"]
+    },
+    {
+      "claim": "Mandatory folic acid fortification of flour in Canada reduced neural tube defects.",
+      "suggested_grade": "B",
+      "why": "Across about 1.9 million Canadian births, NTD prevalence fell 46% (1.58 to 0.86 per 1,000) after fortification, with spina bifida down 53%. This is before-after population data rather than a trial, but it fits the RCT evidence.",
+      "sources": ["dewals-2007", "cochrane-ntd"]
+    },
+    {
+      "claim": "Folic acid lowers the risk of a first stroke in people with high blood pressure.",
+      "suggested_grade": "B",
+      "why": "The CSPPT trial (20,702 Chinese adults with hypertension, a population without fortification) found 0.8 mg folic acid plus enalapril cut first stroke from 3.4% to 2.7% (HR 0.79) over 4.5 years. The Cochrane review found a small stroke benefit overall; the trial was co-funded by the pill's maker and benefit may not carry over to fortified countries like Canada.",
+      "sources": ["csppt-2015", "cochrane-homocysteine"]
+    },
+    {
+      "claim": "Folic acid (or B-vitamin) supplements prevent heart attacks and reduce death rates.",
+      "suggested_grade": "D",
+      "why": "Across 15 RCTs and over 71,000 people, homocysteine-lowering therapy did not change heart attack risk (RR 1.02) or all-cause death (RR 1.01), high-certainty evidence.",
+      "sources": ["cochrane-homocysteine"]
+    },
+    {
+      "claim": "Folic acid supplements reduce cancer risk.",
+      "suggested_grade": "D",
+      "why": "A pooled analysis of 13 RCTs (about 50,000 people, ~5 years) found no effect on overall or site-specific cancer (RR 1.06). Observational links between high dietary folate and lower colorectal cancer have not been confirmed in trials.",
+      "sources": ["vollset-2013", "nih-ods-folate"]
+    },
+    {
+      "claim": "High-dose folic acid supplements increase cancer risk (e.g. prostate cancer).",
+      "suggested_grade": "C",
+      "why": "One meta-analysis found a 24% higher prostate cancer rate with folic acid (6 RCTs, 25,738 men) and a borderline overall cancer increase, but a larger individual-participant analysis found no significant overall effect. The signal is mixed and comes from doses well above fortification levels.",
+      "sources": ["wien-2012", "vollset-2013"]
+    }
+  ],
+  "flags": [
+    "Can mask vitamin B12 deficiency: high folic acid fixes the anaemia but not the nerve damage, and may worsen it. Check B12 status in older adults, vegans and metformin users before high-dose folic acid.",
+    "Do not exceed 1 mg/day of folic acid (supplements plus fortified foods) unless a health-care provider advises it.",
+    "People at higher NTD risk (previous affected pregnancy, family history, diabetes, obesity, certain medications) may need a higher prescribed dose; talk to a provider.",
+    "Folate antagonists such as methotrexate interact with folate; tell your doctor before starting supplements, and report MTHFR status if known before folate-dependent chemotherapy.",
+    "Benefits for stroke appear strongest in populations with low folate status; Canada fortifies flour, so most Canadians are already folate-replete."
+  ],
+  "sources": [
+    {
+      "key": "cochrane-ntd",
+      "citation": "De-Regil LM, Peña-Rosas JP, Fernández-Gaxiola AC, Rayco-Solon P. Effects and safety of periconceptional oral folate supplementation for preventing birth defects. Cochrane Database Syst Rev. 2015;(12):CD007950.",
+      "pmid": "",
+      "doi": "10.1002/14651858.CD007950.pub3",
+      "url": "https://www.cochrane.org/evidence/CD007950_effects-and-safety-periconceptional-oral-folate-supplementation-preventing-birth-defects",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "dewals-2007",
+      "citation": "De Wals P, Tairou F, Van Allen MI, et al. Reduction in neural-tube defects after folic acid fortification in Canada. N Engl J Med. 2007;357(2):135-42.",
+      "pmid": "17625125",
+      "doi": "10.1056/NEJMoa067103",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17625125/",
+      "study_type": "cohort",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "hc-dri-vitamins",
+      "citation": "Health Canada. Dietary Reference Intakes tables: Reference values for vitamins (Table 3: folate).",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins.html",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "phac-folic-acid",
+      "citation": "Public Health Agency of Canada. Folic acid, healthy pregnancy and neural tube defect prevention. Modified 2025-10-20.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://www.canada.ca/en/public-health/services/pregnancy/folic-acid.html",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "nih-ods-folate",
+      "citation": "NIH Office of Dietary Supplements. Folate: Fact Sheet for Health Professionals.",
+      "pmid": "",
+      "doi": "",
+      "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "study_type": "fact sheet",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "csppt-2015",
+      "citation": "Huo Y, Li J, Qin X, et al. Efficacy of folic acid therapy in primary prevention of stroke among adults with hypertension in China: the CSPPT randomized clinical trial. JAMA. 2015;313(13):1325-35.",
+      "pmid": "25771069",
+      "doi": "10.1001/jama.2015.2274",
+      "url": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/neurology/documents/Huo-et-al-JAMA-2015.pdf",
+      "study_type": "RCT",
+      "industry_funded": true,
+      "verified": true
+    },
+    {
+      "key": "cochrane-homocysteine",
+      "citation": "Martí-Carvajal AJ, Solà I, Lathyris D, Dayer M. Homocysteine-lowering interventions for preventing cardiovascular events. Cochrane Database Syst Rev. 2017;(8):CD006612.",
+      "pmid": "",
+      "doi": "10.1002/14651858.CD006612.pub5",
+      "url": "https://cochrane.org/evidence/CD006612_homocysteine-lowering-interventions-b-complex-vitamin-therapy-preventing-cardiovascular-events",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "vollset-2013",
+      "citation": "Vollset SE, Clarke R, Lewington S, et al; B-Vitamin Treatment Trialists' Collaboration. Effects of folic acid supplementation on overall and site-specific cancer incidence during the randomised trials: meta-analyses of data on 50,000 individuals. Lancet. 2013;381(9871):1029-36.",
+      "pmid": "23352552",
+      "doi": "10.1016/S0140-6736(12)62001-7",
+      "url": "https://ora.ox.ac.uk/objects/uuid:1ef22249-a543-47a3-832d-056d36435099",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "wien-2012",
+      "citation": "Wien TN, Pike E, Wisløff T, Staff A, Smeland S, Klemp M. Cancer risk with folic acid supplements: a systematic review and meta-analysis. BMJ Open. 2012;2(1):e000653.",
+      "pmid": "",
+      "doi": "10.1136/bmjopen-2011-000653",
+      "url": "https://bmjopen.bmj.com/content/2/1/e000653",
+      "study_type": "meta-analysis",
+      "industry_funded": false,
+      "verified": true
+    },
+    {
+      "key": "acmg-mthfr",
+      "citation": "Hickey SE, Curry CJ, Toriello HV. ACMG Practice Guideline: lack of evidence for MTHFR polymorphism testing. Genet Med. 2013;15(2):153-6.",
+      "pmid": "23288205",
+      "doi": "10.1038/gim.2012.165",
+      "url": "https://acmg.net/acmg/UploadedPDFS/PDFDocuments/ACMG-Practice-Guideline-lack-of-evidence-forMTHFRpolymorphism-testing.aspx",
+      "study_type": "guideline",
+      "industry_funded": false,
+      "verified": true
+    }
+  ],
+  "open_questions": [
+    "Does unmetabolized folic acid in the blood from high intakes (fortification plus supplements) have any health effect?",
+    "Does folic acid help prevent stroke in already-fortified populations such as Canada, or only where baseline folate is low?",
+    "Is methylfolate (5-MTHF) clinically better than folic acid for anyone, including MTHFR 677TT carriers, on hard outcomes like NTDs?",
+    "What is the long-term cancer effect of decades of high folic acid intake, beyond the ~5-year trial windows?"
+  ],
+  "confidence_notes": "PubMed/NCBI pages were blocked by a captcha, so PMIDs for Vollset (23352552) and ACMG (23288205) come from search-result URLs, and the CSPPT volume/pages (313:1325-1335) and PMID were confirmed via a 2019 Hypertension follow-up paper citing it, not the JAMA page itself (opened via a university-hosted PDF of the article instead). Cochrane NTD and homocysteine reviews have PMIDs I could not open, so left blank; Wien 2012 PMID also left blank. ACMG 2013 guideline was reclassified in 2020 as a Clinical Practice Resource (no longer meets evidence-based guideline criteria) but was reaffirmed. NIH ODS fact sheet page reported last update 2018 in the fetch; content may be older than current. The higher-dose recommendation for high-risk pregnancies (often 4-5 mg in Canadian obstetric guidance) was not sourced, so no number given. Mandatory-fortification claim graded B (population before-after, not RCT). The CSPPT trial was co-funded by Shenzhen AUSA (maker of the enalapril-folic acid pill) with author consulting ties, so industry_funded=true; the stroke grade stays B because the Cochrane review (independent) also shows a small stroke benefit."
+}

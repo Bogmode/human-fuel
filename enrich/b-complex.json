@@ -1,0 +1,306 @@
+{
+ "id": "b-complex",
+ "name": "B vitamins (B1–B7)",
+ "kind": "Micronutrient",
+ "encyclopedia": {
+  "what_it_is": "Six water-soluble vitamins: thiamin (B1), riboflavin (B2), niacin (B3), pantothenic acid (B5), vitamin B6 and biotin (B7). They are usually sold together as a 'B-complex'. Folate (B9) and B12 are related but have their own pages.",
+  "how_it_works": "Each B vitamin is turned into a helper molecule (coenzyme) that enzymes need to pull energy out of carbohydrate, fat and protein and to build other molecules. They do not supply energy themselves; they keep the machinery running, so extra beyond what you need does not add more fuel.",
+  "food_sources": [
+   "Whole and enriched grains, fortified breakfast cereals",
+   "Meat, poultry, fish and organ meats such as liver",
+   "Eggs and milk products (riboflavin)",
+   "Legumes, nuts and seeds",
+   "Potatoes, bananas and other vegetables (B6)"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Thiamin (B1): 1.2 mg/day men, 1.1 mg/day women (RDA, 19–50 y)",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Riboflavin (B2): 1.3 mg/day men, 1.1 mg/day women (RDA, 19–50 y)",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Niacin (B3): 16 mg NE/day men, 14 mg NE/day women (RDA, 19–50 y)",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Pantothenic acid (B5): 5 mg/day (AI, adults 19–50 y)",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Vitamin B6: 1.3 mg/day (RDA, adults 19–50 y)",
+    "source": "hc-dri-vitamins"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Biotin (B7): 30 µg/day (AI, adults 19–50 y)",
+    "source": "hc-dri-vitamins"
+   }
+  ],
+  "upper_limit": {
+   "value": "Niacin 35 mg/day (supplement/fortificant forms only); B6 100 mg/day (Health Canada) vs 12 mg/day (EFSA 2023); none set for B1, B2, B5, biotin (not set ≠ proven safe)",
+   "source": "hc-dri-vitamins"
+  },
+  "common_myths": [
+   {
+    "myth": "B vitamins are water-soluble, so any excess is simply peed out and harmless.",
+    "reality": "Long-term high-dose B6 can damage peripheral nerves. Health Canada found a possible link at 10 mg/day or more and now expects warning labels on such products; EFSA set its adult limit at 12 mg/day.",
+    "source": "hc-b6-ssr"
+   },
+   {
+    "myth": "Biotin makes hair and nails grow in anyone.",
+    "reality": "A review found no randomized trials showing benefit in healthy people; the reported successes were all in people with an underlying condition or deficiency.",
+    "source": "patel-biotin-2017"
+   },
+   {
+    "myth": "Raising 'good' HDL cholesterol with niacin protects the heart.",
+    "reality": "Two large trials in people on statins raised HDL with niacin but did not cut heart attacks or strokes, and side effects were more common.",
+    "source": "hps2-thrive-2014"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Coenzyme",
+    "definition": "A small helper molecule, often made from a vitamin, that an enzyme needs to do its job."
+   },
+   {
+    "term": "Niacin equivalent (NE)",
+    "definition": "Unit for niacin intake that also counts niacin your body makes from the amino acid tryptophan."
+   },
+   {
+    "term": "Peripheral neuropathy",
+    "definition": "Damage to nerves outside the brain and spinal cord, felt as tingling, burning or numbness in hands and feet."
+   },
+   {
+    "term": "Wernicke–Korsakoff syndrome",
+    "definition": "Brain disorder caused by severe thiamin deficiency, most often linked to heavy alcohol use; causes confusion, eye and balance problems, and memory loss."
+   },
+   {
+    "term": "Immunoassay interference",
+    "definition": "When a substance in the blood, such as high-dose biotin, throws off a lab test's chemistry and gives a falsely high or low result."
+   }
+  ]
+ },
+ "verdict": "Most people eating a varied or fortified diet already get enough B1–B7, and B-complex pills have not been shown to boost energy without a deficiency. Real uses are narrow (thiamin in heavy drinkers, riboflavin possibly for migraine), while high-dose B6 and biotin carry real risks.",
+ "nums": [
+  [
+   "B6 UL (Canada)",
+   "100 mg/day"
+  ],
+  [
+   "B6 UL (EFSA 2023)",
+   "12 mg/day"
+  ],
+  [
+   "Niacin UL",
+   "35 mg/day"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "B-complex supplements boost energy or reduce fatigue in people who are not deficient.",
+   "suggested_grade": "D",
+   "why": "The trial found was a small 28-day crossover (n=32) of one combined product, funded by its maker, showing longer treadmill endurance rather than less day-to-day tiredness. Weak, industry-funded evidence, so downgraded from C to D.",
+   "sources": [
+    "lee-bcomplex-2023"
+   ]
+  },
+  {
+   "claim": "Niacin supplements added to statins reduce heart attacks, strokes and cardiovascular deaths.",
+   "suggested_grade": "D",
+   "why": "AIM-HIGH (3,414 people) was stopped early with no benefit despite better HDL and triglycerides; HPS2-THRIVE (25,673 people) found no fall in major vascular events (13.2% vs 13.7%) and more diabetes, bleeding, infection and myopathy.",
+   "sources": [
+    "aim-high-2011",
+    "hps2-thrive-2014"
+   ]
+  },
+  {
+   "claim": "High-dose riboflavin (about 400 mg/day) reduces how often migraines happen.",
+   "suggested_grade": "C",
+   "why": "One placebo-controlled adult RCT (n=55) and some paediatric RCTs showed fewer attacks, but other child trials at 50–200 mg found no effect and reviewers rate the evidence low quality. Would be B on trial count, downgraded because doses are hundreds of times normal intake; Canadian and US headache guidelines still list it as an option.",
+   "sources": [
+    "schoenen-yamanaka-2021",
+    "ods-riboflavin"
+   ]
+  },
+  {
+   "claim": "Long-term high-dose vitamin B6 supplements can cause peripheral nerve damage.",
+   "suggested_grade": "B",
+   "why": "Neuropathy is well established at 250 mg/day or more; Health Canada's 2026 review and EFSA's 2023 opinion found risk at much lower doses (as low as 10–50 mg/day), and Australia logged 250 neuropathy reports and is restricting products above 50 mg from June 2027.",
+   "sources": [
+    "hc-b6-ssr",
+    "efsa-b6-2023",
+    "tga-b6-2025"
+   ]
+  },
+  {
+   "claim": "Biotin supplements improve hair and nail growth in healthy people.",
+   "suggested_grade": "D",
+   "why": "A review found only 18 case reports, all in people with an underlying cause of poor hair or nail growth, and no randomized trials in healthy people.",
+   "sources": [
+    "patel-biotin-2017"
+   ]
+  },
+  {
+   "claim": "High-dose biotin supplements can cause wrong results on some lab tests, including heart-attack troponin tests.",
+   "suggested_grade": "B",
+   "why": "The US FDA has received adverse event reports of falsely low troponin results from biotin and lists many troponin assays still affected. Evidence is regulatory reports and lab data rather than trials, but the effect is consistent.",
+   "sources": [
+    "fda-biotin"
+   ]
+  },
+  {
+   "claim": "Thiamin supplementation prevents or treats Wernicke–Korsakoff syndrome in people with alcohol use disorder.",
+   "suggested_grade": "C",
+   "why": "A Cochrane review found only two small RCTs, too limited to guide dose, route or duration. Thiamin is still standard care because the deficiency mechanism is clear, but the trial evidence itself is weak.",
+   "sources": [
+    "cochrane-thiamine-2013"
+   ]
+  }
+ ],
+ "flags": [
+  "Check total B6 from all products: multivitamins, magnesium and zinc products and energy drinks can add up; labels may say pyridoxine, pyridoxal or pyridoxamine.",
+  "Tingling, burning or numbness in hands or feet while taking B6: stop and see a health professional. Toxicity symptoms can look like deficiency.",
+  "Tell your clinician and lab if you take biotin; high doses can give falsely low troponin and distort other immunoassays.",
+  "Prescription-dose niacin with statins raised rates of myopathy, new diabetes, bleeding and infection in HPS2-THRIVE.",
+  "People with heavy alcohol use are at high risk of thiamin deficiency and should be assessed by a clinician.",
+  "Pregnancy: prescription B6 combinations (e.g. for nausea) are managed separately by Health Canada; do not add B6 supplements on top without advice."
+ ],
+ "sources": [
+  {
+   "key": "hc-dri-vitamins",
+   "citation": "Health Canada. Dietary reference intakes tables: Reference values for vitamins. Government of Canada. Modified 2025-11-19.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "aim-high-2011",
+   "citation": "Boden WE, Probstfield JL, Anderson T, et al.; AIM-HIGH Investigators. Niacin in patients with low HDL cholesterol levels receiving intensive statin therapy. N Engl J Med. 2011;365(24):2255-2267.",
+   "pmid": "22085343",
+   "doi": "10.1056/NEJMoa1107579",
+   "url": "https://www.nhlbi.nih.gov/node/5867",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "hps2-thrive-2014",
+   "citation": "HPS2-THRIVE Collaborative Group; Landray MJ, Haynes R, et al. Effects of extended-release niacin with laropiprant in high-risk patients. N Engl J Med. 2014;371(3):203-212.",
+   "pmid": "25014686",
+   "doi": "10.1056/NEJMoa1300955",
+   "url": "https://acc.org/Latest-in-Cardiology/Clinical-Trials/2014/07/15/14/43/HPS2-THRIVE",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "schoenen-yamanaka-2021",
+   "citation": "Yamanaka G, Suzuki S, Morishita N, et al. Experimental and clinical evidence of the effectiveness of riboflavin on migraines. Nutrients. 2021;13(8):2612.",
+   "pmid": "34444772",
+   "doi": "10.3390/nu13082612",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8401857/",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "ods-riboflavin",
+   "citation": "NIH Office of Dietary Supplements. Riboflavin: Fact sheet for health professionals. Updated 2022-05-11.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hc-b6-ssr",
+   "citation": "Health Canada. Summary Safety Review: Vitamin B6 health products – assessing the potential risk of peripheral neuropathy. 2026.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://dhpp.hpfb-dgpsa.ca/review-documents/resource/SSR1773147434487",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "efsa-b6-2023",
+   "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA); Turck D, et al. Scientific opinion on the tolerable upper intake level for vitamin B6. EFSA J. 2023;21(5):e08006.",
+   "pmid": "37207271",
+   "doi": "10.2903/j.efsa.2023.8006",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10189633/",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "tga-b6-2025",
+   "citation": "Therapeutic Goods Administration (Australia). Medicines containing vitamin B6 (pyridoxine, pyridoxal or pyridoxamine) – safety update; final scheduling decision 25 Nov 2025.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.tga.gov.au/news/safety-updates/medicines-containing-vitamin-b6-pyridoxine-pyridoxal-or-pyridoxamine",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "patel-biotin-2017",
+   "citation": "Patel DP, Swink SM, Castelo-Soccio L. A review of the use of biotin for hair loss. Skin Appendage Disord. 2017;3(3):166-169.",
+   "pmid": "28879195",
+   "doi": "10.1159/000462981",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5582478/",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "fda-biotin",
+   "citation": "US Food and Drug Administration. Biotin interference with troponin lab tests – assays subject to biotin interference. Content current as of 2022-06-21.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "cochrane-thiamine-2013",
+   "citation": "Day E, Bentham PW, Callaghan R, Kuruvilla T, George S. Thiamine for prevention and treatment of Wernicke-Korsakoff Syndrome in people who abuse alcohol. Cochrane Database Syst Rev. 2013;(7):CD004033.",
+   "pmid": "23818100",
+   "doi": "10.1002/14651858.CD004033.pub3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7163251/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "lee-bcomplex-2023",
+   "citation": "Lee MC, Hsu YJ, Shen SY, Ho CS, Huang CC. A functional evaluation of anti-fatigue and exercise performance improvement following vitamin B complex supplementation in healthy humans, a randomized double-blind trial. Int J Med Sci. 2023;20(10):1272-1281.",
+   "pmid": "37786445",
+   "doi": "10.7150/ijms.86738",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10542023/",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "What is the lowest daily B6 dose that causes neuropathy? Health Canada says possibly 10 mg, EFSA used 50 mg as its reference point, while the Health Canada/IOM UL is still 100 mg.",
+  "Will Health Canada revise the 100 mg/day B6 UL after its 2026 safety review?",
+  "Would a larger, independent RCT confirm riboflavin's migraine benefit in adults?",
+  "Best thiamin dose, route and duration for people with alcohol use disorder remains untested in good RCTs.",
+  "No independent trial tests B-complex for subjective energy/fatigue in non-deficient adults."
+ ],
+ "confidence_notes": "PubMed pages were blocked by a captcha, so details were confirmed via PMC, NHLBI, ACC, McMaster and Europe PMC pages; the AIM-HIGH PMID (22085343) was not displayed on any page I opened. Schoenen 1998 (riboflavin RCT) is cited through the Yamanaka 2021 review and NIH ODS rather than directly. The Health Canada B6 Summary Safety Review page shows no publication date (refs accessed Jan 2026). Grading of riboflavin (C) applies the 'dose far above intake' downgrade; the energy claim (D) leans on a single industry-funded trial because no independent systematic review was found. B6 limits conflict across bodies (HC UL 100 mg, EFSA 12 mg, HC label warning ≥10 mg, TGA retail cap 50 mg)."
+}

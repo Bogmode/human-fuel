@@ -1,0 +1,77 @@
+{
+  "id": "vitamin-c",
+  "name": "Vitamin C",
+  "kind": "Micronutrient",
+  "encyclopedia": {
+    "what_it_is": "Vitamin C (ascorbic acid) is a water-soluble vitamin that humans cannot make, so it must come from food. Most people meet their needs easily from fruit and vegetables; true deficiency (scurvy) is rare in Canada but still occurs with very limited diets.",
+    "how_it_works": "It helps enzymes build collagen, the protein that holds skin, gums, blood vessels and wounds together, and it acts as an antioxidant. In the gut it also helps the body absorb the non-heme iron found in plant foods. Extra intake beyond what tissues need is mostly passed out in urine.",
+    "food_sources": [
+      "Sweet red pepper (about 95 mg per 1/2 cup)",
+      "Orange juice (about 93 mg per 3/4 cup)",
+      "Orange (about 70 mg each)",
+      "Kiwifruit (about 64 mg each)",
+      "Broccoli, cooked (about 51 mg per 1/2 cup)",
+      "Strawberries (about 49 mg per 1/2 cup)",
+      "Baked potato (about 17 mg each)"
+    ],
+    "official_intake": [
+      {"body": "Health Canada", "value": "RDA adults 19+: men 90 mg/day, women 75 mg/day", "source": "hc-dri-vitamins"},
+      {"body": "Health Canada", "value": "Smokers: add 35 mg/day to the RDA", "source": "hc-dri-vitamins"},
+      {"body": "Health Canada", "value": "Pregnancy (19-50) 85 mg/day; lactation (19-50) 120 mg/day", "source": "hc-dri-vitamins"}
+    ],
+    "upper_limit": {"value": "2,000 mg/day for adults (based mainly on diarrhea and other gut upset); does not apply to supervised medical treatment", "source": "hc-dri-vitamins"},
+    "common_myths": [
+      {"myth": "Taking vitamin C every day stops you from catching colds.", "reality": "In the general population, daily vitamin C did not reduce how often people caught colds in the Cochrane review. It slightly shortened colds (about 8% in adults, 14% in children). The exception was people under extreme physical stress, such as marathon runners and soldiers in subarctic conditions, whose cold risk was roughly halved.", "source": "cochrane-cold-2013"},
+      {"myth": "Megadosing vitamin C as soon as a cold starts will cut it short.", "reality": "Trials that started vitamin C after symptoms began showed no consistent effect on cold length or severity.", "source": "cochrane-cold-2013"},
+      {"myth": "You should always take vitamin C with an iron pill or it won't work.", "reality": "In a 440-person randomized trial of adults with iron deficiency anemia, iron alone restored hemoglobin and iron stores as well as iron plus 200 mg vitamin C.", "source": "li-iron-2020"}
+    ],
+    "glossary": [
+      {"term": "Ascorbic acid", "definition": "The chemical name for vitamin C, and the form used in most supplements."},
+      {"term": "Scurvy", "definition": "The disease of vitamin C deficiency, with fatigue, bleeding gums, easy bruising and poor wound healing; fatal if untreated."},
+      {"term": "Non-heme iron", "definition": "The form of iron in plant foods and supplements; it is absorbed less efficiently than the heme iron in meat."},
+      {"term": "Oxalate", "definition": "A compound the body makes partly from vitamin C; high levels in urine can form calcium oxalate kidney stones."},
+      {"term": "Intravenous (IV) vitamin C", "definition": "Vitamin C given by drip into a vein, which reaches blood levels roughly 100 times higher than any oral dose can."}
+    ]
+  },
+  "verdict": "Get vitamin C from fruit and vegetables; a supplement only clearly helps people who are deficient, and offers a small reduction in cold length rather than prevention for most people. High-dose supplements add kidney-stone risk for men, and IV megadoses have not delivered the cancer or sepsis benefits claimed.",
+  "nums": [
+    ["RDA men / women", "90 / 75 mg/day"],
+    ["Smokers add", "+35 mg/day"],
+    ["Upper limit", "2,000 mg/day"]
+  ],
+  "claims": [
+    {"claim": "Vitamin C prevents and treats scurvy.", "suggested_grade": "A", "why": "Deficiency signs appear after about a month on under roughly 10 mg/day and resolve with adequate intake; this is the basis of the official intake values.", "sources": ["nih-ods-vitc", "hc-dri-vitamins"]},
+    {"claim": "Regular vitamin C supplements (at least 200 mg/day) prevent the common cold in the general population.", "suggested_grade": "D", "why": "Across 29 trial comparisons with over 11,000 people, cold incidence was essentially unchanged (RR 0.97).", "sources": ["cochrane-cold-2013"]},
+    {"claim": "Regular vitamin C supplements modestly shorten colds, and cut cold risk in people doing extreme physical exertion.", "suggested_grade": "B", "why": "Pooled trials showed colds 8% shorter in adults and 14% shorter in children; in 5 small trials of marathon runners, skiers and soldiers cold risk fell by about half (RR 0.48). The effect is small for most people, and the extreme-stress subgroup is only about 600 participants.", "sources": ["cochrane-cold-2013"]},
+    {"claim": "Adding vitamin C to oral iron supplements improves recovery from iron deficiency anemia.", "suggested_grade": "D", "why": "A 440-patient randomized trial found iron alone was equivalent to iron plus vitamin C for hemoglobin and ferritin at 8 weeks. Vitamin C does raise non-heme iron absorption from a meal, but that did not translate into a clinical difference here.", "sources": ["li-iron-2020", "nih-ods-vitc"]},
+    {"claim": "High-dose IV vitamin C treats cancer.", "suggested_grade": "D", "why": "A systematic review found only 2 RCTs among 37 studies; evidence was low quality and preliminary, though IV vitamin C looked fairly safe alongside chemotherapy. An oral 10 g/day trial in advanced colorectal cancer found no benefit.", "sources": ["fritz-ivc-cancer-2014", "nih-ods-vitc"]},
+    {"claim": "IV vitamin C improves outcomes in sepsis.", "suggested_grade": "D", "why": "In the 872-patient LOVIT trial, adults with sepsis in the ICU given IV vitamin C had a higher rate of death or persistent organ dysfunction at day 28 (44.5% vs 38.5%; RR 1.21).", "sources": ["lovit-2022"]}
+  ],
+  "flags": [
+    "Kidney stones: in men, supplemental vitamin C around 1,000 mg/day or more was linked to higher stone risk in large cohorts (about double in a Swedish cohort; HR 1.19 in US cohorts); no link seen in women or from food. People with a history of stones or high urinary oxalate should avoid high-dose supplements.",
+    "Hereditary hemochromatosis (iron overload): vitamin C increases iron absorption and may worsen iron overload.",
+    "Smokers and people exposed to second-hand smoke have lower vitamin C levels and need more (smokers +35 mg/day).",
+    "At-risk for deficiency: very restricted diets, alcohol use disorder, some people on dialysis, and infants fed evaporated or boiled cow's milk.",
+    "Doses above the 2,000 mg/day UL commonly cause diarrhea, nausea and cramps.",
+    "People on chemotherapy or radiation should talk to their oncologist before high-dose antioxidants; the effect on treatment is unclear.",
+    "Vitamin C with other antioxidants may blunt the HDL rise from niacin plus simvastatin therapy.",
+    "IV vitamin C in sepsis was associated with worse outcomes in the largest trial; it should not be used outside research or clinician direction."
+  ],
+  "sources": [
+    {"key": "hc-dri-vitamins", "citation": "Health Canada. Dietary reference intakes tables: Reference values for vitamins. Ottawa: Health Canada; 2005 (page modified 2025).", "pmid": "", "doi": "", "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins-dietary-reference-intakes-tables-2005.html", "study_type": "guideline", "industry_funded": false, "verified": true},
+    {"key": "nih-ods-vitc", "citation": "NIH Office of Dietary Supplements. Vitamin C: Fact Sheet for Health Professionals. Updated 2025 Jul 31.", "pmid": "", "doi": "", "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/", "study_type": "fact sheet", "industry_funded": false, "verified": true},
+    {"key": "cochrane-cold-2013", "citation": "Hemilä H, Chalker E. Vitamin C for preventing and treating the common cold. Cochrane Database Syst Rev. 2013;(1):CD000980.", "pmid": "23440782", "doi": "10.1002/14651858.CD000980.pub4", "url": "https://www.cochrane.org/CD000980/ARI_vitamin-c-for-the-common-cold", "study_type": "meta-analysis", "industry_funded": false, "verified": true},
+    {"key": "lovit-2022", "citation": "Lamontagne F, Masse MH, Menard J, et al.; LOVIT Investigators and the Canadian Critical Care Trials Group. Intravenous vitamin C in adults with sepsis in the intensive care unit. N Engl J Med. 2022;386(25):2387-2398.", "pmid": "35704292", "doi": "10.1056/NEJMoa2200644", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2200644", "study_type": "RCT", "industry_funded": false, "verified": true},
+    {"key": "li-iron-2020", "citation": "Li N, Zhao G, Wu W, Zhang M, Liu W, Chen Q, Wang X. The efficacy and safety of vitamin C for iron supplementation in adult patients with iron deficiency anemia: a randomized clinical trial. JAMA Netw Open. 2020;3(11):e2023644.", "pmid": "33136134", "doi": "10.1001/jamanetworkopen.2020.23644", "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2772395", "study_type": "RCT", "industry_funded": false, "verified": true},
+    {"key": "fritz-ivc-cancer-2014", "citation": "Fritz H, Flower G, Weeks L, Cooley K, Callachan M, McGowan J, Skidmore B, Kirchner L, Seely D. Intravenous vitamin C and cancer: a systematic review. Integr Cancer Ther. 2014;13(4):280-300.", "pmid": "24867961", "doi": "10.1177/1534735414534463", "url": "https://pubmed.ncbi.nlm.nih.gov/24867961/", "study_type": "review", "industry_funded": false, "verified": true},
+    {"key": "ferraro-stones-2016", "citation": "Ferraro PM, Curhan GC, Gambaro G, Taylor EN. Total, dietary, and supplemental vitamin C intake and risk of incident kidney stones. Am J Kidney Dis. 2016;67(3):400-407.", "pmid": "26463139", "doi": "10.1053/j.ajkd.2015.09.005", "url": "https://pubmed.ncbi.nlm.nih.gov/26463139/", "study_type": "cohort", "industry_funded": false, "verified": true},
+    {"key": "thomas-stones-2013", "citation": "Thomas LDK, Elinder CG, Tiselius HG, Wolk A, Åkesson A. Ascorbic acid supplements and kidney stone incidence among men: a prospective study. JAMA Intern Med. 2013;173(5):386-388.", "pmid": "", "doi": "10.1001/jamainternmed.2013.2296", "url": "https://news.ki.se/vitamin-c-supplements-linked-to-kidney-stones", "study_type": "cohort", "industry_funded": false, "verified": true}
+  ],
+  "open_questions": [
+    "Does the kidney-stone signal seen in men also apply to women at very high supplement doses? US cohorts found no link in women, but few women took 1,000 mg+ daily.",
+    "Would well-designed RCTs of IV vitamin C alongside chemotherapy show survival benefit? Current evidence is mostly uncontrolled.",
+    "Is there a benefit of starting high-dose vitamin C at cold onset? The Cochrane authors said more therapeutic trials were warranted; this review's search ended in 2012.",
+    "Does vitamin C help iron status in people with low-iron, plant-based diets (as opposed to people taking iron pills)?"
+  ],
+  "confidence_notes": "PubMed pages were blocked by a captcha, so citation details came from Cochrane, Europe PMC, Crossref, JAMA and NIH ODS pages instead. Thomas 2013 PMID not confirmed (left blank; DOI and authors confirmed via Crossref; URL points to the Karolinska news release because the journal page was not opened). Fritz 2014 DOI confirmed via Crossref; funding/conflicts for Fritz (authors at a naturopathic college) and Ferraro were not checked, so industry_funded is set false on available info only. Cochrane 2013 is the latest full version I opened; a newer update may exist. Immune-claim coverage is limited to the common cold; the 'extreme exercise' subgroup is small (5 trials, ~600 people) so the B grade leans on the duration finding. Health Canada page modified date (2025) and NIH ODS update date (2025) as reported by the fetch tool."
+}

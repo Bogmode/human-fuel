@@ -1,0 +1,272 @@
+{
+ "id": "caffeine",
+ "name": "Caffeine",
+ "kind": "Stimulant",
+ "encyclopedia": {
+  "what_it_is": "Caffeine is a natural stimulant found in coffee beans, tea leaves, cacao and kola nuts, and it is added to soft drinks, energy drinks and sports products. It is the most widely used mood- and performance-altering substance in the world, and most Canadian adults get it daily from coffee or tea.",
+  "how_it_works": "Caffeine blocks adenosine receptors in the brain. Adenosine builds up while you are awake and makes you feel sleepy, so blocking it makes you feel more alert and makes effort feel easier. Effects start within about 30–60 minutes, and it takes several hours for the body to clear it, which is why an afternoon coffee can still affect sleep that night.",
+  "food_sources": [
+   "Brewed coffee (roughly 100 mg per 250 mL cup; varies widely by bean and brew)",
+   "Espresso",
+   "Black and green tea",
+   "Cola and other caffeinated soft drinks",
+   "Caffeinated energy drinks (Canada caps them at 180 mg per serving)",
+   "Pre-workout supplements (often 200 mg or more per serving)",
+   "Dark chocolate and cocoa (small amounts)",
+   "Caffeine gum, gels and tablets"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Healthy adults: up to 400 mg/day",
+    "source": "hc-caffeine"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Planning pregnancy, pregnant or breastfeeding: up to 300 mg/day",
+    "source": "hc-caffeine"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Children and teens: up to 2.5 mg/kg body weight/day",
+    "source": "hc-caffeine"
+   },
+   {
+    "body": "EFSA",
+    "value": "Adults: single doses up to 200 mg and up to 400 mg/day raise no safety concern; pregnancy up to 200 mg/day",
+    "source": "efsa-2015"
+   }
+  ],
+  "upper_limit": {
+   "value": "No formal UL; Health Canada maximum 400 mg/day for healthy adults (300 mg in pregnancy/breastfeeding)",
+   "source": "hc-caffeine"
+  },
+  "common_myths": [
+   {
+    "myth": "Coffee dehydrates you, so it does not count toward your fluid intake.",
+    "reality": "Caffeine has only a mild diuretic effect. A meta-analysis found about 109 mL extra urine on average, mostly at rest and not during exercise. For regular coffee drinkers, moderate coffee hydrates about as well as water.",
+    "source": "zhang-2015"
+   },
+   {
+    "myth": "Your daily coffee gives you extra brainpower.",
+    "reality": "For regular users, much of the morning boost reverses overnight withdrawal. In a large trial, heavy consumers on caffeine only reached the alertness that non-users had without it.",
+    "source": "rogers-2010"
+   },
+   {
+    "myth": "Afternoon coffee is fine as long as you can still fall asleep.",
+    "reality": "Pooled trials show caffeine cuts total sleep time by about 45 minutes and reduces deep sleep. To avoid lost sleep, have your last coffee about 9 hours before bed, or about 13 hours for a pre-workout.",
+    "source": "gardiner-2023"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Adenosine",
+    "definition": "A chemical that builds up in the brain while you are awake and creates sleep pressure. Caffeine blocks its receptors."
+   },
+   {
+    "term": "Ergogenic",
+    "definition": "Improves physical performance or work capacity."
+   },
+   {
+    "term": "mg/kg",
+    "definition": "Milligrams per kilogram of body weight. Sports doses are written this way, e.g. 3 mg/kg is about 210 mg for a 70 kg person."
+   },
+   {
+    "term": "Tolerance",
+    "definition": "A smaller response to the same dose after repeated daily use."
+   },
+   {
+    "term": "Umbrella review",
+    "definition": "A review that pools the results of many existing meta-analyses on one topic."
+   }
+  ]
+ },
+ "verdict": "Caffeine reliably improves endurance and modestly improves strength and alertness at about 3–6 mg/kg, and up to 400 mg/day is considered safe for healthy adults. The main costs are worse sleep if you take it too late, and extra caution in pregnancy.",
+ "nums": [
+  [
+   "Adult max (HC)",
+   "400 mg/day"
+  ],
+  [
+   "Pregnancy max (HC)",
+   "300 mg/day"
+  ],
+  [
+   "Sports dose",
+   "3–6 mg/kg"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Caffeine improves aerobic endurance performance.",
+   "suggested_grade": "A",
+   "why": "An umbrella review of 21 meta-analyses found consistent benefits for aerobic endurance (effect sizes 0.22–0.61), with moderate-quality evidence. A position stand agrees, at 3–6 mg/kg taken about an hour before exercise.",
+   "sources": [
+    "grgic-2019",
+    "issn-2021"
+   ]
+  },
+  {
+   "claim": "Caffeine improves muscular strength, muscular endurance and power.",
+   "suggested_grade": "B",
+   "why": "The same umbrella review found small benefits for strength (0.16–0.20) and muscular endurance (0.28–0.38). Results for power were mixed, and the effects are smaller than for aerobic exercise.",
+   "sources": [
+    "grgic-2019",
+    "issn-2021"
+   ]
+  },
+  {
+   "claim": "Caffeine improves alertness and attention.",
+   "suggested_grade": "B",
+   "why": "Trials consistently show better attention and vigilance, especially when people are tired. In regular users, though, much of the gain reverses overnight withdrawal, so there is little net benefit above a caffeine-free baseline.",
+   "sources": [
+    "issn-2021",
+    "rogers-2010"
+   ]
+  },
+  {
+   "claim": "Caffeine taken later in the day shortens and lightens sleep.",
+   "suggested_grade": "A",
+   "why": "A meta-analysis of 24 studies found about 45 minutes less total sleep, 7% lower sleep efficiency and less deep sleep. Each extra hour between caffeine and bedtime reduced the sleep loss.",
+   "sources": [
+    "gardiner-2023",
+    "efsa-2015"
+   ]
+  },
+  {
+   "claim": "Habitual coffee drinking (about 3–4 cups/day) is linked to lower risk of death, heart disease and liver disease.",
+   "suggested_grade": "C",
+   "why": "An umbrella review found about 17% lower all-cause mortality at around 3 cups/day versus none, and the strongest links were for liver outcomes. Nearly all the evidence is observational and rated low or very low quality, so cause and effect are not proven.",
+   "sources": [
+    "poole-2017"
+   ]
+  },
+  {
+   "claim": "Daily caffeine use completely erases its performance benefit.",
+   "suggested_grade": "D",
+   "why": "In a 20-day placebo-controlled trial, the benefit shrank gradually but was still present at the end. The ISSN found no consistent difference between habitual and non-habitual users.",
+   "sources": [
+    "lara-2019",
+    "issn-2021"
+   ]
+  }
+ ],
+ "flags": [
+  "Pregnancy: Health Canada sets a maximum of 300 mg/day (EFSA: 200 mg/day). Observational data link high intake to low birth weight and pregnancy loss.",
+  "Children and teens: maximum 2.5 mg/kg/day. Canadian energy drink labels say they are not recommended under age 14 or during pregnancy or breastfeeding.",
+  "Energy drinks: Canada caps them at 180 mg caffeine per serving. Check the label for the maximum servings per day, and count all other caffeine sources too.",
+  "Pre-workout products often contain about 200 mg or more per serving, which can disrupt sleep even when taken 12+ hours before bed.",
+  "Side effects rise with dose: fast heart rate, anxiety, jitteriness, headache and poor sleep. People sensitive to anxiety may react more strongly (ADORA2A gene variants).",
+  "Women: the coffee umbrella review linked high intake to slightly higher fracture risk in women (observational).",
+  "Stopping suddenly after regular use can cause withdrawal headache and drowsiness."
+ ],
+ "sources": [
+  {
+   "key": "hc-caffeine",
+   "citation": "Health Canada. Caffeine in Foods. Government of Canada. Updated 2025-04-02.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/caffeine-foods.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "hc-energy-drinks",
+   "citation": "Health Canada. Caffeinated energy drinks. Government of Canada. Updated 2026-11-20.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/supplemented-foods/caffeinated-energy-drinks.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "efsa-2015",
+   "citation": "EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). Scientific Opinion on the safety of caffeine. EFSA Journal. 2015;13(5):4102.",
+   "pmid": "",
+   "doi": "10.2903/j.efsa.2015.4102",
+   "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "poole-2017",
+   "citation": "Poole R, Kennedy OJ, Roderick P, Fallowfield JA, Hayes PC, Parkes J. Coffee consumption and health: umbrella review of meta-analyses of multiple health outcomes. BMJ. 2017;359:j5024.",
+   "pmid": "29167102",
+   "doi": "10.1136/bmj.j5024",
+   "url": "https://www.bmj.com/content/359/bmj.j5024",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "grgic-2019",
+   "citation": "Grgic J, Grgic I, Pickering C, Schoenfeld BJ, Bishop DJ, Pedisic Z. Wake up and smell the coffee: caffeine supplementation and exercise performance—an umbrella review of 21 published meta-analyses. Br J Sports Med. 2020;54(11):681-688.",
+   "pmid": "",
+   "doi": "10.1136/bjsports-2018-100278",
+   "url": "https://bjsm.bmj.com/content/54/11/681",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "issn-2021",
+   "citation": "Guest NS, VanDusseldorp TA, Nelson MT, Grgic J, Schoenfeld BJ, Jenkins NDM, et al. International society of sports nutrition position stand: caffeine and exercise performance. J Int Soc Sports Nutr. 2021;18(1):1.",
+   "pmid": "",
+   "doi": "10.1186/s12970-020-00383-4",
+   "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-020-00383-4",
+   "study_type": "guideline",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "gardiner-2023",
+   "citation": "Gardiner C, Weakley J, Burke LM, Roach GD, Sargent C, Maniar N, Townshend A, Halson SL. The effect of caffeine on subsequent sleep: a systematic review and meta-analysis. Sleep Med Rev. 2023;69:101764.",
+   "pmid": "",
+   "doi": "10.1016/j.smrv.2023.101764",
+   "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/9625",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "zhang-2015",
+   "citation": "Zhang Y, Coca A, Casa DJ, Antonio J, Green JM, Bishop PA. Caffeine and diuresis during rest and exercise: a meta-analysis. J Sci Med Sport. 2015;18(5):569-574.",
+   "pmid": "25154702",
+   "doi": "",
+   "url": "https://stacks.cdc.gov/view/cdc/37638",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "lara-2019",
+   "citation": "Lara B, Ruiz-Moreno C, Salinero JJ, Del Coso J. Time course of tolerance to the performance benefits of caffeine. PLoS One. 2019;14(1):e0210275.",
+   "pmid": "30673725",
+   "doi": "10.1371/journal.pone.0210275",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210275",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "rogers-2010",
+   "citation": "Rogers PJ, Hohoff C, Heatherley SV, et al. Association of the anxiogenic and alerting effects of caffeine with ADORA2A and ADORA1 polymorphisms and habitual level of caffeine consumption. Neuropsychopharmacology. 2010;35(9):1973-1983.",
+   "pmid": "",
+   "doi": "10.1038/npp.2010.71",
+   "url": "https://www.nature.com/articles/npp201071",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "Do the coffee–mortality links reflect cause and effect, or healthier lifestyles and confounding (e.g. smoking)? There are no long-term RCTs.",
+  "How much do CYP1A2/ADORA2A gene variants change performance, sleep and anxiety responses for an individual?",
+  "What is the long-term cardiovascular safety of high-dose energy drinks and pre-workouts in teens and young adults?",
+  "Is 200 mg (EFSA) or 300 mg (Health Canada) the better pregnancy limit? The supporting data are observational."
+ ],
+ "confidence_notes": "PubMed, PMC and Europe PMC were blocked or behind a CAPTCHA, so I confirmed each citation on the publisher or repository page. PMIDs are filled only where a search result matched the title. They are blank for Grgic, Gardiner, Guest and Rogers rather than guessed. Grgic's volume, issue and pages (54(11):681-688, 2020) come from the BJSM URL that resolved to the paper; the repository lists it as 2019 (online first). Zhang has no DOI because the CDC record didn't show one. The EFSA citation was confirmed from EFSA's caffeine topic page, since the journal page wouldn't load, and the volume and issue (13(5)) are from the standard EFSA format, not checked directly. Industry ties: ISSN 2021 is marked true because several authors sit on supplement advisory boards (Dymatize), one has coffee-company consulting and patents, and the ISSN takes supplement-company grants. Its claims are also backed by the independent Grgic review, so I did not downgrade them. Rogers 2010 was government-funded (BBSRC), but some authors disclosed food or consumer-products industry ties, so I conservatively marked it true. Poole 2017 authors have pharma ties outside the work, not coffee-industry ties, so it is marked false. Zhang's funding wasn't shown, and one co-author (Antonio) is ISSN CEO. Killer 2014 (PLoS One; coffee as hydrating as water) was found but left out because coffee-industry body ISIC funded it. McLellan 2016 (cognition review, DOI 10.1016/j.neubiorev.2016.09.001) couldn't be opened past its bibliographic record, so it isn't used. The alertness claim uses ISSN plus Rogers. The 'Sleep lost' and 'Coffee cut-off' values are pooled averages from Gardiner, not individual guarantees."
+}

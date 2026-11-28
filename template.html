@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human Fuel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@500;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* VOICE: БОГMODE — blunt, systematic, receipts over hype
+   IDEA: a lab specimen index; each category is a graded specimen with its own 3D form
+   PICTURE: one persistent Three.js particle field that morphs into each category's structure
+   COLOUR+TYPE: canvas dots, white panels, ink, red/green as verdicts; Russo One, Manrope, JetBrains Mono
+   LAYOUT: hero (text left, specimen right), category tiles or claim ledger, rubric, disclosure */
+:root{color-scheme:light dark;
+--bg:light-dark(#EDEDEA,#111111);--panel:light-dark(#FFFFFF,#1A1A19);--ink:light-dark(#111111,#EDEDEA);
+--muted:light-dark(#5C5C58,#A3A39E);--rule:light-dark(#D6D6D2,#2E2E2C);--dot:light-dark(#C9C9C4,#2A2A28);
+--red:light-dark(#D42A16,#F0533D);--green:light-dark(#0B7A38,#2FB765)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:24px 24px;color:var(--ink);font:500 16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--red)}a:hover{color:var(--ink)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.disp{font-family:"Russo One",sans-serif;font-weight:400;line-height:1.02;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.panel{background:var(--panel);border:1px solid var(--rule)}
+button,.btn{font:800 15px Manrope,sans-serif;cursor:pointer;border-radius:0;min-height:44px;padding:0 18px;color:var(--ink);background:var(--panel);border:1px solid var(--ink);display:inline-flex;align-items:center;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.btn-ink{background:var(--ink);color:var(--bg)}
+.btn-ink:hover{color:var(--bg)}
+nav.top{position:sticky;top:0;z-index:20;background:var(--panel);border-bottom:1px solid var(--rule)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.logo{font-family:"Russo One";font-size:22px;color:var(--ink);text-decoration:none}
+.logo span,.hl{color:var(--red)}
+.links{display:flex;gap:6px 20px;flex-wrap:wrap;font-weight:800;font-size:15px}
+.links a{color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.links a:hover,.links a.on{color:var(--ink);border-color:var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center;padding:48px 0 36px}
+.hero h1{font-size:clamp(38px,5.4vw,68px);margin:14px 0 20px}
+.hero p.lede{max-width:52ch;margin:0 0 24px;font-size:17px;color:var(--muted)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--rule);background:var(--panel);margin-bottom:24px}
+.nums div{padding:14px 16px;border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:4px}
+.nums div:last-child{border-right:0}
+.nums b{font-family:"Russo One";font-weight:400;font-size:clamp(18px,2vw,24px);line-height:1.1;white-space:nowrap}
+.fig{position:relative;aspect-ratio:1/0.92;min-height:320px;border:1px solid var(--rule);background:var(--panel)}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.fig .tag{position:absolute;left:14px;top:12px;pointer-events:none}
+.fig .tag2{position:absolute;right:14px;bottom:12px;pointer-events:none}
+section{padding:44px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{font-size:clamp(28px,3.4vw,40px)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;perspective:1200px}
+.grp{margin-bottom:32px}.grph{margin-bottom:12px;color:var(--ink)}
+.tile{position:relative;display:flex;flex-direction:column;gap:10px;padding:20px;min-height:220px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);text-decoration:none;transform-style:preserve-3d;transition:transform .25s ease-out,border-color .2s}
+.tile:hover{border-color:var(--ink);color:var(--ink)}
+.tile .disp{font-size:24px;transform:translateZ(28px)}
+.tile p{margin:0;font-size:14px;color:var(--muted);transform:translateZ(14px)}
+.tile .foot{margin-top:auto;display:flex;gap:6px;transform:translateZ(10px)}
+.g{display:inline-grid;place-items:center;width:30px;height:30px;flex:none;font-family:"Russo One";font-size:16px}
+.gA{background:var(--green);color:#fff}.gB{background:var(--ink);color:var(--bg)}.gC{border:1.5px solid var(--ink);color:var(--ink)}.gD{background:var(--red);color:#fff}
+.draft{display:inline-block;padding:4px 8px;border:1px dashed var(--muted)}
+.ledger{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--panel)}
+.cl{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:20px 22px;border-bottom:1px solid var(--rule)}
+.cl:last-child{border-bottom:0}
+.cl .g{width:52px;height:52px;font-size:28px}
+.cl h3{margin:0 0 6px;font-size:18px;font-weight:800;line-height:1.3}
+.cl p{margin:0;color:var(--muted);font-size:15px;max-width:72ch}
+.cite{font-family:"JetBrains Mono";font-size:12px;margin-left:4px;text-decoration:none;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.two .panel{padding:22px}
+.two h3{margin:0 0 12px;font-size:18px;font-weight:800}
+.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.list li{padding-left:18px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--red)}
+.src{margin:0;padding-left:28px;display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--muted)}
+.src li::marker{font-family:"JetBrains Mono";color:var(--ink)}
+.src a{overflow-wrap:anywhere}
+.enc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+.enc .panel{padding:22px;display:flex;flex-direction:column;gap:14px}
+.enc h3{margin:0;font-size:18px;font-weight:800}
+.enc p{margin:0;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--rule);padding:4px 10px;font-size:14px}
+.intake{width:100%;border-collapse:collapse;font-size:14px}
+.intake td{border-top:1px solid var(--rule);padding:8px 6px 8px 0;vertical-align:top}
+.intake td:first-child{font-family:"JetBrains Mono";font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);width:38%}
+.myths{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.myth{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--rule);background:var(--panel)}
+.myth .m{padding:16px 18px;background:var(--red);color:#fff;font-weight:800;font-size:16px}
+.myth .m s{text-decoration-thickness:2px}
+.myth .r{padding:16px 18px;font-size:15px}
+.gl{margin:0;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.gl dt{font-weight:800}.gl dd{margin:2px 0 0;color:var(--muted)}
+.srcp{padding:22px;margin-top:24px}.srcp h3{margin:0 0 12px;font-size:18px;font-weight:800}
+.badge{display:inline-block;font-family:"JetBrains Mono";font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:2px 6px;border:1px solid var(--ink);color:var(--ink);margin-right:6px;white-space:nowrap}
+.badge.ind{border-color:var(--red);color:var(--red)}
+.rubric{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.rb{padding:22px;display:flex;flex-direction:column;gap:10px}
+.rb .g{width:56px;height:56px;font-size:30px}
+.rb h3{margin:0;font-size:18px;font-weight:800}
+.rb p{margin:0;font-size:14px;color:var(--muted)}
+.rules{margin-top:20px;padding:20px 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rules div{border-top:3px solid var(--ink);padding-top:10px;font-weight:800;font-size:15px}
+.rules .mono{display:block;margin-bottom:4px}
+.legal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.legal .panel{padding:24px}
+.legal h3{margin:0 0 8px;font-size:20px;font-weight:800}
+.legal p{margin:0;color:var(--muted);font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px}
+footer{border-top:1px solid var(--rule);background:var(--panel);margin-top:24px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+[hidden]{display:none!important}
+@media(max-width:860px){.enc{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.rubric{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media(max-width:600px){.rubric,.rules,.legal{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.nums div{border-right:0;border-bottom:1px solid var(--rule)}.nums div:last-child{border-bottom:0}.cl{grid-template-columns:44px minmax(0,1fr);gap:12px;padding:16px}.cl .g{width:40px;height:40px;font-size:22px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Primary"><div class="wrap">
+  <a class="logo" href="#">HUMAN <span>FUEL</span></a>
+  <div class="links" id="links"></div>
+  <span class="mono">A БОГMODE build</span>
+</div></nav>
+
+<main class="wrap">
+  <div class="hero">
+    <div id="heroText"></div>
+    <div>
+      <div class="fig" id="fig">
+        <canvas id="gl" role="img" aria-label="Rotating 3D particle specimen"></canvas>
+        <span class="mono tag" id="formTag"></span>
+        <span class="mono tag2">Drag to rotate</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="home">
+    <section id="index">
+      <div class="head"><h2 class="disp">THE INDEX</h2><span class="mono" id="catCount"></span></div>
+      <div id="tiles"></div>
+    </section>
+    <section id="grading">
+      <div class="head"><h2 class="disp">HOW WE GRADE</h2><span class="mono">Grade the claim, not the ingredient</span></div>
+      <div class="rubric" id="rubric"></div>
+      <div class="panel rules">
+        <div><span class="mono">Rule 01</span>One ingredient can be A for one effect and D for another.</div>
+        <div><span class="mono">Rule 02</span>Industry-funded evidence only, or doses far above real-world intake: down one grade.</div>
+        <div><span class="mono">Rule 03</span>Every grade links its sources. A human assigns it, never an agent.</div>
+      </div>
+    </section>
+    <section id="disclosure">
+      <div class="legal">
+        <div class="panel"><h3>Not medical advice</h3><p>Human Fuel summarizes published research for general education. It is not a diagnosis or a treatment plan. Talk to a doctor or pharmacist before changing your diet or starting a supplement, especially if you are pregnant, take medication or have a health condition.</p></div>
+        <div class="panel"><h3>Conflict of interest</h3><p>The author works in the food-ingredient industry, on a resistant-starch prebiotic ingredient. The fibre page covers every fibre type, that one included, under the same rules as everything else: no brands named, every grade sourced, industry-funded evidence marked and downgraded. No brand pays for coverage, and there are no affiliate links.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="page" hidden>
+    <section>
+      <div class="head"><h2 class="disp">THE BASICS</h2><span class="mono">Encyclopedia</span></div>
+      <div class="enc" id="enc"></div>
+    </section>
+    <section>
+      <div class="head"><h2 class="disp">CLAIMS, GRADED</h2><span class="mono"><span class="draft">Draft grades · pending review</span></span></div>
+      <div class="ledger" id="ledger"></div>
+    </section>
+    <section id="mythSec">
+      <div class="head"><h2 class="disp">MYTH VS EVIDENCE</h2></div>
+      <div class="myths" id="myths"></div>
+    </section>
+    <section>
+      <div class="two">
+        <div class="panel"><h3>Red flags and caveats</h3><ul class="list" id="flags"></ul></div>
+        <div class="panel"><h3>Glossary</h3><dl class="gl" id="gloss"></dl></div>
+      </div>
+      <div class="panel srcp"><h3>Sources</h3><ol class="src" id="sources"></ol></div>
+      <div class="panel srcp" id="openq"></div>
+      <div class="pager" id="pager"></div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap"><span class="logo">HUMAN <span>FUEL</span></span><span class="mono">Observe → Map → Build → Measure → Learn · <a href="https://bogmode.ca" style="color:inherit">bogmode.ca</a></span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const CATS=/*DATA*/[];
+const RUB=[['A','Strong','Effect well established in humans: multiple RCTs or a meta-analysis, consistent results, relevant doses.'],
+ ['B','Moderate','Likely true with gaps: at least one good RCT, consistent smaller trials, or strong cohort data backed by trials.'],
+ ['C','Weak','Plausible, not shown: observational data only, small or short trials, or mixed results.'],
+ ['D','Unsupported','No meaningful human evidence for the claim, or good trials that found no effect.']];
+const SHAPES=['Capsule','Crystal lattice','Alpha helix','Fibre mesh','Lipid droplets','Glucose chain','Purine ring','Sun sphere','Polyene chain','Lactone ring','Chromanol tail','Naphthoquinone','Corrin ring','Pteridine chain','B-ring orbit'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const g=l=>`<span class="g g${l}" aria-label="Grade ${l}">${l}</span>`;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const GROUPS=[['macro','Macros',c=>c.kind==='Macronutrient'],['supp','Supplements',c=>c.kind==='Supplement'||c.kind==='Stimulant'],['vit','Vitamins',c=>c.kind==='Micronutrient']];
+const tileHTML=(c,i)=>`<a class="tile" href="#${c.id}"><span class="mono">${String(i+1).padStart(2,'0')} · ${esc(c.kind)}</span><h3 class="disp">${esc(c.name.toUpperCase())}</h3><p>${esc(c.verdict)}</p><span class="foot">${c.claims.map(x=>g(x.suggested_grade)).join('')}</span></a>`;
+$('#tiles').innerHTML=GROUPS.map(gp=>{const l=CATS.filter(gp[2]);return l.length?`<div class="grp" id="grp-${gp[0]}"><div class="mono grph">${gp[1]} · ${l.length}</div><div class="tiles">${l.map(c=>tileHTML(c,CATS.indexOf(c))).join('')}</div></div>`:''}).join('');
+$('#catCount').textContent=`${CATS.length} categories · draft grades`;
+$('#rubric').innerHTML=RUB.map(r=>`<div class="panel rb">${g(r[0])}<h3>${r[1]}</h3><p>${r[2]}</p></div>`).join('');
+$('#links').innerHTML=GROUPS.map(gp=>`<a href="#grp-${gp[0]}" data-g="${gp[0]}">${gp[1]}</a>`).join('')+'<a href="#grading">How we grade</a>';
+const tiles=$('#tiles');
+tiles.addEventListener('pointermove',e=>{if(reduce)return;const c=e.target.closest('.tile');if(!c)return;const r=c.getBoundingClientRect();
+  c.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*14}deg)`});
+tiles.addEventListener('pointerout',e=>{const c=e.target.closest('.tile');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
+
+let setForm=()=>{};
+function route(){
+  const h=location.hash.slice(1),cat=CATS.find(c=>c.id===h);
+  document.querySelectorAll('#links a').forEach(a=>a.classList.toggle('on',a.dataset.id===h));
+  $('#home').hidden=!!cat;$('#page').hidden=!cat;
+  if(!cat){
+    $('#heroText').innerHTML=`<span class="mono">Index v0 · bogmode.ca/fuel</span>
+      <h1 class="disp">FOOD + SUPPLEMENTS, GRADED BY <span class="hl">EVIDENCE.</span></h1>
+      <p class="lede">Every claim gets a grade from A to D, with the studies linked. No hype, no affiliate links — just what the research shows, and what it doesn't.</p>
+      <div class="cta"><a class="btn btn-ink" href="#index">Browse the index</a><a class="btn" href="#grading">How we grade</a></div>`;
+    setForm(0,false,true);
+    if(h){const t=document.getElementById(h);t&&t.scrollIntoView()}else scrollTo(0,0);
+    document.title='Human Fuel';return;
+  }
+  const i=CATS.indexOf(cat),prev=CATS[(i+CATS.length-1)%CATS.length],next=CATS[(i+1)%CATS.length],E=cat.encyclopedia||{};
+  const SM={};(cat.sources||[]).forEach(s=>SM[s.key]=s);
+  const ids=[],use=k=>{if(SM[k]&&!ids.includes(k))ids.push(k)};
+  cat.claims.forEach(c=>(c.sources||[]).forEach(use));(E.official_intake||[]).forEach(o=>use(o.source));E.upper_limit&&use(E.upper_limit.source);(E.common_myths||[]).forEach(m=>use(m.source));
+  (cat.sources||[]).forEach(s=>use(s.key));
+  const cite=ks=>[].concat(ks||[]).filter(k=>SM[k]).map(k=>`<a class="cite" href="#src-${esc(k)}">[${ids.indexOf(k)+1}]</a>`).join('');
+  const href=s=>s.url||(s.pmid?`https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/`:s.doi?`https://doi.org/${s.doi}`:'');
+  $('#heroText').innerHTML=`<span class="mono">${String(i+1).padStart(2,'0')} · ${esc(cat.kind)}</span>
+    <h1 class="disp">${esc(cat.name.toUpperCase())}</h1>
+    <p class="lede">${esc(cat.verdict)}</p>
+    <div class="nums">${(cat.nums||[]).map(n=>`<div><span class="mono">${esc(n[0])}</span><b>${esc(n[1])}</b></div>`).join('')}</div>
+    <div class="cta"><a class="btn" href="#">← All categories</a></div>`;
+  $('#enc').innerHTML=`<div class="panel"><div><span class="mono">What it is</span><p>${esc(E.what_it_is||'')}</p></div><div><span class="mono">How it works</span><p>${esc(E.how_it_works||'')}</p></div>
+     ${(E.food_sources||[]).length?`<div><span class="mono">Food sources</span><div class="chips" style="margin-top:8px">${E.food_sources.map(f=>`<span>${esc(f)}</span>`).join('')}</div></div>`:''}</div>
+    <div class="panel"><h3>Official intake</h3><table class="intake"><tbody>${(E.official_intake||[]).map(o=>`<tr><td>${esc(o.body)}</td><td>${esc(o.value)}${cite(o.source)}</td></tr>`).join('')}
+     ${E.upper_limit?`<tr><td>Upper limit</td><td>${esc(E.upper_limit.value)}${cite(E.upper_limit.source)}</td></tr>`:''}</tbody></table></div>`;
+  $('#ledger').innerHTML=cat.claims.map(c=>`<div class="cl">${g(c.suggested_grade)}<div><h3>${esc(c.claim)}</h3><p>${esc(c.why)}${cite(c.sources)}</p></div></div>`).join('');
+  const my=E.common_myths||[];$('#mythSec').hidden=!my.length;
+  $('#myths').innerHTML=my.map(m=>`<div class="myth"><div class="m"><span class="mono" style="color:#fff;display:block;margin-bottom:4px">Myth</span><s>${esc(m.myth)}</s></div><div class="r"><span class="mono" style="display:block;margin-bottom:4px">Evidence</span>${esc(m.reality)}${cite(m.source)}</div></div>`).join('');
+  $('#flags').innerHTML=(cat.flags||[]).map(f=>`<li>${esc(f)}</li>`).join('');
+  $('#gloss').innerHTML=(E.glossary||[]).map(x=>`<div><dt>${esc(x.term)}</dt><dd>${esc(x.definition)}</dd></div>`).join('');
+  $('#sources').innerHTML=ids.map(k=>{const s=SM[k],h=href(s);return `<li id="src-${esc(k)}"><span class="badge">${esc(s.study_type||'source')}</span>${s.industry_funded?'<span class="badge ind">Industry ties</span>':''}${esc(s.citation)} ${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(h.replace(/^https:\/\//,''))}</a>`:''}</li>`}).join('');
+  const oq=cat.open_questions||[];$('#openq').hidden=!oq.length;$('#openq').innerHTML=`<h3>What the evidence can't answer yet</h3><ul class="list">${oq.map(q=>`<li>${esc(q)}</li>`).join('')}</ul>`;
+  $('#pager').innerHTML=`<a class="btn" href="#${prev.id}">← ${esc(prev.name)}</a><a class="btn btn-ink" href="#${next.id}">${esc(next.name)} →</a>`;
+  setForm(cat.shape,true,false);scrollTo(0,0);document.title=`${cat.name} · Human Fuel`;
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a.cite');if(a){e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
+addEventListener('hashchange',route);
+
+if(window.THREE){
+  const N=3400,fig=$('#fig'),cv=$('#gl'),R=v=>(Math.random()-.5)*v;
+  const u=()=>{const z=Math.random()*2-1,a=Math.random()*Math.PI*2,s=Math.sqrt(1-z*z);return[s*Math.cos(a),z,s*Math.sin(a)]};
+  const rotZ=(p,t)=>[p[0]*Math.cos(t)-p[1]*Math.sin(t),p[0]*Math.sin(t)+p[1]*Math.cos(t),p[2]];
+  function build(sph,seg,fs,j){
+    const sw=[],gw=[];let a=0,b=0;sph.forEach(s=>{a+=s[3]*s[3];sw.push(a)});
+    seg.forEach(s=>{b+=Math.hypot(s[1][0]-s[0][0],s[1][1]-s[0][1],s[1][2]-s[0][2]);gw.push(b)});
+    const pick=(w,t)=>{const r=Math.random()*t;let i=0;while(w[i]<r)i++;return i};const out=[];
+    for(let i=0;i<N;i++){
+      if(sph.length&&(!seg.length||Math.random()<fs)){const s=sph[pick(sw,a)],v=u();out.push([s[0]+v[0]*s[3],s[1]+v[1]*s[3],s[2]+v[2]*s[3]])}
+      else{const s=seg[pick(gw,b)],t=Math.random();out.push([s[0][0]+(s[1][0]-s[0][0])*t+R(j),s[0][1]+(s[1][1]-s[0][1])*t+R(j),s[0][2]+(s[1][2]-s[0][2])*t+R(j)])}}
+    return out}
+  const shapes=[];
+  {const o=[],r=.55,h=.85;for(let i=0;i<N;i++){let p;if(Math.random()<.62){const a=Math.random()*Math.PI*2;p=[r*Math.cos(a),R(2*h),r*Math.sin(a)]}
+    else{const v=u(),top=Math.random()<.5;v[1]=Math.abs(v[1])*(top?1:-1);p=[v[0]*r,v[1]*r+(top?h:-h),v[2]*r]}o.push(rotZ(p,-.7))}shapes.push(o)}
+  {const sp=[],sg=[],q=[-1.05,-.35,.35,1.05];for(const x of q)for(const y of q)for(const z of q){sp.push([x,y,z,.075]);if(x<1)sg.push([[x,y,z],[x+.7,y,z]]);if(y<1)sg.push([[x,y,z],[x,y+.7,z]]);if(z<1)sg.push([[x,y,z],[x,y,z+.7]])}shapes.push(build(sp,sg,.4,.02))}
+  {const sp=[],sg=[];let p0=null;for(let k=0;k<44;k++){const a=k*1.745,y=-1.55+k*.072,p=[Math.cos(a)*.55,y,Math.sin(a)*.55];sp.push([...p,.1]);if(p0)sg.push([p0,p]);p0=p}shapes.push(build(sp,sg,.7,.02))}
+  {const sg=[];for(let s=0;s<9;s++){const rot=(s%3)*1.05,off=(Math.floor(s/3)-1)*.42;let p0=null;for(let k=0;k<=40;k++){const t=-1.7+k*.085;
+    const p=rotZ([t,off+.12*Math.sin(3*t+s),.35*Math.cos(2*t+s)],rot);if(p0)sg.push([p0,p]);p0=p}}shapes.push(build([],sg,0,.035))}
+  {const sp=[[0,0,0,.72]],d=[[1,.2,.1],[-.8,.6,.2],[.1,-1,.3],[-.5,-.6,-.8],[.4,.7,-.8],[.7,-.4,.9]];d.forEach(v=>{const l=Math.hypot(...v);sp.push([v[0]/l*1.1,v[1]/l*1.1,v[2]/l*1.1,.3])});
+    sp.push([1.45,.9,.2,.14],[-1.4,-.2,.6,.12]);shapes.push(build(sp,[],1,0))}
+  {const sp=[],sg=[];let prev=null;for(let j=0;j<4;j++){const cx=-1.35+j*.9,cy=j%2?.22:-.22,v=[];for(let k=0;k<6;k++){const a=k/6*Math.PI*2+Math.PI/6;v.push([cx+Math.cos(a)*.38,cy+Math.sin(a)*.38,0]);sp.push([...v[k],.085])}
+    for(let k=0;k<6;k++)sg.push([v[k],v[(k+1)%6]]);if(prev)sg.push([prev,v[3]]);prev=v[0];sp.push([v[1][0],v[1][1]+.32,.15,.06]);sg.push([v[1],[v[1][0],v[1][1]+.32,.15]])}
+    shapes.push(build(sp,sg,.45,.02).map(p=>rotZ(p,.25)))}
+  {const sp=[],sg=[],hx=[],pt=[];for(let k=0;k<6;k++){const a=k/6*Math.PI*2+Math.PI/2;hx.push([-.42+Math.cos(a)*.6,Math.sin(a)*.6,0])}
+    const A=hx[4],B=hx[5],mx=(A[0]+B[0])/2,my=(A[1]+B[1])/2;pt.push(A,B);const c5=[mx+.55,my,0];
+    pt.splice(1,0,[c5[0]-.05,c5[1]+.5,0]);pt.splice(2,0,[c5[0]+.35,c5[1],0]);pt.splice(3,0,[c5[0]-.05,c5[1]-.5,0]);
+    const r5=[A,pt[1],pt[2],pt[3],B];hx.forEach((v,k)=>{sp.push([...v,.11]);sg.push([v,hx[(k+1)%6]])});
+    r5.slice(1,4).forEach(v=>sp.push([...v,.11]));for(let k=0;k<4;k++)sg.push([r5[k],r5[k+1]]);
+    [[hx[1],[-1.5,1.0,.2]],[hx[3],[-.9,-1.35,-.2]],[pt[1],[.75,1.25,.3]],[hx[0],[-.42,1.5,0]],[hx[2],[-1.75,-.45,0]]].forEach(([a,b])=>{sg.push([a,b]);sp.push([...b,.15])});
+    shapes.push(build(sp,sg,.6,.02))}
+  {const sp=[[0,0,0,.62]],sg=[];for(let k=0;k<26;k++){const v=u();const a=[v[0]*.75,v[1]*.75,v[2]*.75],b=[v[0]*(1.3+(k%3)*.18),v[1]*(1.3+(k%3)*.18),v[2]*(1.3+(k%3)*.18)];sg.push([a,b])}
+    shapes.push(build(sp,sg,.55,.015))}
+  {const H=(cx,cy,r,rot,n)=>{n=n||6;const v=[];for(let k=0;k<n;k++){const a=k/n*Math.PI*2+(rot||0);v.push([cx+Math.cos(a)*r,cy+Math.sin(a)*r,0])}return v};
+   const ring=(sp,sg,v,ar)=>{v.forEach((p,k)=>{sp.push([...p,ar||.085]);sg.push([p,v[(k+1)%v.length]])})};
+   const zig=(sp,sg,p,n,dx,dy)=>{let q=p;for(let k=0;k<n;k++){const r=[q[0]+dx,q[1]+(k%2?dy:-dy),Math.sin(k*.6)*.08];sg.push([q,r]);sp.push([...r,.06]);q=r}return q};
+   const M=f=>{const sp=[],sg=[];f(sp,sg);return build(sp,sg,.5,.018)};
+   shapes.push(M((sp,sg)=>{const v=H(-1.45,0,.36,0);ring(sp,sg,v);zig(sp,sg,v[0],11,.26,.16)}));
+   shapes.push(M((sp,sg)=>{const v=H(-.2,0,.5,Math.PI/2,5);ring(sp,sg,v,.11);zig(sp,sg,v[0],4,.3,.22);[1,4].forEach(k=>{const p=v[k],q=[p[0]*1.7,p[1]*1.7,.1];sg.push([p,q]);sp.push([...q,.13])})}));
+   shapes.push(M((sp,sg)=>{const a=H(-1.5,0,.32,0),b=H(-1.5+.55,0,.32,0);ring(sp,sg,a);ring(sp,sg,b);zig(sp,sg,b[0],9,.25,.15)}));
+   shapes.push(M((sp,sg)=>{const a=H(-1.2,0,.36,Math.PI/6),b=H(-1.2+.62,0,.36,Math.PI/6);ring(sp,sg,a);ring(sp,sg,b);[a[1],a[4]].forEach(p=>{const q=[p[0],p[1]*1.9,0];sg.push([p,q]);sp.push([...q,.11])});zig(sp,sg,b[0],7,.27,.16)}));
+   {const sp=[[0,0,0,.2]],sg=[],v=H(0,0,.95,0,16);ring(sp,sg,v,.09);[0,4,8,12].forEach(k=>sg.push([[0,0,0],v[k]]));for(let k=0;k<16;k+=2){const p=v[k],q=[p[0]*1.35,p[1]*1.35,(k%4?.25:-.25)];sg.push([p,q]);sp.push([...q,.07])}shapes.push(build(sp,sg,.45,.018))}
+   shapes.push(M((sp,sg)=>{const a=H(-1.45,0,.3,Math.PI/6),b=H(-.93,0,.3,Math.PI/6),c=H(.15,.15,.32,0);ring(sp,sg,a);ring(sp,sg,b);ring(sp,sg,c);sg.push([b[0],c[3]]);zig(sp,sg,c[0],5,.26,.16)}));
+   {const sp=[],sg=[];for(let j=0;j<6;j++){const a=j/6*Math.PI*2,v=H(Math.cos(a)*1.05,Math.sin(a)*1.05,.26,a).map(p=>[p[0],p[1],Math.sin(a*2)*.3]);ring(sp,sg,v,.07)}sp.push([0,0,0,.18]);shapes.push(build(sp,sg,.45,.015))}
+  }
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,50);cam.position.z=6.2;
+  const ren=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+  const geo=new THREE.BufferGeometry(),pos=new Float32Array(N*3),col=new Float32Array(N*3),cur=new Float32Array(N*3),acc=new Uint8Array(N);
+  for(let i=0;i<N;i++){const v=u(),d=2+Math.random()*2.5;cur[i*3]=v[0]*d;cur[i*3+1]=v[1]*d;cur[i*3+2]=v[2]*d;acc[i]=Math.random()<.07?1:0}
+  geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+  const grp=new THREE.Group();grp.add(new THREE.Points(geo,new THREE.PointsMaterial({size:.034,vertexColors:true,sizeAttenuation:true})));scene.add(grp);
+  function paint(){const cs=getComputedStyle(document.body),ink=new THREE.Color(cs.color),red=new THREE.Color(cs.getPropertyValue('--red').trim()||'#D42A16');
+    for(let i=0;i<N;i++){const c=acc[i]?red:ink;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}geo.attributes.color.needsUpdate=true}
+  paint();new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
+  let form=0,locked=false,cycle=true;
+  setForm=(f,lock,cyc)=>{form=f;locked=lock;cycle=cyc;$('#formTag').textContent=`Specimen ${String(f).padStart(2,'0')} · ${SHAPES[f]}`;};
+  const ro=new ResizeObserver(()=>{const w=fig.clientWidth,h=fig.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(fig);
+  let drag=null,rx=.15,ry=0,tx=0,ty=0;
+  cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+  cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;
+    if(drag){ry+=(e.clientX-drag.x)*.008;rx+=(e.clientY-drag.y)*.008;drag={x:e.clientX,y:e.clientY}}});
+  const endDrag=()=>{drag=null;cv.style.cursor='grab'};cv.addEventListener('pointerup',endDrag);cv.addEventListener('pointercancel',endDrag);
+  let visible=true,lastSwap=performance.now();
+  const io=new IntersectionObserver(es=>visible=es[0].isIntersecting);io.observe(fig);
+  function frame(t){
+    requestAnimationFrame(frame);if(!visible)return;
+    if(cycle&&!locked&&!reduce&&t-lastSwap>5000){lastSwap=t;setForm(form%(shapes.length-1)+1,false,true)}
+    if(!cycle)lastSwap=t;
+    const S=shapes[form],k=reduce?1:.055,tm=t*.001,n=reduce?0:.012;
+    for(let i=0;i<N;i++){const s=S[i],j=i*3;
+      cur[j]+=(s[0]-cur[j])*k;cur[j+1]+=(s[1]-cur[j+1])*k;cur[j+2]+=(s[2]-cur[j+2])*k;
+      pos[j]=cur[j]+Math.sin(tm*1.3+i)*n;pos[j+1]=cur[j+1]+Math.cos(tm*1.1+i*.7)*n;pos[j+2]=cur[j+2]}
+    geo.attributes.position.needsUpdate=true;
+    if(!reduce&&!drag)ry+=.0025;
+    grp.rotation.y+=((ry+tx*.6)-grp.rotation.y)*.08;grp.rotation.x+=((rx+ty*.4)-grp.rotation.x)*.08;
+    ren.render(scene,cam);
+  }
+  requestAnimationFrame(frame);
+}
+route();
+}
+</script>
+</body>
+</html>

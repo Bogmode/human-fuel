@@ -1,0 +1,306 @@
+{
+ "id": "vitamin-d",
+ "name": "Vitamin D",
+ "kind": "Micronutrient",
+ "encyclopedia": {
+  "what_it_is": "Vitamin D is a fat-soluble vitamin that the skin makes when exposed to UVB sunlight, and that also comes from a small number of foods and from supplements (as D2 or D3). In Canada, winter sunlight is too weak to make meaningful amounts for several months of the year, so diet and supplements matter more here than in sunnier places.",
+  "how_it_works": "The body converts vitamin D in the liver to 25-hydroxyvitamin D (the form measured in blood tests), then in the kidney to the active hormone calcitriol. Its best-established job is helping the gut absorb calcium and phosphate, which keeps bones mineralised and prevents rickets and osteomalacia.",
+  "food_sources": [
+   "Fatty fish such as salmon (about 450 IU per 3 oz cooked sockeye)",
+   "Fortified cow's milk and fortified plant beverages",
+   "Fortified margarine",
+   "Egg yolk (about 40 IU per large egg)",
+   "UV-treated mushrooms (vitamin D2, amounts vary)"
+  ],
+  "official_intake": [
+   {
+    "body": "Health Canada",
+    "value": "Infants 0–12 months: 400 IU (10 µg)/day (Adequate Intake)",
+    "source": "hc-dri"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Ages 1–70, incl. pregnancy: 600 IU (15 µg)/day (RDA)",
+    "source": "hc-dri"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Over 70: 800 IU (20 µg)/day (RDA)",
+    "source": "hc-dri"
+   },
+   {
+    "body": "Health Canada",
+    "value": "Values assume minimal sun exposure",
+    "source": "hc-dri"
+   }
+  ],
+  "upper_limit": {
+   "value": "4,000 IU (100 µg)/day for ages 9+ (lower for infants and young children: 1,000–3,000 IU)",
+   "source": "hc-dri"
+  },
+  "common_myths": [
+   {
+    "myth": "If some vitamin D is good, a big megadose is better.",
+    "reality": "In a trial of older women, one 500,000 IU dose a year increased falls and fractures compared with placebo. Steady daily doses near the RDA are the safer pattern.",
+    "source": "sanders-2010"
+   },
+   {
+    "myth": "A sunny winter walk in Canada tops up your vitamin D.",
+    "reality": "Lab work found winter sunlight in Edmonton made no vitamin D in skin from roughly October to March (November to February in Boston), even on clear days.",
+    "source": "webb-1988"
+   },
+   {
+    "myth": "Vitamin D supplements prevent COVID-19.",
+    "reality": "A large UK trial that tested people and gave 800 or 3,200 IU/day to those with low levels found no reduction in COVID-19 or other respiratory infections.",
+    "source": "coronavit"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "25(OH)D",
+    "definition": "25-hydroxyvitamin D, the circulating form measured in blood tests to judge vitamin D status; reported in nmol/L in Canada (divide by 2.5 for ng/mL)."
+   },
+   {
+    "term": "IU vs µg",
+    "definition": "Two units for the same amount: 1 µg of vitamin D equals 40 IU, so 600 IU is 15 µg."
+   },
+   {
+    "term": "UVB",
+    "definition": "The part of sunlight that triggers vitamin D production in skin; it is too weak at northern latitudes in winter."
+   },
+   {
+    "term": "Hypercalcaemia",
+    "definition": "Too much calcium in the blood, the main way excess vitamin D causes harm (nausea, thirst, frequent urination, kidney and heart problems)."
+   },
+   {
+    "term": "Bolus dose",
+    "definition": "A large dose given infrequently (weekly, monthly or yearly) rather than a small daily dose."
+   }
+  ]
+ },
+ "verdict": "Getting the Health Canada RDA (600–800 IU/day) matters in Canada because winter sun makes little or none, and it prevents deficiency-related bone disease. But large trials in people who are not deficient show supplements do not prevent fractures, cancer, heart disease, depression or COVID-19, and megadoses can harm.",
+ "nums": [
+  [
+   "Adult RDA (Canada)",
+   "600 IU/day"
+  ],
+  [
+   "Upper limit",
+   "4,000 IU/day"
+  ],
+  [
+   "Adequate blood level",
+   "≥50 nmol/L"
+  ]
+ ],
+ "claims": [
+  {
+   "claim": "Vitamin D supplements alone prevent fractures in generally healthy adults.",
+   "suggested_grade": "D",
+   "why": "VITAL (25,871 adults, 2,000 IU/day, about 5 years) found no drop in total, non-vertebral or hip fractures, and the Cochrane review found vitamin D alone did not reduce hip or any fracture.",
+   "sources": [
+    "vital-fracture",
+    "cochrane-fracture"
+   ]
+  },
+  {
+   "claim": "Vitamin D taken with calcium modestly lowers hip fracture risk in older adults, mainly those living in institutions.",
+   "suggested_grade": "B",
+   "why": "Cochrane pooled high-quality trials showing about a 16% relative drop in hip fractures with vitamin D plus calcium, which works out to about 9 fewer per 1,000 per year in care homes but only about 1 fewer in the community. It also found more mild hypercalcaemia and kidney problems.",
+   "sources": [
+    "cochrane-fracture"
+   ]
+  },
+  {
+   "claim": "Vitamin D supplements prevent cancer and cardiovascular disease.",
+   "suggested_grade": "D",
+   "why": "VITAL found no reduction in invasive cancer or major cardiovascular events with 2,000 IU/day. A meta-analysis of 10 trials also found no effect on cancer incidence.",
+   "sources": [
+    "vital-cancer-cvd",
+    "keum-2019"
+   ]
+  },
+  {
+   "claim": "Vitamin D supplements lower the risk of dying from cancer.",
+   "suggested_grade": "C",
+   "why": "A meta-analysis of 5 trials found about 13% lower cancer death, but VITAL's own cancer-death result was not statistically significant, and the signal depends on few trials and few deaths.",
+   "sources": [
+    "keum-2019",
+    "vital-cancer-cvd"
+   ]
+  },
+  {
+   "claim": "Vitamin D supplements prevent depression in adults.",
+   "suggested_grade": "D",
+   "why": "In 18,353 adults aged 50+ followed about 5 years, 2,000 IU/day did not reduce new depression or change mood scores compared with placebo.",
+   "sources": [
+    "vital-depression"
+   ]
+  },
+  {
+   "claim": "Vitamin D supplements reduce acute respiratory infections.",
+   "suggested_grade": "C",
+   "why": "The 2021 Jolliffe meta-analysis found a small 8% lower risk overall, but the 2025 update with newer large trials found the effect was no longer statistically significant. A benefit was seen mainly with small daily doses (400–1,000 IU), not large bolus doses.",
+   "sources": [
+    "jolliffe-2021",
+    "jolliffe-2025"
+   ]
+  },
+  {
+   "claim": "Vitamin D supplements prevent COVID-19.",
+   "suggested_grade": "D",
+   "why": "CORONAVIT (6,200 UK adults, test-and-treat with 800 or 3,200 IU/day over winter 2020–21) found no reduction in confirmed COVID-19 or respiratory infections.",
+   "sources": [
+    "coronavit"
+   ]
+  }
+ ],
+ "flags": [
+  "Canadians at northern latitudes make little or no vitamin D from the sun from roughly October to March, so food and supplements carry the load in winter.",
+  "Do not exceed 4,000 IU/day long-term without medical supervision; toxicity shows up as high blood calcium (vomiting, thirst, frequent urination, kidney and heart damage).",
+  "Avoid large infrequent megadoses: a yearly 500,000 IU dose increased falls and fractures in older women.",
+  "Drug interactions: corticosteroids, orlistat, cholestyramine, phenobarbital and phenytoin can lower vitamin D absorption or levels.",
+  "People with sarcoidosis, some lymphomas, kidney disease or a history of high calcium should talk to a clinician before supplementing.",
+  "Routine blood testing is not recommended for healthy people without a specific medical reason (Endocrine Society 2024).",
+  "Higher-need groups named in the 2024 Endocrine Society guideline: children 1–18, adults 75+, pregnancy, and high-risk prediabetes."
+ ],
+ "sources": [
+  {
+   "key": "hc-dri",
+   "citation": "Health Canada. Dietary reference intakes tables: Reference values for vitamins. Government of Canada. Modified 2025-11-19.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins-dietary-reference-intakes-tables-2005.html",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "nih-ods",
+   "citation": "NIH Office of Dietary Supplements. Vitamin D: Fact Sheet for Health Professionals.",
+   "pmid": "",
+   "doi": "",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+   "study_type": "fact sheet",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "webb-1988",
+   "citation": "Webb AR, Kline L, Holick MF. Influence of season and latitude on the cutaneous synthesis of vitamin D3: exposure to winter sunlight in Boston and Edmonton will not promote vitamin D3 synthesis in human skin. J Clin Endocrinol Metab. 1988;67(2):373-378.",
+   "pmid": "2839537",
+   "doi": "10.1210/jcem-67-2-373",
+   "url": "https://doi.org/10.1210/jcem-67-2-373",
+   "study_type": "review",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "vital-cancer-cvd",
+   "citation": "Manson JE et al. Vitamin D supplements and prevention of cancer and cardiovascular disease. N Engl J Med. 2019;380(1):33-44.",
+   "pmid": "30415629",
+   "doi": "10.1056/NEJMoa1809944",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6425757/",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "vital-fracture",
+   "citation": "LeBoff MS, Chou SH, Ratliff KA, et al. Supplemental vitamin D and incident fractures in midlife and older adults. N Engl J Med. 2022;387(4):299-309.",
+   "pmid": "35939577",
+   "doi": "10.1056/NEJMoa2202106",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716639/",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "cochrane-fracture",
+   "citation": "Avenell A, Mak JCS, O'Connell DL. Vitamin D and vitamin D analogues for preventing fractures in post-menopausal women and older men. Cochrane Database Syst Rev. 2014;(4):CD000227.",
+   "pmid": "",
+   "doi": "10.1002/14651858.CD000227.pub4",
+   "url": "https://www.cochrane.org/evidence/CD000227_vitamin-d-and-related-vitamin-d-compounds-preventing-fractures-resulting-osteoporosis-older-people",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "keum-2019",
+   "citation": "Keum N, Lee DH, Greenwood DC, Manson JE, Giovannucci E. Vitamin D supplementation and total cancer incidence and mortality: a meta-analysis of randomized controlled trials. Ann Oncol. 2019;30(5):733-743.",
+   "pmid": "",
+   "doi": "10.1093/annonc/mdz059",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/142423/",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "vital-depression",
+   "citation": "Okereke OI, Reynolds CF 3rd, Mischoulon D, et al. Effect of long-term vitamin D3 supplementation vs placebo on risk of depression or clinically relevant depressive symptoms and on change in mood scores: a randomized clinical trial. JAMA. 2020;324(5):471-480.",
+   "pmid": "32749491",
+   "doi": "10.1001/jama.2020.10224",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403921/",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "jolliffe-2021",
+   "citation": "Jolliffe DA, Camargo CA Jr, Sluyter JD, et al. Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials. Lancet Diabetes Endocrinol. 2021;9(5):276-292.",
+   "pmid": "33798465",
+   "doi": "10.1016/S2213-8587(21)00051-6",
+   "url": "https://birmingham.elsevierpure.com/files/116309197/JolliffeDA2021Vitamin.pdf",
+   "study_type": "meta-analysis",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "jolliffe-2025",
+   "citation": "Jolliffe DA, Camargo CA, Sluyter JD, et al. Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data. Lancet Diabetes Endocrinol. 2025;13(4):307-320.",
+   "pmid": "39993397",
+   "doi": "10.1016/S2213-8587(24)00348-6",
+   "url": "https://researchonline.lshtm.ac.uk/id/eprint/4677068",
+   "study_type": "meta-analysis",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "coronavit",
+   "citation": "Jolliffe DA, Holt H, Greenig M, et al. Effect of a test-and-treat approach to vitamin D supplementation on risk of all cause acute respiratory tract infection and covid-19: phase 3 randomised controlled trial (CORONAVIT). BMJ. 2022;378:e071230.",
+   "pmid": "36215226",
+   "doi": "10.1136/bmj-2022-071230",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449358/",
+   "study_type": "RCT",
+   "industry_funded": true,
+   "verified": true
+  },
+  {
+   "key": "endo-2024",
+   "citation": "Demay MB, Pittas AG, Bikle DD, et al. Vitamin D for the prevention of disease: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2024.",
+   "pmid": "38828931",
+   "doi": "10.1210/clinem/dgae290",
+   "url": "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease",
+   "study_type": "guideline",
+   "industry_funded": false,
+   "verified": true
+  },
+  {
+   "key": "sanders-2010",
+   "citation": "Sanders KM, Stuart AL, Williamson EJ, et al. Annual high-dose oral vitamin D and falls and fractures in older women: a randomized controlled trial. JAMA. 2010;303(18):1815-1822.",
+   "pmid": "20460620",
+   "doi": "10.1001/jama.2010.594",
+   "url": "https://researchonline.lshtm.ac.uk/id/eprint/4649084",
+   "study_type": "RCT",
+   "industry_funded": false,
+   "verified": true
+  }
+ ],
+ "open_questions": [
+  "What blood level is the right target? Health Canada/IOM and NIH ODS treat 50 nmol/L as adequate, some groups have pushed for 75 nmol/L or higher, and the 2024 Endocrine Society guideline says trials have not established any outcome-specific threshold.",
+  "Does daily low-dose vitamin D protect against respiratory infections in people who start out deficient? Subgroup signals exist but the overall effect is now borderline.",
+  "Is the small cancer-mortality signal in meta-analyses real, and does it depend on dosing pattern (daily vs bolus)?",
+  "Does Canada's increased fortification of milk and plant beverages (phased in 2022–2025) change how many adults need a supplement?"
+ ],
+ "confidence_notes": "PubMed and some PMC pages were blocked by a browser check, so several PMIDs (webb-1988 2839537, vital-cancer-cvd 30415629, jolliffe-2021 33798465, jolliffe-2025 39993397, endo-2024 38828931, sanders-2010 20460620) come from search-result listings matched to the title, not from opening PubMed; titles/authors/years were confirmed on other open pages (journal, repository, Cochrane, scilit). VITAL main paper details were confirmed via a university repository summary because the PMC copy was blocked; the Endocrine Society volume/pages were not shown. Industry flags: VITAL pills were donated by Pharmavite (confirmed in the depression paper, which also lists author Pharmavite fees, so it is marked true); the parent VITAL and fracture papers are NIH-funded and marked false, but they share the same donated pills. CORONAVIT received funding and capsules from supplement makers (Pharma Nord, DSM and others), and the Jolliffe 2025 senior author reports grants from supplement companies, so both are marked true; neither claim relies on them alone and both found null or borderline results, so no downgrade was applied. The NIH ODS fact sheet's last-review date could not be read reliably. Canadian 2026 milk fortification (200 IU per cup) was seen on an Osteoporosis Canada page but left out of the sources to stay near the source target. Source count (13) is above the 6–10 target because the brief asked for many topics."
+}
