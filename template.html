@@ -127,6 +127,53 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 @media(max-width:860px){.enc{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.rubric{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
 @media(max-width:600px){nav.top{position:static}nav.top .wrap{border-radius:var(--r);padding:12px 16px}.navtag{display:none}.links{flex-wrap:nowrap;overflow-x:auto;width:100%}.links a{flex:none}.rubric,.rules,.legal{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.cl summary{grid-template-columns:40px minmax(0,1fr) 24px;gap:12px;padding:14px 16px}.cl .g{width:40px;height:40px;font-size:20px}.cl p{padding:0 16px 16px 68px}.hero{padding-top:32px}section{padding:44px 0}}
 @media(prefers-reduced-motion:reduce){.tile,.btn,.pm{transition:none}}
+/* v0.5 — motion + play */
+@keyframes shine{to{background-position:200% 0}}
+@keyframes tick{to{transform:translateX(-50%)}}
+@keyframes pulse{50%{opacity:.35}}
+.hl{background:linear-gradient(90deg,var(--red),#FF8A3D,#FFC23D,var(--red));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+.fig{background:radial-gradient(circle at 50% 42%,#2B1410 0%,#141010 45%,#0B0B0B 80%);border-color:#222}
+.fig::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 110%,rgb(240 83 61/.22),transparent 55%)}
+.fig .mono{color:#8E8880;z-index:1}
+.fig .tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#F0533D;margin-right:8px;vertical-align:1px;animation:pulse 1.6s ease-in-out infinite}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:0 0 28px}
+.stats div{display:flex;flex-direction:column}
+.stats b{font-family:"Russo One";font-weight:400;font-size:clamp(30px,3.4vw,42px);line-height:1}
+.tick{overflow:hidden;margin:8px calc(-1*max(4vw,16px)) 0;padding:6px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.trk{display:flex;gap:12px;width:max-content;animation:tick 80s linear infinite}
+.tick:hover .trk{animation-play-state:paused}
+.trk a{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:10px 18px;border-radius:999px;background:var(--panel);border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-size:14px;font-weight:800}
+.trk a s{color:var(--muted);text-decoration-color:var(--red);text-decoration-thickness:2px;font-weight:500}
+.trk a .x{font-family:"JetBrains Mono";font-size:11px;letter-spacing:.1em;color:#fff;background:var(--red);border-radius:999px;padding:2px 8px}
+.trk a:hover{border-color:var(--red)}
+.filt{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--panel);border:1px solid var(--rule)}
+.filt button{min-height:36px;border:0;background:transparent;font-size:13px;padding:0 16px;color:var(--muted)}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tile{overflow:hidden}
+.tile::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgb(240 83 61/.16),transparent 70%)}
+.tile:hover::before{opacity:1}
+.tile .foot{flex-direction:column;align-items:stretch;gap:8px}
+.bar{display:flex;gap:3px;height:8px}
+.bar i{border-radius:999px;transform-origin:left;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.bA{background:var(--green)}.bB{background:var(--ink)}.bC{background:light-dark(#B9B9B4,#555552)}.bD{background:var(--red)}
+.rv{opacity:0;transform:translateY(26px) scale(.98);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv:not(.in) .bar i,.rv:not(.in) .meter i{transform:scaleX(0)}
+.meter{display:block;height:4px;margin-top:10px;border-radius:999px;background:var(--rule);max-width:260px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 1s cubic-bezier(.2,.8,.2,1) .15s}
+.cl:hover{border-color:var(--ink)}
+.mixh{display:flex;flex-direction:column;gap:8px;margin:0 0 24px;max-width:420px}
+.mixh .bar{height:12px}
+.myths{perspective:1400px}
+.myth{display:grid;border:0;background:none;box-shadow:none;overflow:visible;cursor:pointer;min-height:220px}
+.face{grid-area:1/1;border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .7s cubic-bezier(.3,.7,.2,1);box-shadow:var(--sh)}
+.front{background:linear-gradient(140deg,var(--red),#B81E0D);color:#fff;font-weight:800;font-size:19px;line-height:1.3}
+.front .mono{color:rgb(255 255 255/.75)}
+.front .hint{margin-top:auto;font:500 12px "JetBrains Mono";letter-spacing:.12em;text-transform:uppercase;color:rgb(255 255 255/.8)}
+.back{background:var(--panel);border:1px solid var(--rule);font-size:15px;transform:rotateY(180deg)}
+.back .mono{color:var(--green)}
+.myth.flip .front{transform:rotateY(-180deg)}.myth.flip .back{transform:none}
+@media(prefers-reduced-motion:reduce){.hl,.trk,.fig .tag::before{animation:none}.rv{opacity:1;transform:none}.face{transition:none}}
 </style>
 </head>
 <body>
@@ -143,7 +190,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="fig" id="fig">
         <canvas id="gl" role="img" aria-label="Rotating 3D particle specimen"></canvas>
         <span class="mono tag" id="formTag"></span>
-        <span class="mono tag2">Drag to rotate</span>
+        <span class="mono tag2">Drag to rotate · tap to scatter</span>
       </div>
       <div id="acts" hidden>
         <div class="forms" role="group" aria-label="Specimen view" style="grid-template-columns:1fr 1fr"><button data-m="0" aria-pressed="true">Structure</button><button data-m="1" aria-pressed="false">Where it acts</button></div>
@@ -153,8 +200,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
 
   <div id="home">
+    <div class="tick" aria-label="Busted myths"><div class="trk" id="trk"></div></div>
     <section id="index">
-      <div class="head"><h2 class="disp">THE INDEX</h2><span class="mono" id="catCount"></span></div>
+      <div class="head"><h2 class="disp">THE INDEX</h2><div class="filt" role="group" aria-label="Filter"><button data-f="" aria-pressed="true">All</button><button data-f="A" aria-pressed="false">Proven</button><button data-f="D" aria-pressed="false">Busted</button></div></div>
       <div id="tiles"></div>
     </section>
     <section id="grading">
@@ -218,13 +266,22 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const g=l=>`<span class="g g${l}" aria-label="Grade ${l}">${l}</span>`;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const GROUPS=[['macro','Macros',c=>c.kind==='Macronutrient'],['supp','Supplements',c=>c.kind==='Supplement'||c.kind==='Stimulant'],['vit','Vitamins',c=>c.kind==='Micronutrient']];
-const tileHTML=(c,i)=>`<a class="tile" href="#${c.id}"><span class="mono">${String(i+1).padStart(2,'0')} · ${esc(c.kind)}</span><h3 class="disp">${esc(c.name.toUpperCase())}</h3><p>${esc(c.verdict)}</p><span class="foot">${c.claims.map(x=>g(x.suggested_grade)).join('')}</span></a>`;
+const mix=c=>{const n={A:0,B:0,C:0,D:0};c.claims.forEach(x=>n[x.suggested_grade]++);return n};
+const bar=n=>`<span class="bar">${'ABCD'.split('').filter(k=>n[k]).map(k=>`<i class="b${k}" style="flex:${n[k]}" title="${n[k]}× ${k}"></i>`).join('')}</span>`;
+const tileHTML=(c,i)=>{const n=mix(c);return `<a class="tile" href="#${c.id}" data-g="${'ABCD'.split('').filter(k=>n[k]).join('')}"><span class="mono">${String(i+1).padStart(2,'0')} · ${esc(c.kind)}</span><h3 class="disp">${esc(c.name.toUpperCase())}</h3><p>${esc(c.verdict)}</p><span class="foot">${bar(n)}<span class="mono">${c.claims.length} claims${n.A?` · ${n.A} proven`:''}${n.D?` · ${n.D} busted`:''}</span></span></a>`};
 $('#tiles').innerHTML=GROUPS.map(gp=>{const l=CATS.filter(gp[2]);return l.length?`<div class="grp" id="grp-${gp[0]}"><div class="mono grph">${gp[1]} · ${l.length}</div><div class="tiles">${l.map(c=>tileHTML(c,CATS.indexOf(c))).join('')}</div></div>`:''}).join('');
-$('#catCount').textContent=`${CATS.length} categories · draft grades`;
+const MY=CATS.flatMap(c=>((c.encyclopedia||{}).common_myths||[]).map(m=>`<a href="#${c.id}"><span class="x">Busted</span><s>${esc(m.myth.length>70?m.myth.slice(0,68)+'…':m.myth)}</s>${esc(c.name)} →</a>`));
+$('#trk').innerHTML=MY.join('')+MY.join('');
+document.querySelectorAll('.filt button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;document.querySelectorAll('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.tile').forEach(t=>t.hidden=!!f&&!t.dataset.g.includes(f));document.querySelectorAll('.grp').forEach(gp=>gp.hidden=!gp.querySelector('.tile:not([hidden])'))});
+const TOT={claims:CATS.reduce((s,c)=>s+c.claims.length,0),src:CATS.reduce((s,c)=>s+(c.sources||[]).length,0),my:MY.length};
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+function reveal(){document.querySelectorAll('.tile,.cl,.myth,.rb,.rules,.legal>*,.enc>.panel,.two>*,.srcp,.mixh').forEach((el,i)=>{if(el.classList.contains('rv'))return;if(reduce){return}el.classList.add('rv');el.style.transitionDelay=`${(i%4)*70}ms`;io2.observe(el)})}
+function countUp(){document.querySelectorAll('[data-to]').forEach(el=>{const to=+el.dataset.to,t0=performance.now();if(reduce){el.textContent=to;return}const st=t=>{const p=Math.min((t-t0)/1400,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)})}
 $('#rubric').innerHTML=RUB.map(r=>`<div class="panel rb">${g(r[0])}<h3>${r[1]}</h3><p>${r[2]}</p></div>`).join('');
 $('#links').innerHTML=GROUPS.map(gp=>`<a href="#grp-${gp[0]}" data-g="${gp[0]}">${gp[1]}</a>`).join('')+'<a href="#grading">How we grade</a>';
 const tiles=$('#tiles');
-tiles.addEventListener('pointermove',e=>{if(reduce)return;const c=e.target.closest('.tile');if(!c)return;const r=c.getBoundingClientRect();
+tiles.addEventListener('pointermove',e=>{const c=e.target.closest('.tile');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px');if(reduce)return;
   c.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*14}deg)`});
 tiles.addEventListener('pointerout',e=>{const c=e.target.closest('.tile');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
 
@@ -240,10 +297,11 @@ function route(){
     $('#heroText').innerHTML=`<span class="mono">Index v0 · bogmode.ca/fuel</span>
       <h1 class="disp">FOOD + SUPPLEMENTS, GRADED BY <span class="hl">EVIDENCE.</span></h1>
       <p class="lede">Every claim graded A to D, studies linked. No hype, no affiliate links.</p>
+      <div class="stats"><div><b data-to="${CATS.length}">0</b><span class="mono">Categories</span></div><div><b data-to="${TOT.claims}">0</b><span class="mono">Claims graded</span></div><div><b data-to="${TOT.my}">0</b><span class="mono">Myths busted</span></div></div>
       <div class="cta"><a class="btn btn-ink" href="#index">Browse the index</a><a class="btn" href="#grading">How we grade</a></div>`;
     curCat=null;clearTimeout(actsTimer);$('#acts').hidden=true;setZones(null);setForm(0,false,true);
     if(h){const t=document.getElementById(h);t&&t.scrollIntoView()}else scrollTo(0,0);
-    document.title='Human Fuel';return;
+    document.title='Human Fuel';reveal();countUp();return;
   }
   document.querySelectorAll('#page details').forEach(d=>d.open=false);
   const i=CATS.indexOf(cat),prev=CATS[(i+CATS.length-1)%CATS.length],next=CATS[(i+1)%CATS.length],E=cat.encyclopedia||{};
@@ -256,25 +314,27 @@ function route(){
   $('#heroText').innerHTML=`<span class="mono">${String(i+1).padStart(2,'0')} · ${esc(cat.kind)}</span>
     <h1 class="disp">${esc(cat.name.toUpperCase())}</h1>
     <p class="lede">${esc(cat.verdict)}</p>
+    ${(()=>{const n=mix(cat);return `<div class="mixh">${bar(n)}<span class="mono">${'ABCD'.split('').filter(k=>n[k]).map(k=>`${n[k]}× ${k}`).join(' · ')}</span></div>`})()}
     <div class="nums">${(cat.nums||[]).map(n=>`<div><span class="mono">${esc(n[0])}</span><b>${esc(n[1])}</b></div>`).join('')}</div>
     <div class="cta"><a class="btn" href="#">← All categories</a></div>`;
   $('#enc').innerHTML=`<div class="panel"><div><span class="mono">What it is</span><p>${esc(E.what_it_is||'')}</p></div>${E.how_it_works?`<details class="fold"><summary>How it works<span class="pm">+</span></summary><p>${esc(E.how_it_works)}</p></details>`:''}
      ${(E.food_sources||[]).length?`<div><span class="mono">Food sources</span><div class="chips" style="margin-top:8px">${E.food_sources.map(f=>`<span>${esc(f)}</span>`).join('')}</div></div>`:''}</div>
     <div class="panel"><h3>Official intake</h3><table class="intake"><tbody>${(E.official_intake||[]).map(o=>`<tr><td>${esc(o.body)}</td><td>${esc(o.value)}${cite(o.source)}</td></tr>`).join('')}
      ${E.upper_limit?`<tr><td>Upper limit</td><td>${esc(E.upper_limit.value)}${cite(E.upper_limit.source)}</td></tr>`:''}</tbody></table></div>`;
-  $('#ledger').innerHTML=cat.claims.map(c=>`<details class="cl panel"><summary>${g(c.suggested_grade)}<h3>${esc(c.claim)}</h3><span class="pm">+</span></summary><p>${esc(c.why)}${cite(c.sources)}</p></details>`).join('');
+  $('#ledger').innerHTML=cat.claims.map(c=>`<details class="cl panel"><summary>${g(c.suggested_grade)}<div><h3>${esc(c.claim)}</h3><span class="meter"><i class="b${c.suggested_grade}" style="width:${{A:100,B:72,C:44,D:16}[c.suggested_grade]}%"></i></span></div><span class="pm">+</span></summary><p>${esc(c.why)}${cite(c.sources)}</p></details>`).join('');
   const my=E.common_myths||[];$('#mythSec').hidden=!my.length;
-  $('#myths').innerHTML=my.map(m=>`<div class="myth"><div class="m"><span class="mono" style="color:var(--red);display:block;margin-bottom:4px">Myth</span><s>${esc(m.myth)}</s></div><div class="r"><span class="mono" style="display:block;margin-bottom:4px">Evidence</span>${esc(m.reality)}${cite(m.source)}</div></div>`).join('');
+  $('#myths').innerHTML=my.map(m=>`<div class="myth" tabindex="0" role="button" aria-label="Flip card"><div class="face front"><span class="mono">Myth</span>${esc(m.myth)}<span class="hint">Tap to check →</span></div><div class="face back"><span class="mono">● What the evidence says</span><span>${esc(m.reality)}${cite(m.source)}</span></div></div>`).join('');
   $('#flags').innerHTML=(cat.flags||[]).map(f=>`<li>${esc(f)}</li>`).join('');
   $('#gloss').innerHTML=(E.glossary||[]).map(x=>`<div><dt>${esc(x.term)}</dt><dd>${esc(x.definition)}</dd></div>`).join('');
   $('#srcH').textContent=`Sources · ${ids.length}`;$('#sources').innerHTML=ids.map(k=>{const s=SM[k],h=href(s);return `<li id="src-${esc(k)}"><span class="badge">${esc(s.study_type||'source')}</span>${s.industry_funded?'<span class="badge ind">Industry ties</span>':''}${esc(s.citation)} ${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(h.replace(/^https:\/\//,''))}</a>`:''}</li>`}).join('');
   const oq=cat.open_questions||[];$('#openq').hidden=!oq.length;$('#openq').innerHTML=`<h3>What the evidence can't answer yet</h3><ul class="list">${oq.map(q=>`<li>${esc(q)}</li>`).join('')}</ul>`;
   $('#pager').innerHTML=`<a class="btn" href="#${prev.id}">← ${esc(prev.name)}</a><a class="btn btn-ink" href="#${next.id}">${esc(next.name)} →</a>`;
   curCat=cat;$('#acts').hidden=!BODY.length;$('#actsLabel').textContent='Where it acts: '+(ACTS[cat.id]||[]).map(k=>ZONES[k][0]).join(' · ');
-  setMode(0);if(!reduce&&BODY.length)actsTimer=setTimeout(()=>setMode(1),4000);scrollTo(0,0);document.title=`${cat.name} · Human Fuel`;
+  reveal();setMode(0);if(!reduce&&BODY.length)actsTimer=setTimeout(()=>setMode(1),4000);scrollTo(0,0);document.title=`${cat.name} · Human Fuel`;
 }
-document.addEventListener('click',e=>{const a=e.target.closest('a.cite');if(a){e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t){const d=t.closest('details');if(d)d.open=true}t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
+document.addEventListener('click',e=>{const mc=e.target.closest('.myth');if(mc&&!e.target.closest('a'))mc.classList.toggle('flip');const a=e.target.closest('a.cite');if(a){e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t){const d=t.closest('details');if(d)d.open=true}t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
 addEventListener('hashchange',route);
+document.addEventListener('keydown',e=>{const mc=e.target.closest&&e.target.closest('.myth');if(mc&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mc.classList.toggle('flip')}});
 
 if(window.THREE){
   const N=3400,fig=$('#fig'),cv=$('#gl'),R=v=>(Math.random()-.5)*v;
@@ -339,19 +399,20 @@ if(window.THREE){
   const accR=acc.slice();let zonesOn=false;
   setZones=zs=>{zonesOn=!!zs;if(!zs){acc.set(accR)}else{const L=zs.flatMap(k=>ZONES[k][1]);for(let i=0;i<N;i++){const q=BODY[i];acc[i]=L.some(z=>Math.hypot(q[0]/1e3-z[0],q[1]/1e3-z[1],q[2]/1e3-z[2])<z[3]*1.3)?1:0}}paint()};
   geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
-  const grp=new THREE.Group();grp.add(new THREE.Points(geo,new THREE.PointsMaterial({size:.034,vertexColors:true,sizeAttenuation:true})));scene.add(grp);
-  function paint(){const cs=getComputedStyle(document.body),ink=new THREE.Color(cs.color),pr=document.createElement('i');pr.style.color='var(--red)';document.body.appendChild(pr);const red=new THREE.Color(getComputedStyle(pr).color);pr.remove();
-    const dim=zonesOn?ink.clone().lerp(new THREE.Color(getComputedStyle(document.body).backgroundColor),.68):ink;for(let i=0;i<N;i++){const c=acc[i]?red:dim;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}geo.attributes.color.needsUpdate=true}
+  const grp=new THREE.Group();const tc=document.createElement('canvas');tc.width=tc.height=64;{const x=tc.getContext('2d'),gr=x.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.3,'rgba(255,255,255,.85)');gr.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=gr;x.fillRect(0,0,64,64)}
+  grp.add(new THREE.Points(geo,new THREE.PointsMaterial({size:.07,map:new THREE.CanvasTexture(tc),vertexColors:true,sizeAttenuation:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending})));scene.add(grp);
+  function paint(){const ink=new THREE.Color('#D9D2C8'),pr=document.createElement('i');pr.style.color='var(--red)';document.body.appendChild(pr);const red=new THREE.Color(getComputedStyle(pr).color);pr.remove();
+    const dim=zonesOn?ink.clone().lerp(new THREE.Color('#0B0B0B'),.78):ink.clone().multiplyScalar(.75);for(let i=0;i<N;i++){const c=acc[i]?red:dim;col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}geo.attributes.color.needsUpdate=true}
   paint();new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint);
   let form=0,locked=false,cycle=true;
   setForm=(f,lock,cyc)=>{form=f;locked=lock;cycle=cyc;$('#formTag').textContent=`Specimen ${String(f).padStart(2,'0')} · ${SHAPES[f]}`;};
   const ro=new ResizeObserver(()=>{const w=fig.clientWidth,h=fig.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()});ro.observe(fig);
-  let drag=null,rx=.15,ry=0,tx=0,ty=0;
-  cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+  let down=null,drag=null,rx=.15,ry=0,tx=0,ty=0;
+  cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};down={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
   cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;
     if(drag){ry+=(e.clientX-drag.x)*.008;rx+=(e.clientY-drag.y)*.008;drag={x:e.clientX,y:e.clientY}}});
-  const endDrag=()=>{drag=null;cv.style.cursor='grab'};cv.addEventListener('pointerup',endDrag);cv.addEventListener('pointercancel',endDrag);
+  const endDrag=()=>{drag=null;cv.style.cursor='grab'};cv.addEventListener('pointerup',e=>{if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<6&&!reduce)for(let i=0;i<N*3;i++)cur[i]*=1+Math.random()*1.6;down=null;endDrag()});cv.addEventListener('pointercancel',endDrag);
   let visible=true,lastSwap=performance.now(),lastDraw=0;
   const io=new IntersectionObserver(es=>visible=es[0].isIntersecting);io.observe(fig);
   function frame(t){
