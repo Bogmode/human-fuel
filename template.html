@@ -12,111 +12,121 @@
    COLOUR+TYPE: canvas dots, white panels, ink, red/green as verdicts; Russo One, Manrope, JetBrains Mono
    LAYOUT: hero (text left, specimen right), category tiles or claim ledger, rubric, disclosure */
 :root{color-scheme:light dark;
---bg:light-dark(#EDEDEA,#111111);--panel:light-dark(#FFFFFF,#1A1A19);--ink:light-dark(#111111,#EDEDEA);
---muted:light-dark(#5C5C58,#A3A39E);--rule:light-dark(#D6D6D2,#2E2E2C);--dot:light-dark(#C9C9C4,#2A2A28);
---red:light-dark(#D42A16,#F0533D);--green:light-dark(#0B7A38,#2FB765)}
+--bg:light-dark(#EFEFEC,#111111);--panel:light-dark(#FFFFFF,#1A1A19);--ink:light-dark(#111111,#EDEDEA);
+--muted:light-dark(#62625E,#A3A39E);--rule:light-dark(#E3E3DF,#2A2A28);--dot:light-dark(#D3D3CE,#252523);
+--red:light-dark(#D42A16,#F0533D);--green:light-dark(#0B7A38,#2FB765);
+--r:24px;--rs:14px;--sh:0 1px 2px rgb(0 0 0/.04),0 10px 30px -12px rgb(0 0 0/.12)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
-body{margin:0;background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:24px 24px;color:var(--ink);font:500 16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:96px}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:28px 28px;color:var(--ink);font:500 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--red)}a:hover{color:var(--ink)}
 .mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted)}
 .disp{font-family:"Russo One",sans-serif;font-weight:400;line-height:1.02;text-wrap:balance;margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-.panel{background:var(--panel);border:1px solid var(--rule)}
-button,.btn{font:800 15px Manrope,sans-serif;cursor:pointer;border-radius:0;min-height:44px;padding:0 18px;color:var(--ink);background:var(--panel);border:1px solid var(--ink);display:inline-flex;align-items:center;text-decoration:none}
-button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-.btn-ink{background:var(--ink);color:var(--bg)}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--sh)}
+button,.btn{font:800 15px Manrope,sans-serif;cursor:pointer;border-radius:999px;min-height:46px;padding:0 22px;color:var(--ink);background:var(--panel);border:1px solid var(--rule);display:inline-flex;align-items:center;text-decoration:none;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{border-color:var(--ink);color:var(--ink);transform:translateY(-1px)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.btn-ink{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn-ink:hover{color:var(--bg)}
-nav.top{position:sticky;top:0;z-index:20;background:var(--panel);border-bottom:1px solid var(--rule)}
-nav.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px 20px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.logo{font-family:"Russo One";font-size:22px;color:var(--ink);text-decoration:none}
+nav.top{position:sticky;top:12px;z-index:20;margin-top:12px}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:8px 10px 8px 26px;min-height:60px;background:color-mix(in srgb,var(--panel) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--rule);border-radius:999px;box-shadow:var(--sh);max-width:calc(1240px - 2*max(4vw,16px));width:calc(100% - 2*max(4vw,16px))}
+.logo{font-family:"Russo One";font-size:21px;color:var(--ink);text-decoration:none}
 .logo span,.hl{color:var(--red)}
-.links{display:flex;gap:6px 20px;flex-wrap:wrap;font-weight:800;font-size:15px}
-.links a{color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
-.links a:hover,.links a.on{color:var(--ink);border-color:var(--red)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center;padding:48px 0 36px}
-.hero h1{font-size:clamp(38px,5.4vw,68px);margin:14px 0 20px}
-.hero p.lede{max-width:52ch;margin:0 0 24px;font-size:17px;color:var(--muted)}
+.links{display:flex;gap:4px;flex-wrap:wrap;font-weight:800;font-size:14px}
+.links a{color:var(--muted);text-decoration:none;padding:8px 16px;border-radius:999px;transition:background .15s,color .15s}
+.links a:hover,.links a.on{color:var(--bg);background:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(38px,5.4vw,68px);margin:16px 0 22px}
+.hero p.lede{max-width:44ch;margin:0 0 28px;font-size:18px;color:var(--muted)}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--rule);background:var(--panel);margin-bottom:24px}
-.nums div{padding:14px 16px;border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:4px}
-.nums div:last-child{border-right:0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:28px}
+.nums div{padding:14px 18px;background:var(--panel);border:1px solid var(--rule);border-radius:var(--rs);display:flex;flex-direction:column;gap:4px}
 .nums b{font-family:"Russo One";font-weight:400;font-size:clamp(16px,1.7vw,21px);line-height:1.15;overflow-wrap:anywhere}
-.fig{position:relative;aspect-ratio:1/0.92;min-height:320px;border:1px solid var(--rule);background:var(--panel)}
+.fig{position:relative;aspect-ratio:1/0.92;min-height:320px;border-radius:32px;background:radial-gradient(circle at 50% 45%,var(--panel),color-mix(in srgb,var(--panel) 70%,var(--bg)));border:1px solid var(--rule);box-shadow:var(--sh);overflow:hidden}
 .fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
-.fig .tag{position:absolute;left:14px;top:12px;pointer-events:none}
-.fig .tag2{position:absolute;right:14px;bottom:12px;pointer-events:none}
-.forms{display:grid;border:1px solid var(--rule);border-top:0}
-.forms button{border:0;border-right:1px solid var(--rule);background:var(--panel);font-family:"JetBrains Mono";font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.forms button:last-child{border-right:0}.forms button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-section{padding:44px 0}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.fig .tag{position:absolute;left:20px;top:16px;pointer-events:none}
+.fig .tag2{position:absolute;right:20px;bottom:16px;pointer-events:none}
+.forms{display:grid;gap:4px;padding:4px;margin-top:12px;background:var(--panel);border:1px solid var(--rule);border-radius:999px}
+.forms button{border:0;min-height:38px;background:transparent;font-family:"JetBrains Mono";font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);justify-content:center}
+.forms button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+section{padding:64px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
 .head h2{font-size:clamp(28px,3.4vw,40px)}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;perspective:1200px}
-.grp{margin-bottom:32px}.grph{margin-bottom:12px;color:var(--ink)}
-.tile{position:relative;display:flex;flex-direction:column;gap:10px;padding:20px;min-height:220px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);text-decoration:none;transform-style:preserve-3d;transition:transform .25s ease-out,border-color .2s}
-.tile:hover{border-color:var(--ink);color:var(--ink)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;perspective:1200px}
+.grp{margin-bottom:40px}.grph{margin-bottom:14px;color:var(--ink)}
+.tile{position:relative;display:flex;flex-direction:column;gap:12px;padding:24px;min-height:200px;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);box-shadow:var(--sh);color:var(--ink);text-decoration:none;transform-style:preserve-3d;transition:transform .25s ease-out,border-color .2s,box-shadow .2s}
+.tile:hover{border-color:var(--ink);color:var(--ink);box-shadow:0 18px 40px -16px rgb(0 0 0/.22)}
 .tile .disp{font-size:24px;transform:translateZ(28px)}
-.tile p{margin:0;font-size:14px;color:var(--muted);transform:translateZ(14px)}
-.tile .foot{margin-top:auto;display:flex;gap:6px;transform:translateZ(10px)}
-.g{display:inline-grid;place-items:center;width:30px;height:30px;flex:none;font-family:"Russo One";font-size:16px}
+.tile p{margin:0;font-size:14px;color:var(--muted);transform:translateZ(14px);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:5px;transform:translateZ(10px)}
+.g{display:inline-grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;font-family:"Russo One";font-size:14px}
 .gA{background:var(--green);color:#fff}.gB{background:var(--ink);color:var(--bg)}.gC{border:1.5px solid var(--ink);color:var(--ink)}.gD{background:var(--red);color:#fff}
-.draft{display:inline-block;padding:4px 8px;border:1px dashed var(--muted)}
-.ledger{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--panel)}
-.cl{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:20px 22px;border-bottom:1px solid var(--rule)}
-.cl:last-child{border-bottom:0}
-.cl .g{width:52px;height:52px;font-size:28px}
-.cl h3{margin:0 0 6px;font-size:18px;font-weight:800;line-height:1.3}
-.cl p{margin:0;color:var(--muted);font-size:15px;max-width:72ch}
+.draft{display:inline-block;padding:5px 12px;border:1px dashed var(--muted);border-radius:999px}
+.ledger{display:flex;flex-direction:column;gap:12px}
+.cl{padding:0;overflow:hidden}
+.cl summary{display:grid;grid-template-columns:52px minmax(0,1fr) 28px;align-items:center;gap:18px;padding:18px 22px;cursor:pointer;list-style:none}
+.cl summary::-webkit-details-marker,.fold summary::-webkit-details-marker{display:none}
+.cl .g{width:52px;height:52px;font-size:26px}
+.cl h3{margin:0;font-size:17px;font-weight:800;line-height:1.35}
+.cl p{margin:0;padding:0 22px 20px 92px;color:var(--muted);font-size:15px;max-width:calc(72ch + 92px)}
+.pm{width:28px;height:28px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font:500 18px/1 Manrope;color:var(--muted);transition:transform .2s}
+details[open]>summary .pm{transform:rotate(45deg)}
+.fold summary{display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;list-style:none}
+.fold summary h3{margin:0}
+.fold[open] summary{margin-bottom:14px}
 .cite{font-family:"JetBrains Mono";font-size:12px;margin-left:4px;text-decoration:none;white-space:nowrap}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px}
-.two .panel{padding:22px}
-.two h3{margin:0 0 12px;font-size:18px;font-weight:800}
-.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px}
-.list li{padding-left:18px;position:relative}
-.list li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--red)}
-.src{margin:0;padding-left:28px;display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px;align-items:start}
+.two .panel{padding:24px 26px}
+.two h3{margin:0 0 14px;font-size:18px;font-weight:800}
+.list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.list li{padding-left:20px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--red)}
+.src{margin:0;padding-left:28px;display:flex;flex-direction:column;gap:12px;font-size:14px;color:var(--muted)}
 .src li::marker{font-family:"JetBrains Mono";color:var(--ink)}
 .src a{overflow-wrap:anywhere}
-.enc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
-.enc .panel{padding:22px;display:flex;flex-direction:column;gap:14px}
+.enc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}
+.enc .panel{padding:26px;display:flex;flex-direction:column;gap:18px}
 .enc h3{margin:0;font-size:18px;font-weight:800}
-.enc p{margin:0;font-size:15px}
+.enc p{margin:4px 0 0;font-size:15px}
+.enc .fold summary{font-family:"JetBrains Mono";font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.enc .fold[open] summary{margin-bottom:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{border:1px solid var(--rule);padding:4px 10px;font-size:14px}
+.chips span{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:5px 12px;font-size:14px}
 .intake{width:100%;border-collapse:collapse;font-size:14px}
-.intake td{border-top:1px solid var(--rule);padding:8px 6px 8px 0;vertical-align:top}
+.intake td{border-top:1px solid var(--rule);padding:10px 6px 10px 0;vertical-align:top}
+.intake tr:first-child td{border-top:0}
 .intake td:first-child{font-family:"JetBrains Mono";font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);width:38%}
-.myths{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
-.myth{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--rule);background:var(--panel)}
-.myth .m{padding:16px 18px;background:var(--red);color:#fff;font-weight:800;font-size:16px}
-.myth .m s{text-decoration-thickness:2px}
-.myth .r{padding:16px 18px;font-size:15px}
-.gl{margin:0;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.myths{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.myth{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--rule);border-radius:var(--r);background:var(--panel);box-shadow:var(--sh);overflow:hidden}
+.myth .m{padding:18px 22px;background:color-mix(in srgb,var(--red) 10%,var(--panel));color:var(--ink);font-weight:800;font-size:16px}
+.myth .m s{text-decoration-color:var(--red);text-decoration-thickness:2px}
+.myth .r{padding:18px 22px;font-size:15px}
+.gl{margin:0;display:flex;flex-direction:column;gap:14px;font-size:15px}
 .gl dt{font-weight:800}.gl dd{margin:2px 0 0;color:var(--muted)}
-.srcp{padding:22px;margin-top:24px}.srcp h3{margin:0 0 12px;font-size:18px;font-weight:800}
-.badge{display:inline-block;font-family:"JetBrains Mono";font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:2px 6px;border:1px solid var(--ink);color:var(--ink);margin-right:6px;white-space:nowrap}
+.srcp{padding:24px 26px;margin-top:18px}.srcp h3{margin:0 0 14px;font-size:18px;font-weight:800}
+.badge{display:inline-block;font-family:"JetBrains Mono";font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);margin-right:6px;white-space:nowrap}
 .badge.ind{border-color:var(--red);color:var(--red)}
-.rubric{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.rb{padding:22px;display:flex;flex-direction:column;gap:10px}
-.rb .g{width:56px;height:56px;font-size:30px}
-.rb h3{margin:0;font-size:18px;font-weight:800}
+.rubric{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.rb{padding:24px;display:flex;flex-direction:column;gap:10px}
+.rb .g{width:56px;height:56px;font-size:28px}
+.rb h3{margin:6px 0 0;font-size:18px;font-weight:800}
 .rb p{margin:0;font-size:14px;color:var(--muted)}
-.rules{margin-top:20px;padding:20px 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.rules div{border-top:3px solid var(--ink);padding-top:10px;font-weight:800;font-size:15px}
-.rules .mono{display:block;margin-bottom:4px}
-.legal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.legal .panel{padding:24px}
-.legal h3{margin:0 0 8px;font-size:20px;font-weight:800}
+.rules{margin-top:18px;padding:22px 26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.rules div{font-weight:800;font-size:15px}
+.rules .mono{display:block;margin-bottom:6px}
+.legal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.legal .panel{padding:24px 26px}
+.legal h3{margin:0;font-size:18px;font-weight:800}
 .legal p{margin:0;color:var(--muted);font-size:15px}
-.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px}
-footer{border-top:1px solid var(--rule);background:var(--panel);margin-top:24px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
+footer{margin-top:24px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:36px;border-top:1px solid var(--rule)}
 [hidden]{display:none!important}
 @media(max-width:860px){.enc{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.rubric{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
-@media(max-width:600px){nav.top{position:static}.navtag{display:none}.links{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px}.links a{flex:none}.rubric,.rules,.legal{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.nums div{border-right:0;border-bottom:1px solid var(--rule)}.nums div:last-child{border-bottom:0}.cl{grid-template-columns:44px minmax(0,1fr);gap:12px;padding:16px}.cl .g{width:40px;height:40px;font-size:22px}}
-@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+@media(max-width:600px){nav.top{position:static}nav.top .wrap{border-radius:var(--r);padding:12px 16px}.navtag{display:none}.links{flex-wrap:nowrap;overflow-x:auto;width:100%}.links a{flex:none}.rubric,.rules,.legal{grid-template-columns:1fr}.nums{grid-template-columns:1fr}.cl summary{grid-template-columns:40px minmax(0,1fr) 24px;gap:12px;padding:14px 16px}.cl .g{width:40px;height:40px;font-size:20px}.cl p{padding:0 16px 16px 68px}.hero{padding-top:32px}section{padding:44px 0}}
+@media(prefers-reduced-motion:reduce){.tile,.btn,.pm{transition:none}}
 </style>
 </head>
 <body>
@@ -148,29 +158,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div id="tiles"></div>
     </section>
     <section id="grading">
-      <div class="head"><h2 class="disp">HOW WE GRADE</h2><span class="mono">Grade the claim, not the ingredient</span></div>
+      <div class="head"><h2 class="disp">HOW WE GRADE</h2><span class="mono">A to D</span></div>
       <div class="rubric" id="rubric"></div>
       <div class="panel rules">
-        <div><span class="mono">Rule 01</span>One ingredient can be A for one effect and D for another.</div>
-        <div><span class="mono">Rule 02</span>Industry-funded evidence only, or doses far above real-world intake: down one grade.</div>
-        <div><span class="mono">Rule 03</span>Every grade links its sources. A human assigns it, never an agent.</div>
+        <div><span class="mono">Rule 01</span>Grade the claim, not the ingredient.</div>
+        <div><span class="mono">Rule 02</span>Industry-funded only? Down one grade.</div>
+        <div><span class="mono">Rule 03</span>Every grade is sourced and human-assigned.</div>
       </div>
     </section>
     <section id="disclosure">
       <div class="legal">
-        <div class="panel"><h3>Not medical advice</h3><p>Human Fuel summarizes published research for general education. It is not a diagnosis or a treatment plan. Talk to a doctor or pharmacist before changing your diet or starting a supplement, especially if you are pregnant, take medication or have a health condition.</p></div>
-        <div class="panel"><h3>Conflict of interest</h3><p>The author works in the food-ingredient industry, on a resistant-starch prebiotic ingredient. The fibre page covers every fibre type, that one included, under the same rules as everything else: no brands named, every grade sourced, industry-funded evidence marked and downgraded. No brand pays for coverage, and there are no affiliate links.</p></div>
+        <details class="panel fold"><summary><h3>Not medical advice</h3><span class="pm">+</span></summary><p>Human Fuel summarizes published research for general education. It is not a diagnosis or a treatment plan. Talk to a doctor or pharmacist before changing your diet or starting a supplement, especially if you are pregnant, take medication or have a health condition.</p></details>
+        <details class="panel fold"><summary><h3>Conflict of interest</h3><span class="pm">+</span></summary><p>The author works in the food-ingredient industry, on a resistant-starch prebiotic ingredient. The fibre page covers every fibre type, that one included, under the same rules as everything else: no brands named, every grade sourced, industry-funded evidence marked and downgraded. No brand pays for coverage, and there are no affiliate links.</p></details>
       </div>
     </section>
   </div>
 
   <div id="page" hidden>
     <section>
-      <div class="head"><h2 class="disp">THE BASICS</h2><span class="mono">Encyclopedia</span></div>
+      <div class="head"><h2 class="disp">THE BASICS</h2><span class="mono">The short version</span></div>
       <div class="enc" id="enc"></div>
     </section>
     <section>
-      <div class="head"><h2 class="disp">CLAIMS, GRADED</h2><span class="mono"><span class="draft">Draft grades · pending review</span></span></div>
+      <div class="head"><h2 class="disp">CLAIMS, GRADED</h2><span class="mono"><span class="draft">Draft · tap a claim for why</span></span></div>
       <div class="ledger" id="ledger"></div>
     </section>
     <section id="mythSec">
@@ -180,9 +190,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <section>
       <div class="two">
         <div class="panel"><h3>Red flags and caveats</h3><ul class="list" id="flags"></ul></div>
-        <div class="panel"><h3>Glossary</h3><dl class="gl" id="gloss"></dl></div>
+        <details class="panel fold"><summary><h3>Glossary</h3><span class="pm">+</span></summary><dl class="gl" id="gloss"></dl></details>
       </div>
-      <div class="panel srcp"><h3>Sources</h3><ol class="src" id="sources"></ol></div>
+      <details class="panel srcp fold"><summary><h3 id="srcH">Sources</h3><span class="pm">+</span></summary><ol class="src" id="sources"></ol></details>
       <div class="panel srcp" id="openq"></div>
       <div class="pager" id="pager"></div>
     </section>
@@ -195,10 +205,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <script>
 {
 const CATS=/*DATA*/[];
-const RUB=[['A','Strong','Effect well established in humans: multiple RCTs or a meta-analysis, consistent results, relevant doses.'],
- ['B','Moderate','Likely true with gaps: at least one good RCT, consistent smaller trials, or strong cohort data backed by trials.'],
- ['C','Weak','Plausible, not shown: observational data only, small or short trials, or mixed results.'],
- ['D','Unsupported','No meaningful human evidence for the claim, or good trials that found no effect.']];
+const RUB=[['A','Strong','Multiple trials agree, at real doses.'],
+ ['B','Moderate','Likely true, with gaps.'],
+ ['C','Weak','Plausible, not shown.'],
+ ['D','Unsupported','No human evidence, or trials found nothing.']];
 const BODY=/*BODY*/[];
 const ZONES={brain:['Brain',[[0,.84,-.02,.11]]],eyes:['Eyes',[[0,.78,.07,.06]]],airways:['Airways',[[0,.62,.03,.07]]],heart:['Heart',[[.05,.42,.06,.1]]],liver:['Liver',[[-.08,.26,.06,.1]]],gut:['Gut',[[0,.12,.07,.15]]],kidneys:['Kidneys',[[0,.22,-.08,.11]]],pelvis:['Pelvis',[[0,-.02,.05,.11]]],muscles:['Muscles',[[.33,.42,0,.11],[-.33,.42,0,.11],[.1,-.25,0,.14],[-.1,-.25,0,.14]]],bones:['Bones',[[0,.15,-.1,.08],[0,.38,-.1,.08],[.1,-.62,0,.09],[-.1,-.62,0,.09]]],blood:['Blood',[[.05,.42,.06,.1],[.5,.4,0,.07],[-.5,.4,0,.07]]],nerves:['Nerves',[[0,.84,-.02,.11],[0,.3,-.1,.09]]]};
 const ACTS={creatine:['muscles','brain'],protein:['muscles'],fiber:['gut'],fat:['heart'],carbohydrates:['muscles','brain'],caffeine:['brain'],'vitamin-d':['bones'],'vitamin-a':['eyes'],'vitamin-c':['airways','blood'],'vitamin-e':['heart','liver'],'vitamin-k':['blood','bones'],'vitamin-b12':['nerves','blood'],folate:['blood','pelvis'],'b-complex':['brain','nerves'],'omega-3':['heart','brain'],magnesium:['muscles','heart'],iron:['blood'],electrolytes:['kidneys','muscles'],ashwagandha:['brain']};
@@ -229,12 +239,13 @@ function route(){
   if(!cat){
     $('#heroText').innerHTML=`<span class="mono">Index v0 · bogmode.ca/fuel</span>
       <h1 class="disp">FOOD + SUPPLEMENTS, GRADED BY <span class="hl">EVIDENCE.</span></h1>
-      <p class="lede">Every claim gets a grade from A to D, with the studies linked. No hype, no affiliate links — just what the research shows, and what it doesn't.</p>
+      <p class="lede">Every claim graded A to D, studies linked. No hype, no affiliate links.</p>
       <div class="cta"><a class="btn btn-ink" href="#index">Browse the index</a><a class="btn" href="#grading">How we grade</a></div>`;
     curCat=null;clearTimeout(actsTimer);$('#acts').hidden=true;setZones(null);setForm(0,false,true);
     if(h){const t=document.getElementById(h);t&&t.scrollIntoView()}else scrollTo(0,0);
     document.title='Human Fuel';return;
   }
+  document.querySelectorAll('#page details').forEach(d=>d.open=false);
   const i=CATS.indexOf(cat),prev=CATS[(i+CATS.length-1)%CATS.length],next=CATS[(i+1)%CATS.length],E=cat.encyclopedia||{};
   const SM={};(cat.sources||[]).forEach(s=>SM[s.key]=s);
   const ids=[],use=k=>{if(SM[k]&&!ids.includes(k))ids.push(k)};
@@ -247,22 +258,22 @@ function route(){
     <p class="lede">${esc(cat.verdict)}</p>
     <div class="nums">${(cat.nums||[]).map(n=>`<div><span class="mono">${esc(n[0])}</span><b>${esc(n[1])}</b></div>`).join('')}</div>
     <div class="cta"><a class="btn" href="#">← All categories</a></div>`;
-  $('#enc').innerHTML=`<div class="panel"><div><span class="mono">What it is</span><p>${esc(E.what_it_is||'')}</p></div><div><span class="mono">How it works</span><p>${esc(E.how_it_works||'')}</p></div>
+  $('#enc').innerHTML=`<div class="panel"><div><span class="mono">What it is</span><p>${esc(E.what_it_is||'')}</p></div>${E.how_it_works?`<details class="fold"><summary>How it works<span class="pm">+</span></summary><p>${esc(E.how_it_works)}</p></details>`:''}
      ${(E.food_sources||[]).length?`<div><span class="mono">Food sources</span><div class="chips" style="margin-top:8px">${E.food_sources.map(f=>`<span>${esc(f)}</span>`).join('')}</div></div>`:''}</div>
     <div class="panel"><h3>Official intake</h3><table class="intake"><tbody>${(E.official_intake||[]).map(o=>`<tr><td>${esc(o.body)}</td><td>${esc(o.value)}${cite(o.source)}</td></tr>`).join('')}
      ${E.upper_limit?`<tr><td>Upper limit</td><td>${esc(E.upper_limit.value)}${cite(E.upper_limit.source)}</td></tr>`:''}</tbody></table></div>`;
-  $('#ledger').innerHTML=cat.claims.map(c=>`<div class="cl">${g(c.suggested_grade)}<div><h3>${esc(c.claim)}</h3><p>${esc(c.why)}${cite(c.sources)}</p></div></div>`).join('');
+  $('#ledger').innerHTML=cat.claims.map(c=>`<details class="cl panel"><summary>${g(c.suggested_grade)}<h3>${esc(c.claim)}</h3><span class="pm">+</span></summary><p>${esc(c.why)}${cite(c.sources)}</p></details>`).join('');
   const my=E.common_myths||[];$('#mythSec').hidden=!my.length;
-  $('#myths').innerHTML=my.map(m=>`<div class="myth"><div class="m"><span class="mono" style="color:#fff;display:block;margin-bottom:4px">Myth</span><s>${esc(m.myth)}</s></div><div class="r"><span class="mono" style="display:block;margin-bottom:4px">Evidence</span>${esc(m.reality)}${cite(m.source)}</div></div>`).join('');
+  $('#myths').innerHTML=my.map(m=>`<div class="myth"><div class="m"><span class="mono" style="color:var(--red);display:block;margin-bottom:4px">Myth</span><s>${esc(m.myth)}</s></div><div class="r"><span class="mono" style="display:block;margin-bottom:4px">Evidence</span>${esc(m.reality)}${cite(m.source)}</div></div>`).join('');
   $('#flags').innerHTML=(cat.flags||[]).map(f=>`<li>${esc(f)}</li>`).join('');
   $('#gloss').innerHTML=(E.glossary||[]).map(x=>`<div><dt>${esc(x.term)}</dt><dd>${esc(x.definition)}</dd></div>`).join('');
-  $('#sources').innerHTML=ids.map(k=>{const s=SM[k],h=href(s);return `<li id="src-${esc(k)}"><span class="badge">${esc(s.study_type||'source')}</span>${s.industry_funded?'<span class="badge ind">Industry ties</span>':''}${esc(s.citation)} ${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(h.replace(/^https:\/\//,''))}</a>`:''}</li>`}).join('');
+  $('#srcH').textContent=`Sources · ${ids.length}`;$('#sources').innerHTML=ids.map(k=>{const s=SM[k],h=href(s);return `<li id="src-${esc(k)}"><span class="badge">${esc(s.study_type||'source')}</span>${s.industry_funded?'<span class="badge ind">Industry ties</span>':''}${esc(s.citation)} ${h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(h.replace(/^https:\/\//,''))}</a>`:''}</li>`}).join('');
   const oq=cat.open_questions||[];$('#openq').hidden=!oq.length;$('#openq').innerHTML=`<h3>What the evidence can't answer yet</h3><ul class="list">${oq.map(q=>`<li>${esc(q)}</li>`).join('')}</ul>`;
   $('#pager').innerHTML=`<a class="btn" href="#${prev.id}">← ${esc(prev.name)}</a><a class="btn btn-ink" href="#${next.id}">${esc(next.name)} →</a>`;
   curCat=cat;$('#acts').hidden=!BODY.length;$('#actsLabel').textContent='Where it acts: '+(ACTS[cat.id]||[]).map(k=>ZONES[k][0]).join(' · ');
   setMode(0);if(!reduce&&BODY.length)actsTimer=setTimeout(()=>setMode(1),4000);scrollTo(0,0);document.title=`${cat.name} · Human Fuel`;
 }
-document.addEventListener('click',e=>{const a=e.target.closest('a.cite');if(a){e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
+document.addEventListener('click',e=>{const a=e.target.closest('a.cite');if(a){e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t){const d=t.closest('details');if(d)d.open=true}t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'})}});
 addEventListener('hashchange',route);
 
 if(window.THREE){
